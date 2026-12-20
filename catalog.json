@@ -1,7 +1,7 @@
 {
-  "version": "6.3.17",
-  "updatedAt": "2026-12-20",
-  "description": "Ver.6.3.16。IPZZ961・MIDA785の販売ページが見つからないDVD限定版リンクを一時撤去。正常確認済みの購入リンクは維持。",
+  "version": "6.3.18",
+  "updatedAt": "2026-12-21",
+  "description": "Ver.6.3.18。全32作品の表示タイトルを作品名＋出演者名に統一。メーカー公式で確認した正式タイトルを優先し、SNOS320は販売店確認済みとして区別。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -163,8 +163,8 @@
   "works": [
     {
       "id": "work-mdvr451",
-      "displayTitle": "結婚相談所を舞台にしたVR作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "これを見れば100％孕ませ相手が見つかる！ 鬼厳しい結婚相談所の宮下相談員が教えるHowTo中出し｜宮下玲奈",
+      "titleKind": "official_title",
       "performerIds": [
         "miyashita-rena"
       ],
@@ -183,12 +183,13 @@
       "editorialSummary": "宮下玲奈出演のMOODYZ VR作品。公式ページに2026年11月6日発売、品番MDVR451、収録時間72分、VR専用の表示が掲載されています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MDVR451"
-      ]
+      ],
+      "officialTitle": "これを見れば100％孕ませ相手が見つかる！ 鬼厳しい結婚相談所の宮下相談員が教えるHowTo中出し"
     },
     {
       "id": "work-mida846",
-      "displayTitle": "八木奈々の同棲テーマASMR作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "〖中出し特化ASMR〗耳からトロける甘い妊娠おねだり淫語と受精おま●こ卑猥音｜八木奈々",
+      "titleKind": "official_title",
       "performerIds": [
         "yagi-nana"
       ],
@@ -207,12 +208,13 @@
       "editorialSummary": "八木奈々出演のMOODYZ作品。メーカー公式個別商品ページでASMRを含む作品タイトル、発売日2026年11月3日、品番MIDA846、収録時間180分を確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA846"
-      ]
+      ],
+      "officialTitle": "〖中出し特化ASMR〗耳からトロける甘い妊娠おねだり淫語と受精おま●こ卑猥音"
     },
     {
       "id": "work-mdvr439",
-      "displayTitle": "石原希望の8K・ハメ撮りVR作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "石原希望”ほぼ“ノーカット×ハメ撮り×8KVR 最高の没入感でアナタのチ○ポでイキまくるイチャLOVE SEX｜石原希望",
+      "titleKind": "official_title",
       "performerIds": [
         "ishihara-nozomi"
       ],
@@ -231,12 +233,13 @@
       "editorialSummary": "石原希望出演のMOODYZ VR作品。8K撮影とハメ撮り形式を特徴とする企画です。公式個別ページで発売日2026年10月9日、品番MDVR439、収録時間65分、VR専用表示を確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MDVR439"
-      ]
+      ],
+      "officialTitle": "石原希望”ほぼ“ノーカット×ハメ撮り×8KVR 最高の没入感でアナタのチ○ポでイキまくるイチャLOVE SEX"
     },
     {
       "id": "work-mida837",
-      "displayTitle": "石川澪の主観・恋人テーマ作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "変態性癖のボクの願いを何でも聞いてくれて（汗・唾液・おしっこ）とことん体液飲ませてくれる全肯定彼女｜石川澪",
+      "titleKind": "official_title",
       "performerIds": [
         "ishikawa-mio"
       ],
@@ -255,12 +258,13 @@
       "editorialSummary": "石川澪出演のMOODYZ作品。公式個別商品ページで全編主観アングルの作品であること、発売日2026年10月6日、品番MIDA837、収録時間150分を確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA837"
-      ]
+      ],
+      "officialTitle": "変態性癖のボクの願いを何でも聞いてくれて（汗・唾液・おしっこ）とことん体液飲ませてくれる全肯定彼女"
     },
     {
       "id": "work-mida807",
-      "displayTitle": "八木奈々の「解禁」企画作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "解禁 八木奈々 10年に1人のスター 生まれて初めての中出し性交｜八木奈々",
+      "titleKind": "official_title",
       "performerIds": [
         "yagi-nana"
       ],
@@ -280,12 +284,13 @@
       "editorialSummary": "八木奈々出演のMOODYZ作品。公式個別商品ページで発売日2026年10月6日、品番MIDA807、収録時間200分を確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA807"
-      ]
+      ],
+      "officialTitle": "解禁 八木奈々 10年に1人のスター 生まれて初めての中出し性交"
     },
     {
       "id": "work-ipzz961",
-      "displayTitle": "楓カレンの美貌に焦点を当てた作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "国宝顔フェティシズム 楓カレンの美貌に感動しながらシコりたいー。｜楓カレン",
+      "titleKind": "official_title",
       "performerIds": [
         "kaede-karen"
       ],
@@ -304,12 +309,13 @@
       "editorialSummary": "楓カレン出演のIDEAPOCKET作品。公式個別商品ページで2026年10月6日発売、品番IPZZ961、収録時間120分を確認しています。",
       "verificationSources": [
         "https://ideapocket.com/works/detail/IPZZ961"
-      ]
+      ],
+      "officialTitle": "国宝顔フェティシズム 楓カレンの美貌に感動しながらシコりたいー。"
     },
     {
       "id": "work-rebd1066",
-      "displayTitle": "Julia18 翠緑のエレガンス",
-      "titleKind": "official_short_title",
+      "displayTitle": "Julia18 翠緑のエレガンス・JULIA｜JULIA",
+      "titleKind": "official_title",
       "performerIds": [
         "julia"
       ],
@@ -328,12 +334,13 @@
       "editorialSummary": "REbeccaのJULIA出演シリーズ第18作。DVD発売日、DVD品番、収録時間を公式個別ページで確認しています。",
       "verificationSources": [
         "https://rebecca-web.com/detail.php?id=rebd_1066"
-      ]
+      ],
+      "officialTitle": "Julia18 翠緑のエレガンス・JULIA"
     },
     {
       "id": "work-snos377",
-      "displayTitle": "恋人との合意を前提にしたSM演出作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "「今日はアブノーマルなエッチがしたい…」そう甘えるCA彼女を無茶苦茶にしたらドMに目覚めた｜河北彩花",
+      "titleKind": "official_title",
       "performerIds": [
         "kawakita-saika"
       ],
@@ -352,12 +359,13 @@
       "editorialSummary": "河北彩花出演のS1作品。公式の商品説明では、双方の信頼と合意を前提としたSM設定として紹介されています。発売日・品番・収録時間は個別商品ページで確認しています。",
       "verificationSources": [
         "https://s1s1s1.com/works/detail/SNOS377"
-      ]
+      ],
+      "officialTitle": "「今日はアブノーマルなエッチがしたい…」そう甘えるCA彼女を無茶苦茶にしたらドMに目覚めた"
     },
     {
       "id": "work-mida785",
-      "displayTitle": "石原希望の美白ボディ企画作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "美白ボディが暴れイク超快感 ポルチオGスポット開発潮吹きアクメ｜石原希望",
+      "titleKind": "official_title",
       "performerIds": [
         "ishihara-nozomi"
       ],
@@ -376,12 +384,13 @@
       "editorialSummary": "石原希望出演のMOODYZ作品。美容・ボディ表現を前面にした企画です。公式個別ページで発売日2026年9月15日、品番MIDA785、収録時間150分を確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA785"
-      ]
+      ],
+      "officialTitle": "美白ボディが暴れイク超快感 ポルチオGスポット開発潮吹きアクメ"
     },
     {
       "id": "work-snos371",
-      "displayTitle": "河北彩花のドキュメンタリー企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "河北彩花の素の優しさと思いやり特化 関東巡行 筆おろしドキュメント｜河北彩花",
+      "titleKind": "official_title",
       "performerIds": [
         "kawakita-saika"
       ],
@@ -400,12 +409,13 @@
       "editorialSummary": "河北彩花出演のS1作品。出演者本人の人柄や交流を軸にしたドキュメンタリー形式です。公式個別ページで発売日2026年8月25日、品番SNOS371、収録時間120分を確認しています。",
       "verificationSources": [
         "https://s1s1s1.com/works/detail/SNOS371"
-      ]
+      ],
+      "officialTitle": "河北彩花の素の優しさと思いやり特化 関東巡行 筆おろしドキュメント"
     },
     {
       "id": "work-mida762",
-      "displayTitle": "石川澪の新しい挑戦を描く作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "巨根ピストン大絶頂 初体験の限界拡張おま●こ快感｜石川澪",
+      "titleKind": "official_title",
       "performerIds": [
         "ishikawa-mio"
       ],
@@ -424,12 +434,13 @@
       "editorialSummary": "石川澪出演のMOODYZ作品。2026年8月4日発売、品番MIDA762、収録時間120分。出演者・発売日・品番・収録時間をメーカー公式個別ページで照合しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA762"
-      ]
+      ],
+      "officialTitle": "巨根ピストン大絶頂 初体験の限界拡張おま●こ快感"
     },
     {
       "id": "work-snos320",
-      "displayTitle": "河北彩花の温泉旅館ドラマ作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "出張先、二人きりの温泉旅館 僕を慕う圧倒的美人な後輩に迫られたら寝取られても仕方がない｜河北彩花",
+      "titleKind": "retailer_verified_title",
       "performerIds": [
         "kawakita-saika"
       ],
@@ -443,17 +454,18 @@
       "sourceUrl": "https://s1s1s1.com/works/detail/SNOS320",
       "sourceLabel": "S1公式個別商品ページ",
       "verificationStatus": "official_maker_product_page",
-      "verificationNote": "S1公式個別商品ページで河北彩花の出演、DVD発売日2026年7月28日、DVD品番SNOS320、収録時間120分を照合。",
+      "verificationNote": "S1公式個別商品ページで河北彩花の出演、DVD発売日2026年7月28日、DVD品番SNOS320、収録時間120分を照合。 正式商品名は第三者販売店の商品情報でも照合。メーカー公式個別ページ本文は未取得のため、販売店確認済みタイトルとして区別しています。",
       "checkedAt": "2026-11-22",
       "editorialSummary": "河北彩花出演のS1作品。出張先の温泉旅館を舞台にした人間関係のドラマ企画です。公式個別ページで発売日2026年7月28日、品番SNOS320、収録時間120分を確認しています。",
       "verificationSources": [
         "https://s1s1s1.com/works/detail/SNOS320"
-      ]
+      ],
+      "officialTitle": "出張先、二人きりの温泉旅館 僕を慕う圧倒的美人な後輩に迫られたら寝取られても仕方がない"
     },
     {
       "id": "work-mida691",
-      "displayTitle": "八木奈々のキスエステ企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "射精（デス）キスエステ ～絶対我慢できない接吻誘惑。ドバドバ爆ヌキ連射で狂うほどイカされるベロキスマッサージ店～｜八木奈々",
+      "titleKind": "official_title",
       "performerIds": [
         "yagi-nana"
       ],
@@ -472,12 +484,13 @@
       "editorialSummary": "八木奈々出演のMOODYZ作品。公式ページで発売日2026年7月7日、品番MIDA691、収録時間180分、レーベルMOODYZ DIVAを確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA691"
-      ]
+      ],
+      "officialTitle": "射精（デス）キスエステ ～絶対我慢できない接吻誘惑。ドバドバ爆ヌキ連射で狂うほどイカされるベロキスマッサージ店～"
     },
     {
       "id": "work-snos275",
-      "displayTitle": "河北彩花の美顔テーマ作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "河北彩花の尊い美顔を心おきなく拝みたい。｜河北彩花",
+      "titleKind": "official_title",
       "performerIds": [
         "kawakita-saika"
       ],
@@ -496,12 +509,13 @@
       "editorialSummary": "河北彩花出演のS1作品。公式ページで発売日2026年6月23日、品番SNOS275、収録時間150分を確認しています。",
       "verificationSources": [
         "https://s1s1s1.com/works/detail/SNOS275"
-      ]
+      ],
+      "officialTitle": "河北彩花の尊い美顔を心おきなく拝みたい。"
     },
     {
       "id": "work-mida671",
-      "displayTitle": "石原希望と過ごす温泉旅行テーマ",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "僕の彼女の職業AV女優・石原希望と一泊二日でこっそりイクッ！密着イチャラブ中出し温泉旅行｜石原希望",
+      "titleKind": "official_title",
       "performerIds": [
         "ishihara-nozomi"
       ],
@@ -520,12 +534,13 @@
       "editorialSummary": "石原希望出演のMOODYZ作品。公式ページで発売日2026年6月16日、品番MIDA671、収録時間150分、レーベルMOODYZ DIVAを確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA671"
-      ]
+      ],
+      "officialTitle": "僕の彼女の職業AV女優・石原希望と一泊二日でこっそりイクッ！密着イチャラブ中出し温泉旅行"
     },
     {
       "id": "work-mimk267",
-      "displayTitle": "カラミざかり同窓会編",
-      "titleKind": "official_short_title",
+      "displayTitle": "シリーズ累計販売数800万部 カラミざかり同窓会編〖MOODYZ創立25周年作品〗｜石川澪",
+      "titleKind": "official_title",
       "performerIds": [
         "ishikawa-mio"
       ],
@@ -544,12 +559,13 @@
       "editorialSummary": "石川澪主演の「カラミざかり同窓会編」。公式ページで発売日2026年5月5日、品番MIMK267、収録時間120分、レーベル「まんきつ」を確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIMK267"
-      ]
+      ],
+      "officialTitle": "シリーズ累計販売数800万部 カラミざかり同窓会編〖MOODYZ創立25周年作品〗"
     },
     {
       "id": "work-ipzz778",
-      "displayTitle": "楓カレン出演の家庭教師テーマ作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "圧倒的美人な家庭教師に調教され身も心も依存してしまう罵倒オナサポ｜楓カレン",
+      "titleKind": "official_title",
       "performerIds": [
         "kaede-karen"
       ],
@@ -568,12 +584,13 @@
       "editorialSummary": "楓カレン出演のIDEAPOCKET作品。公式ページで発売日2026年2月10日、DVD品番IPZZ778、収録時間120分、レーベル「ティッシュ」を確認しています。",
       "verificationSources": [
         "https://ideapocket.com/works/detail/IPZZ778"
-      ]
+      ],
+      "officialTitle": "圧倒的美人な家庭教師に調教され身も心も依存してしまう罵倒オナサポ"
     },
     {
       "id": "work-mdvr398",
-      "displayTitle": "宮下玲奈の相部屋テーマVR作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "ゲリラ豪雨で濡れ髪相部屋 社内で一番最強可愛いスレンダー新卒社員とハメまくった人生最高の夜。2SEX｜宮下玲奈",
+      "titleKind": "official_title",
       "performerIds": [
         "miyashita-rena"
       ],
@@ -592,12 +609,13 @@
       "editorialSummary": "宮下玲奈出演のMOODYZ VR作品。公式ページで発売日2026年1月31日、品番MDVR398、収録時間79分、MOODYZ VRレーベルおよび「VR専用」表示を確認しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MDVR398?page_from=actress&sys_code=72242"
-      ]
+      ],
+      "officialTitle": "ゲリラ豪雨で濡れ髪相部屋 社内で一番最強可愛いスレンダー新卒社員とハメまくった人生最高の夜。2SEX"
     },
     {
       "id": "work-rebd980",
-      "displayTitle": "Julia17 悠久の夕凪",
-      "titleKind": "official_short_title",
+      "displayTitle": "Julia17 悠久の夕凪・JULIA｜JULIA",
+      "titleKind": "official_title",
       "performerIds": [
         "julia"
       ],
@@ -616,12 +634,13 @@
       "editorialSummary": "JULIA出演のREbecca作品「Julia17 悠久の夕凪」。DVD発売日2025年11月6日、品番REBD-980、収録時間87分、レーベルS級アイドルを公式個別ページで確認しています。",
       "verificationSources": [
         "https://rebecca-web.com/detail.php?id=rebd_980"
-      ]
+      ],
+      "officialTitle": "Julia17 悠久の夕凪・JULIA"
     },
     {
       "id": "work-mida368",
-      "displayTitle": "宮下玲奈の幼馴染テーマ作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "入り浸り幼馴染ギャルの無防備パンチラにド欲情。コンドーム箱を使い切るまで発情ピストンした童貞卒業ヲタク僕｜宮下玲奈",
+      "titleKind": "official_title",
       "performerIds": [
         "miyashita-rena"
       ],
@@ -640,12 +659,13 @@
       "editorialSummary": "宮下玲奈出演のMOODYZ DIVA作品。品番MIDA368、発売日2025年10月21日、DVD収録時間140分をメーカー公式個別商品ページで照合しています。",
       "verificationSources": [
         "https://moodyz.com/works/detail/MIDA368"
-      ]
+      ],
+      "officialTitle": "入り浸り幼馴染ギャルの無防備パンチラにド欲情。コンドーム箱を使い切るまで発情ピストンした童貞卒業ヲタク僕"
     },
     {
       "id": "work-ipzz677",
-      "displayTitle": "楓カレン出演の先輩との恋愛テーマ作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "手が届かないと諦めていたバイト先の美人すぎる先輩は酔ったらキス魔で…濃厚なベロキス誘惑と背徳浮気性交｜楓カレン",
+      "titleKind": "official_title",
       "performerIds": [
         "kaede-karen"
       ],
@@ -664,12 +684,13 @@
       "editorialSummary": "楓カレン出演のIDEAPOCKET作品。品番IPZZ677、発売日2025年10月14日、レーベル「ティッシュ」、DVD収録時間120分をメーカー公式個別商品ページで照合しています。",
       "verificationSources": [
         "https://ideapocket.com/works/detail/IPZZ677"
-      ]
+      ],
+      "officialTitle": "手が届かないと諦めていたバイト先の美人すぎる先輩は酔ったらキス魔で…濃厚なベロキス誘惑と背徳浮気性交"
     },
     {
       "id": "work-rebd876",
-      "displayTitle": "Julia16 永遠なる美の世界",
-      "titleKind": "official_short_title",
+      "displayTitle": "Julia16 永遠なる美の世界・JULIA｜JULIA",
+      "titleKind": "official_title",
       "performerIds": [
         "julia"
       ],
@@ -688,12 +709,13 @@
       "editorialSummary": "JULIA出演のREbecca作品「Julia16 永遠なる美の世界」。DVD発売日2024年10月3日、品番REBD-876、収録時間76分、レーベルS級アイドルを公式個別ページで確認しています。",
       "verificationSources": [
         "https://rebecca-web.com/detail.php?id=rebd_876"
-      ]
+      ],
+      "officialTitle": "Julia16 永遠なる美の世界・JULIA"
     },
     {
       "id": "work-rebd789",
-      "displayTitle": "Julia15 Bright eroticism",
-      "titleKind": "official_short_title",
+      "displayTitle": "Julia15 Bright eroticism・JULIA｜JULIA",
+      "titleKind": "official_title",
       "performerIds": [
         "julia"
       ],
@@ -712,12 +734,13 @@
       "editorialSummary": "JULIA出演のREbecca作品「Julia15 Bright eroticism」。DVD発売日2023年11月2日、品番REBD-789、収録時間76分、レーベルS級アイドルを公式個別ページで確認しています。",
       "verificationSources": [
         "https://rebecca-web.com/detail.php?id=rebd_789"
-      ]
+      ],
+      "officialTitle": "Julia15 Bright eroticism・JULIA"
     },
     {
       "id": "work-ssis870",
-      "displayTitle": "凪ひかるのローションソープ企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "柔乳Jカップをヌルットロにして殿方に絡める贅沢大量ローションソープ嬢｜凪ひかる",
+      "titleKind": "official_title",
       "performerIds": [
         "nagi-hikaru"
       ],
@@ -736,12 +759,13 @@
       "editorialSummary": "凪ひかる出演のS1作品。DVD発売日2023年10月10日、品番SSIS870、収録時間120分をメーカー公式個別ページで確認しています。公式ページに独立したレーベル項目はないため、レーベルは未確認としています。",
       "verificationSources": [
         "https://s1s1s1.com/works/detail/SSIS870"
-      ]
+      ],
+      "officialTitle": "柔乳Jカップをヌルットロにして殿方に絡める贅沢大量ローションソープ嬢"
     },
     {
       "id": "work-ipz686",
-      "displayTitle": "愛華みれいのドキュメンタリー企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "彼氏（本物）の前で何度もマジイキしちゃいました。｜愛華みれい",
+      "titleKind": "official_title",
       "performerIds": [
         "aika-mirei"
       ],
@@ -766,8 +790,8 @@
     },
     {
       "id": "work-ipz671",
-      "displayTitle": "愛華みれいのインタビュー発・欲求企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "ワタシ！もっと気持ち良くなりたいんですっ！！｜愛華みれい",
+      "titleKind": "official_title",
       "performerIds": [
         "aika-mirei"
       ],
@@ -792,8 +816,8 @@
     },
     {
       "id": "work-ipz652",
-      "displayTitle": "愛華みれいのデビュー作品",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "愛華みれいＡＶデビュー！｜愛華みれい",
+      "titleKind": "official_title",
       "performerIds": [
         "aika-mirei"
       ],
@@ -814,12 +838,12 @@
         "https://ideapocket.com/works/detail/IPZ652?page_from=actress&sys_code=27425",
         "https://ideapocket.com/actress/detail/70718"
       ],
-      "officialTitle": "撮影中に発覚！！アイポケに来たおっとり美人お姉さんは都内の某雀荘で働く現役有名女流雀士だった！？ 愛華みれいＡＶデビュー！"
+      "officialTitle": "愛華みれいＡＶデビュー！"
     },
     {
       "id": "work-ipz467",
-      "displayTitle": "逢坂はるなのデリバリーSEX企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "デリバリーSEX アナタの自宅に国民的アイドル 逢坂はるなをお届けします｜逢坂はるな",
+      "titleKind": "official_title",
       "performerIds": [
         "aisaka-haruna"
       ],
@@ -844,8 +868,8 @@
     },
     {
       "id": "work-ipz450",
-      "displayTitle": "逢坂はるなのソープ体験企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "世界最高級ソープへようこそ｜逢坂はるな",
+      "titleKind": "official_title",
       "performerIds": [
         "aisaka-haruna"
       ],
@@ -870,8 +894,8 @@
     },
     {
       "id": "work-ipz418",
-      "displayTitle": "逢坂はるなの濃厚な接吻とSEX",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "逢坂はるなの濃厚な接吻とSEX｜逢坂はるな",
+      "titleKind": "official_title",
       "performerIds": [
         "aisaka-haruna"
       ],
@@ -896,8 +920,8 @@
     },
     {
       "id": "work-ssis817",
-      "displayTitle": "凪ひかるのJカップ挟射サロン企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "焦らされ焦らされ限界を超えたフル勃起ペニスを至高のパイズリ大射精 凪ひかるのJカップ挟射サロン｜凪ひかる",
+      "titleKind": "official_title",
       "performerIds": [
         "nagi-hikaru"
       ],
@@ -919,12 +943,13 @@
         "https://s1s1s1.com/works/date",
         "https://www.starwhoswho.com/model/shiose",
         "https://www.olenvara.com/hikaru-nagi-3438.html"
-      ]
+      ],
+      "officialTitle": "焦らされ焦らされ限界を超えたフル勃起ペニスを至高のパイズリ大射精 凪ひかるのJカップ挟射サロン"
     },
     {
       "id": "work-ssis784",
-      "displayTitle": "凪ひかるの禁欲・焦らし企画",
-      "titleKind": "editorial_short_title",
+      "displayTitle": "1ヶ月の禁欲と焦らしで感度最高潮の豊満JカップBODYでイキまくる！我慢の果ての大覚醒アクメトランス｜凪ひかる",
+      "titleKind": "official_title",
       "performerIds": [
         "nagi-hikaru"
       ],
@@ -947,7 +972,8 @@
         "https://www.starwhoswho.com/model/shiose",
         "https://olenvara.com/hikaru-nagi-3438.html",
         "https://subtitletrans.com/ja/srt/ssis00784"
-      ]
+      ],
+      "officialTitle": "1ヶ月の禁欲と焦らしで感度最高潮の豊満JカップBODYでイキまくる！我慢の果ての大覚醒アクメトランス"
     }
   ]
 }
