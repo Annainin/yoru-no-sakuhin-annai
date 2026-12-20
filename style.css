@@ -13,3 +13,19 @@
 @media(max-width:380px){.grid{grid-template-columns:1fr}.article-grid{grid-template-columns:1fr}.sitemap-grid{grid-template-columns:1fr}.age-actions{flex-direction:column}.age-actions button{width:100%}}
 
 .badge-corroborated{color:#f0d9a6;background:#3a2d17;border-color:#80633a}
+
+
+.purchase-section{margin:30px 0;padding:22px;border:1px solid rgba(201,164,92,.34);border-radius:14px;background:linear-gradient(140deg,#17283d,#0d1928);box-shadow:0 12px 32px rgba(0,0,0,.16)}
+.purchase-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:17px}
+.purchase-heading h2{margin:0 0 5px;font-size:1.35rem}
+.purchase-heading p{margin:0;color:var(--muted);font-size:.82rem}
+.ad-label{flex:none;padding:4px 10px;border:1px solid rgba(240,217,164,.55);border-radius:5px;color:var(--gold2);font-size:.72rem;font-weight:800;letter-spacing:.04em}
+.purchase-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.purchase-option{display:flex;flex-direction:column;justify-content:space-between;gap:17px;min-width:0;padding:17px;border:1px solid rgba(201,164,92,.28);border-radius:10px;background:rgba(5,12,21,.48)}
+.edition-type{display:inline-block;margin-bottom:7px;padding:2px 9px;border-radius:4px;background:rgba(201,164,92,.16);color:var(--gold2);font-size:.68rem;font-weight:800;letter-spacing:.08em}
+.purchase-option h3{margin:0 0 3px;font-size:1rem;line-height:1.5;color:var(--text)}
+.purchase-option p{margin:0;color:var(--muted);font-size:.78rem}
+.purchase-button{display:flex;justify-content:center;align-items:center;gap:8px;padding:11px 12px;border-radius:7px;background:linear-gradient(130deg,#e5c987,#b48a43);color:#17140e;font-size:.82rem;font-weight:800;text-align:center}
+.purchase-button:hover{color:#17140e;filter:brightness(1.08)}
+.purchase-disclaimer{margin:13px 0 0;color:var(--muted);font-size:.72rem}
+@media(max-width:700px){.purchase-section{padding:17px 14px;margin:24px 0}.purchase-heading h2{font-size:1.16rem}.purchase-options{grid-template-columns:1fr;gap:9px}.purchase-option{flex-direction:row;align-items:center;gap:12px;padding:13px}.purchase-option-copy{min-width:0}.purchase-option h3{font-size:.9rem}.purchase-option p{font-size:.72rem}.purchase-button{flex:none;min-width:126px;padding:10px 8px;font-size:.72rem}}
