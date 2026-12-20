@@ -25,7 +25,9 @@
 .edition-type{display:inline-block;margin-bottom:7px;padding:2px 9px;border-radius:4px;background:rgba(201,164,92,.16);color:var(--gold2);font-size:.68rem;font-weight:800;letter-spacing:.08em}
 .purchase-option h3{margin:0 0 3px;font-size:1rem;line-height:1.5;color:var(--text)}
 .purchase-option p{margin:0;color:var(--muted);font-size:.78rem}
-.purchase-button{display:flex;justify-content:center;align-items:center;gap:8px;padding:11px 12px;border-radius:7px;background:linear-gradient(130deg,#e5c987,#b48a43);color:#17140e;font-size:.82rem;font-weight:800;text-align:center}
-.purchase-button:hover{color:#17140e;filter:brightness(1.08)}
+.purchase-button{position:relative;display:flex;justify-content:center;align-items:center;gap:10px;width:100%;min-height:54px;padding:14px 16px;border:1px solid #ffe6a8;border-radius:10px;background:linear-gradient(135deg,#ffe9a8 0%,#e6bd62 45%,#c18b35 100%);color:#17120a;font-size:.94rem;font-weight:900;letter-spacing:.02em;text-align:center;text-decoration:none;box-shadow:0 5px 16px rgba(201,164,92,.28),inset 0 1px 0 rgba(255,255,255,.65);transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}
+.purchase-button span{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;flex:none;border-radius:50%;background:rgba(35,25,9,.14);font-size:1.05rem;font-weight:900}
+.purchase-button:hover,.purchase-button:focus-visible{color:#17120a;filter:brightness(1.08);transform:translateY(-2px);box-shadow:0 8px 22px rgba(230,189,98,.4),inset 0 1px 0 rgba(255,255,255,.7)}
+.purchase-button:focus-visible{outline:3px solid #fff1c9;outline-offset:3px}
 .purchase-disclaimer{margin:13px 0 0;color:var(--muted);font-size:.72rem}
-@media(max-width:700px){.purchase-section{padding:17px 14px;margin:24px 0}.purchase-heading h2{font-size:1.16rem}.purchase-options{grid-template-columns:1fr;gap:9px}.purchase-option{flex-direction:row;align-items:center;gap:12px;padding:13px}.purchase-option-copy{min-width:0}.purchase-option h3{font-size:.9rem}.purchase-option p{font-size:.72rem}.purchase-button{flex:none;min-width:126px;padding:10px 8px;font-size:.72rem}}
+@media(max-width:700px){.purchase-section{padding:17px 14px;margin:24px 0}.purchase-heading h2{font-size:1.16rem}.purchase-options{grid-template-columns:1fr;gap:9px}.purchase-option{flex-direction:column;align-items:stretch;gap:13px;padding:15px}.purchase-option-copy{min-width:0}.purchase-option h3{font-size:.95rem}.purchase-option p{font-size:.74rem}.purchase-button{width:100%;min-height:52px;padding:13px 12px;font-size:.86rem}}
