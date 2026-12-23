@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "createdAt": "2026-12-23",
   "batch": "01-VR",
-  "status": "partial_review_two_official_pages_verified_eight_pending",
+  "status": "partial_review_two_published_eight_pending",
   "source": "FANZA API candidate records cross-checked against manufacturer official pages",
   "criteria": "Manufacturer official individual product page must confirm title, performer, release date and product code; runtime and label are recorded only when visible.",
   "totals": {
@@ -10,7 +10,7 @@
     "officialProductPageVerified": 2,
     "thirdPartyOnly": 3,
     "officialPageNotLocated": 5,
-    "approvedForPublication": 0
+    "approvedForPublication": 2
   },
   "verifiedWorks": [
     {
@@ -34,7 +34,9 @@
       },
       "note": "IDEAPOCKETメーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを同一ページ上で照合。ページ末尾に出演者は全員18歳以上とのメーカー共通注記あり。",
       "sourceLines": "60-70, 76-102, 152-154",
-      "catalogReady": true
+      "catalogReady": true,
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00396.html"
     },
     {
       "productCode": "ipvr00381",
@@ -57,7 +59,9 @@
       },
       "note": "IDEAPOCKETメーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを同一ページ上で照合。ページ末尾に出演者は全員18歳以上とのメーカー共通注記あり。",
       "sourceLines": "52-62, 66-96, 146-148",
-      "catalogReady": true
+      "catalogReady": true,
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00381.html"
     }
   ],
   "pendingWorks": [
@@ -138,6 +142,6 @@
       "reviewNote": "現時点の検索ではメーカー公式個別商品ページを確認できていない。見つかっていないことは不存在の証明ではない。"
     }
   ],
-  "overallDecision": "IPVR396 and IPVR381 have their core product data confirmed on IDEAPOCKET's manufacturer official individual product pages. Neither has been added to the public catalog yet; publication also requires safe editorial screening and creation of a complete detail-page/performer linkage. The other eight remain on hold until primary-source verification.",
-  "publicCatalogChanged": false
+  "overallDecision": "IPVR396 and IPVR381 were added to catalog version 6.3.20 after manufacturer official product-page verification. The other eight VR candidates remain on hold pending primary-source review.",
+  "publicCatalogChanged": true
 }
