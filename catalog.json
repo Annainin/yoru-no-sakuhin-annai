@@ -1,7 +1,7 @@
 {
-  "version": "6.3.24",
+  "version": "6.3.25",
   "updatedAt": "2026-12-24",
-  "description": "Ver.6.3.24。メーカー公式個別商品ページで確認したVR作品SIVR467・IPVR283を追加。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
+  "description": "Ver.6.3.25。PREMIUM公式個別商品ページで確認した通常作品PRED890を追加。掲載作品40件、出演者21名。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -297,6 +297,20 @@
       "verificationSources": [
         "https://ideapocket.com/actress/detail/835861",
         "https://ideapocket.com/works/detail/IPVR283"
+      ]
+    },
+    {
+      "id": "yuzuriha-karen",
+      "name": "楪カレン",
+      "sourceUrl": "https://premium-beauty.com/actress/detail/800157",
+      "sourceLabel": "PREMIUM公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "PREMIUM公式出演者ページで氏名を確認。掲載作品PRED890はメーカー公式個別商品ページで主要項目を照合済みです。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://premium-beauty.com/actress/detail/800157",
+        "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452"
       ]
     }
   ],
@@ -1474,6 +1488,38 @@
       "imageContentId": "ipvr00283",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipvr00283&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-pred00890",
+      "displayTitle": "〖オナニー特化〗〖じっくりドアップ長回し〗〖激エグ猥褻アングル〗オナニーのためだけに楪カレンのドスケベボディを濃縮撮影した連続中出しセックス記録｜楪カレン",
+      "officialTitle": "〖オナニー特化〗〖じっくりドアップ長回し〗〖激エグ猥褻アングル〗オナニーのためだけに楪カレンのドスケベボディを濃縮撮影した連続中出しセックス記録",
+      "titleKind": "official_title",
+      "performerIds": [
+        "yuzuriha-karen"
+      ],
+      "releaseDate": "2026-09-15",
+      "duration": "120分",
+      "durationMinutes": 120,
+      "productCode": "PRED890",
+      "maker": "PREMIUM",
+      "label": "エレガンス",
+      "workType": "standard",
+      "format": "DVD・ダウンロード＋ストリーミング",
+      "sourceUrl": "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452",
+      "sourceLabel": "PREMIUM公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "PREMIUM公式個別商品ページで正式タイトル・出演者・発売日・DVD品番・収録時間・レーベルを照合。出演者公式プロフィールも確認し、メーカー公式ページの共通注記で出演者が全員18歳以上であることを確認。FANZA API候補日は2026年9月11日だが、メーカー公式商品ページには2026年9月15日と記載。メーカー注記では配信日と発売日が異なる場合があるため、公式DVD発売日を採用。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "楪カレン出演のPREMIUM作品。メーカー公式個別商品ページで正式タイトル、出演者、発売日、品番、収録時間、レーベルを確認しています。",
+      "verificationSources": [
+        "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452",
+        "https://premium-beauty.com/actress/detail/800157"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/pred00890/pred00890pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "pred00890",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dpred00890&af_id=shu1129-990&ch=api"
     }
   ]
 }
