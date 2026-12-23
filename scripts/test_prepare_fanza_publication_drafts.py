@@ -45,7 +45,22 @@ class PublicationDraftTests(unittest.TestCase):
         self.assertEqual(drafts[0]["draftStatus"], "awaiting_human_review")
         self.assertIn("自動公開は禁止", drafts[0]["publicationGate"])
 
-    def test_catalog_duplicate_is_excluded_by_manufacturer_code(self):
+
+    def test_grouped_review_queue_batches_are_supported(self):
+        queue = {"firstBatch": {"standard": [{
+            "productCode": "new00123", "manufacturerProductCode": "NEW123",
+            "maker": "Maker", "imageUrl": "https://example.com/image.jpg",
+            "affiliateUrl": "https://example.com/affiliate",
+        }]}}
+        verification = {"records": [{
+            "productCode": "new00123", "manufacturerProductCode": "NEW123",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "officialTitle": "Official title",
+            "performer": "Performer", "releaseDate": "2026-12-01",
+            "officialUrl": "https://maker.example/works/NEW123",
+        }]}
+        self.assertEqual(len(build_drafts(queue, verification, {"works": []})), 1)
+\n    def test_catalog_duplicate_is_excluded_by_manufacturer_code(self):
         queue = {"records": [{
             "productCode": "pred00890", "manufacturerProductCode": "PRED890",
             "imageUrl": "https://example.com/image.jpg",
