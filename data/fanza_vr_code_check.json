@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-23T14:43:43Z",
+  "source": "DMM Webサービス 商品情報API ItemList keyword exact-code verification",
+  "checks": [
+    {
+      "requestedCode": "MDVR451",
+      "apiReturned": 0,
+      "exactMatchCount": 0,
+      "matches": []
+    },
+    {
+      "requestedCode": "MDVR439",
+      "apiReturned": 0,
+      "exactMatchCount": 0,
+      "matches": []
+    },
+    {
+      "requestedCode": "MDVR398",
+      "apiReturned": 0,
+      "exactMatchCount": 0,
+      "matches": []
+    }
+  ]
+}
