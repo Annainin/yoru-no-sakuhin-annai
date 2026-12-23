@@ -123,9 +123,18 @@
       "verifiedFields": "official title, performer さつき芽衣, release date 2026-08-25, DVD JUR820, runtime 130 minutes, label Madonna",
       "note": "Madonna公式個別商品ページと公式プロフィールを照合。API候補日2026-08-21と公式日付2026-08-25に差があるため公式日付を採用。公式紹介文に言葉で抵抗する描写があるため、同意表現の審査として公開保留。",
       "publicationStatus": "held_editorial_consent_review"
+    },
+    {
+      "productCode": "nsfs00504",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://www.nagae-style.com/works/31930/",
+      "performerSource": "https://www.nagae-style.com/actress/%E4%BF%9D%E7%A7%91%E5%B8%86/",
+      "verifiedFields": "official title, performer 保科希帆, cell release date 2026-08-25, manufacturer code NSFS-504, runtime 106 minutes, official genre 和姦",
+      "note": "ながえSTYLE公式作品ページと公式出演者ページで主要情報を確認。API候補日は2026-08-22、メーカー公式セル発売日は2026-08-25のため公式日付を採用。公式ジャンルは和姦だが、題名に「力づく」の表現があるため編集確認として公開保留。",
+      "publicationStatus": "held_editorial_consent_review"
     }
   ],
-  "overallDecision": "Eight works (six standard and two VR) remain published in catalog v6.3.22. MIDA817, MNGS076 and JUR820 are officially verified but held for age-ambiguous or consent-ambiguous wording. ACHJ093 and IPZZ970/JUR867 remain held for consent/coercion concerns; MNGS079 remains in editorial review. Four standard candidates and eight VR candidates remain pending official-page review.",
+  "overallDecision": "Eight works remain published in catalog v6.3.22. MIDA817, MNGS076, JUR820 and NSFS504 are officially verified but held for age-ambiguous or consent/force-coded wording. ACHJ093 and IPZZ970/JUR867 remain held for consent/coercion concerns; MNGS079 remains in editorial review. Six standard candidates and eight VR candidates remain pending official-page review.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -149,16 +158,16 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 16,
+    "standardCandidatesWithRecordedChecks": 14,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
     "publicationApproved": 8,
     "standardVerifiedAndPublished": 6,
-    "standardOfficialPagesVerified": 13,
-    "standardEditorialHold": 6,
+    "standardOfficialPagesVerified": 14,
+    "standardEditorialHold": 7,
     "standardEditorialReviewPending": 1,
     "standardNoOfficialMatch": 0,
-    "standardUnreviewed": 4
+    "standardUnreviewed": 6
   }
 }
