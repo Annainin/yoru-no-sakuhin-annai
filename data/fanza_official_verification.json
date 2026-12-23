@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-23",
+  "description": "Manufacturer-page checks for FANZA API review candidates. Records here do not by themselves authorize public publication; media-format and final editorial checks remain separate.",
+  "records": [
+    {
+      "productCode": "ipvr00396",
+      "apiProductCode": "ipvr00396",
+      "manufacturerProductCode": "IPVR396",
+      "maker": "アイデアポケット",
+      "officialTitle": "FIRST VR IMPRESSION 篠崎沙帆 解禁　しごできバリキャリ丸の内OLの休日は対照的イチャキス激甘ほんわか彼女 8K VR",
+      "performer": "篠崎沙帆",
+      "releaseDate": "2026-12-23",
+      "duration": "68分",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-23",
+      "officialUrl": "https://ideapocket.com/works/detail/IPVR396",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "発売日",
+        "メーカー品番",
+        "収録時間"
+      ],
+      "remainingChecks": [
+        "DMM API商品との形式・リンク整合性",
+        "サイト掲載用の短縮タイトル",
+        "最終編集・安全性確認"
+      ],
+      "formatNote": "メーカー公式ページはDVD品番IPVR396・収録68分を表示し、FANZA購入欄にはダウンロード+ストリーミングの案内も表示。API側のvideoa商品とDVD版のリンクを混同しないよう、形式別API照合が必要。",
+      "publishable": false
+    }
+  ]
+}
