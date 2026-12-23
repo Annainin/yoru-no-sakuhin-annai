@@ -358,8 +358,22 @@
           "中出し",
           "騎乗位"
         ],
-        "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "verificationStatus": "manufacturer_official_product_page_verified",
+        "reviewStatus": "published_in_catalog",
+        "officialSource": "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452",
+        "performerSource": "https://premium-beauty.com/actress/detail/800157",
+        "officialReleaseDate": "2026-09-15",
+        "verifiedFields": {
+          "officialTitle": "〖オナニー特化〗〖じっくりドアップ長回し〗〖激エグ猥褻アングル〗オナニーのためだけに楪カレンのドスケベボディを濃縮撮影した連続中出しセックス記録",
+          "performer": "楪カレン",
+          "releaseDate": "2026-09-15",
+          "manufacturerProductCode": "PRED890",
+          "runtimeMinutes": 120,
+          "label": "エレガンス",
+          "performerAgeNotice": "メーカー公式ページに出演者は全員18歳以上との共通注記"
+        },
+        "reviewNote": "PREMIUM公式個別商品ページで正式タイトル、出演者、発売日2026年9月15日、DVD品番PRED890、収録時間120分、レーベル「エレガンス」を確認。公式出演者プロフィールも照合。公式ページには出演者全員18歳以上との注記あり。FANZA API候補日は2026年9月11日だが、公式ページはDVD発売日2026年9月15日を表示し、配信日と発売日が異なる場合がある旨の注記もあるため公式日付を採用。",
+        "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-pred00890.html"
       },
       {
         "productCode": "atid00701",
