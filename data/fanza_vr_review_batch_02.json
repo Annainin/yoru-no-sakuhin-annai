@@ -5,11 +5,11 @@
   "source": "FANZA API candidate list cross-checked against S1 manufacturer official page",
   "criteria": "Confirm title, performer, release date, manufacturer product code, runtime and work format on manufacturer official individual product page; verify performer profile separately.",
   "totals": {
-    "checked": 1,
-    "officialProductPageVerified": 1,
+    "checked": 2,
+    "officialProductPageVerified": 2,
     "thirdPartyOnly": 0,
     "officialPageNotLocated": 0,
-    "approvedForPublication": 1
+    "approvedForPublication": 2
   },
   "verifiedWorks": [
     {
@@ -31,7 +31,27 @@
       "officialSourceNotes": "S1公式個別商品ページで主要項目を確認。ページに出演者は全員18歳以上との共通注記あり。",
       "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-sivr467.html",
       "publicationStatus": "published_in_catalog"
+    },
+    {
+      "productCode": "IPVR283",
+      "apiProductCode": "ipvr00283",
+      "apiTitle": "【VR】初8K 発射無制限 即尺即ハメ 天然Gカップ美巨乳「長浜みつり」嬢の極上ソーププレイ超体感VR",
+      "apiPerformer": "長浜みつり",
+      "maker": "アイデアポケット",
+      "officialUrl": "https://ideapocket.com/works/detail/IPVR283",
+      "performerProfileUrl": "https://ideapocket.com/actress/detail/835861",
+      "verifiedFields": {
+        "officialTitle": "初８K　発射無制限　即尺即ハメ 天然Gカップ美巨乳「長浜みつり」嬢の極上ソーププレイ超体感VR",
+        "performer": "長浜みつり",
+        "releaseDate": "2024-11-29",
+        "manufacturerProductCode": "IPVR283",
+        "runtimeMinutes": 79,
+        "label": "IP-VR"
+      },
+      "officialSourceNotes": "IDEAPOCKET公式個別商品ページで主要項目を確認。ページに出演者は全員18歳以上との共通注記あり。",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr283.html",
+      "publicationStatus": "published_in_catalog"
     }
   ],
-  "overallDecision": "SIVR467 matched the FANZA API candidate to S1's official individual product page and the official performer profile. It is suitable for publication as a single-performer VR title. The entry is added to catalog v6.3.23; other VR candidates remain unreviewed or on hold."
+  "overallDecision": "SIVR467 and IPVR283 were matched to their manufacturer official individual product pages and official performer profiles, then added to catalog v6.3.24. Other VR candidates remain unreviewed or on hold."
 }
