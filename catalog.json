@@ -1,7 +1,7 @@
 {
-  "version": "6.3.21",
-  "updatedAt": "2026-12-23",
-  "description": "Ver.6.3.21。メーカー公式個別商品ページで主要情報を照合した通常作品4件を掲載カタログに反映し、詳細・出演者ページとサイトマップを同期。通常作品・VR作品を区分して掲載。",
+  "version": "6.3.22",
+  "updatedAt": "2026-12-24",
+  "description": "Ver.6.3.22。メーカー公式個別商品ページで主要情報を照合した通常作品2件（SNOS486・ATID701）を追加。掲載作品37件、出演者18名。MIDA817は公式確認済みだが年齢表現の編集審査により保留。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -241,6 +241,34 @@
       "verificationSources": [
         "https://s1s1s1.com/actress/detail/851017",
         "https://s1s1s1.com/works/detail/SNOS396"
+      ]
+    },
+    {
+      "id": "aoi-suzu",
+      "name": "蒼井すず",
+      "sourceUrl": "https://s1s1s1.com/actress/detail/872700",
+      "sourceLabel": "メーカー公式出演者プロフィール",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "メーカー公式出演者プロフィールと個別商品ページを確認。掲載作品の主要項目を個別ページで照合済みです。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://s1s1s1.com/actress/detail/872700",
+        "https://s1s1s1.com/works/detail/SNOS486"
+      ]
+    },
+    {
+      "id": "nakamori-nanami",
+      "name": "中森ななみ",
+      "sourceUrl": "https://attackers.net/actress/detail/869426",
+      "sourceLabel": "メーカー公式出演者プロフィール",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "メーカー公式出演者プロフィールと個別商品ページを確認。掲載作品の主要項目を個別ページで照合済みです。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://attackers.net/actress/detail/869426",
+        "https://attackers.net/works/detail/ATID701"
       ]
     }
   ],
@@ -1290,6 +1318,70 @@
       "imageContentId": "snos00396",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00396&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-snos486",
+      "displayTitle": "3本番 初めてのエッチ体験で原石劇変 蒼井すずセカンドAV｜蒼井すず",
+      "officialTitle": "3本番 初めてのエッチ体験で原石劇変 蒼井すずセカンドAV",
+      "titleKind": "official_title",
+      "performerIds": [
+        "aoi-suzu"
+      ],
+      "releaseDate": "2026-11-10",
+      "duration": "150分",
+      "durationMinutes": 150,
+      "productCode": "SNOS00486",
+      "maker": "エスワン ナンバーワンスタイル",
+      "label": "",
+      "workType": "standard",
+      "format": "ダウンロード＋ストリーミング",
+      "sourceUrl": "https://s1s1s1.com/works/detail/SNOS486",
+      "sourceLabel": "メーカー公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "S1公式個別商品ページで正式タイトル、出演者、発売日2026年11月10日、DVD品番SNOS486、収録時間150分を確認。メーカー公式プロフィールと出演者18歳以上の共通注記も確認。FANZA API候補日の2026年11月6日とは差があるため公式日付を採用。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "蒼井すず出演作品。メーカー公式個別商品ページで正式タイトル、出演者、発売日、品番、収録時間を確認しています。",
+      "verificationSources": [
+        "https://s1s1s1.com/works/detail/SNOS486",
+        "https://s1s1s1.com/actress/detail/872700"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/snos00486/snos00486pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "snos00486",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00486&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-atid701",
+      "displayTitle": "以前から好きだった同期入社のちょっと生意気なあの子と二人だけの地方出張。宿泊先で堪らずキスしたらまさかの展開、関西弁の強欲エロ雌だった！｜中森ななみ",
+      "officialTitle": "以前から好きだった同期入社のちょっと生意気なあの子と二人だけの地方出張。宿泊先で堪らずキスしたらまさかの展開、関西弁の強欲エロ雌だった！",
+      "titleKind": "official_title",
+      "performerIds": [
+        "nakamori-nanami"
+      ],
+      "releaseDate": "2026-09-01",
+      "duration": "120分",
+      "durationMinutes": 120,
+      "productCode": "ATID00701",
+      "maker": "アタッカーズ",
+      "label": "淫魔",
+      "workType": "standard",
+      "format": "ダウンロード＋ストリーミング",
+      "sourceUrl": "https://attackers.net/works/detail/ATID701",
+      "sourceLabel": "メーカー公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "ATTACKERS公式個別商品ページで正式タイトル、出演者、発売日2026年9月1日、DVD品番ATID701、収録時間120分、レーベル淫魔を確認。公式プロフィールも確認。FANZA API候補日の2026年8月28日とは差があるため公式日付を採用。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "中森ななみ出演作品。メーカー公式個別商品ページで正式タイトル、出演者、発売日、品番、収録時間を確認しています。",
+      "verificationSources": [
+        "https://attackers.net/works/detail/ATID701",
+        "https://attackers.net/actress/detail/869426"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/atid00701/atid00701pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "atid00701",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Datid00701&af_id=shu1129-990&ch=api"
     }
   ]
 }
