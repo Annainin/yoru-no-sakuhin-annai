@@ -11,6 +11,8 @@ on:
       - 'performer-*.html'
       - 'work-*.html'
       - 'scripts/validate_catalog.py'
+      - 'scripts/triage_fanza_candidates.py'
+      - 'scripts/test_triage_fanza_candidates.py'
       - '.github/workflows/validate-catalog.yml'
 permissions:
   contents: read
@@ -20,5 +22,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Test conservative candidate screening rules
+        run: python3 -m unittest scripts/test_triage_fanza_candidates.py -v
       - name: Validate catalog, detail pages and sitemaps
         run: python3 scripts/validate_catalog.py
