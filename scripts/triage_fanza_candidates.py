@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a conservative, review-only queue from the latest FANZA API candidate batch."""
-import json, re
+import json
+import re
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -13,15 +14,22 @@ RULES = {
     "family_relationship_ambiguity": r"義父|義母|義兄|義妹|義姉|実父|実母|父親|親父|母親|母娘|父娘|近親|親子|兄妹|姉弟|叔父|叔母|祖父|祖母|家族",
     "compilation_or_collection": r"BEST|ベスト|総集編|完全版|コンプリート|コレクション|100タイトル|1000タイトル|全[0-9０-９]+タイトル|[0-9０-９]+タイトル|[0-9０-９]+人全員|ランキング",
 }
-COMPILED = {k: re.compile(v, re.I) for k, v in RULES.items()}
+COMPILED = {name: re.compile(pattern, re.I) for name, pattern in RULES.items()}
+
 
 def is_vr(item):
     genres = item.get("genres") or []
-    return any("VR" in str(g.get("name", "")).upper() for g in genres) or bool(re.search(r"【VR】|\\bVR\\b", item.get("title", ""), re.I))
+    return any("VR" in str(g.get("name", "")).upper() for g in genres) or bool(
+        re.search(r"【VR】|VR", item.get("title", ""), re.I)
+    )
 
-def reasons(item):
-    text = str(item.get("title", "")) + " " + " ".join(str(g.get("name", "")) for g in item.get("genres") or [])
+
+def hold_reasons(item):
+    text = str(item.get("title", "")) + " " + " ".join(
+        str(g.get("name", "")) for g in item.get("genres") or []
+    )
     return [name for name, pattern in COMPILED.items() if pattern.search(text)]
+
 
 def make_record(item, rank, work_type):
     actress = item["actresses"][0]
@@ -56,34 +64,47 @@ def make_record(item, rank, work_type):
         "publishable": False,
     }
 
+
 def main():
     data = json.loads(INPUT.read_text(encoding="utf-8"))
     items = data.get("candidates", [])
     pool = []
     hold_counts = {}
+
     for item in items:
-        item_reasons = reasons(item)
+        item_reasons = hold_reasons(item)
         for reason in item_reasons:
             hold_counts[reason] = hold_counts.get(reason, 0) + 1
+
         actresses = item.get("actresses") or []
         genres = item.get("genres") or []
         single_work = any(g.get("name") == "単体作品" for g in genres)
-        complete = all(item.get(k) for k in ("title", "productCode", "maker", "releaseDate", "imageUrl", "affiliateUrl"))
+        required_fields = ("title", "productCode", "maker", "releaseDate", "imageUrl", "affiliateUrl")
+        complete = all(item.get(key) for key in required_fields)
+
         if len(actresses) == 1 and single_work and complete and not item_reasons:
             pool.append(item)
 
-    pool.sort(key=lambda x: (str(x.get("releaseDate", "")), str(x.get("productCode", ""))), reverse=True)
-    standard = [x for x in pool if not is_vr(x)][:10]
-    vr = [x for x in pool if is_vr(x)][:10]
-    selected = [make_record(x, i + 1, "standard") for i, x in enumerate(standard)]
-    selected += [make_record(x, i + 1, "vr") for i, x in enumerate(vr)]
+    # Keep ordering deterministic: newest release first, then product code ascending.
+    pool.sort(key=lambda x: str(x.get("productCode", "")))
+    pool.sort(key=lambda x: str(x.get("releaseDate", "")), reverse=True)
+
+    standard = [item for item in pool if not is_vr(item)][:10]
+    vr = [item for item in pool if is_vr(item)][:10]
+    selected = [make_record(item, i + 1, "standard") for i, item in enumerate(standard)]
+    selected.extend(make_record(item, i + 1, "vr") for i, item in enumerate(vr))
+
     result = {
         "createdAt": datetime.now(timezone.utc).isoformat(),
         "sourceFile": str(INPUT),
         "source": "FANZA digital/videoa API candidate batch",
         "scanned": len(items),
         "candidatePoolAfterConservativeScreen": len(pool),
-        "priorityBatch": {"standard": len(standard), "vr": len(vr), "total": len(selected)},
+        "priorityBatch": {
+            "standard": len(standard),
+            "vr": len(vr),
+            "total": len(selected),
+        },
         "notSelectedFromCandidatePool": len(pool) - len(selected),
         "holdReasonCountsOverlap": hold_counts,
         "selectionRules": [
@@ -101,9 +122,11 @@ def main():
         ],
         "candidates": selected,
     }
-    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+
+    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Priority review queue: {len(standard)} standard + {len(vr)} VR = {len(selected)}.")
     print("Review-only. Live catalog was NOT changed.")
+
 
 if __name__ == "__main__":
     main()
