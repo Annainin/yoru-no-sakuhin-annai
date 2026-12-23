@@ -224,6 +224,24 @@
       ],
       "outcome": "Second-pass exact-code and official-domain searches did not confirm additional manufacturer-official individual product or performer pages. 13DSVR02041 was reconfirmed only through a third-party reference; no VR candidates were newly approved.",
       "policy": "Keep all eight pending VR candidates unpublished until manufacturer primary-source verification is available."
+    },
+    {
+      "date": "2026-12-24",
+      "productCodes": [
+        "mdvr00464",
+        "13dsvr02041",
+        "vrkm01906",
+        "aqumam00044",
+        "crvr00421",
+        "crvr00416",
+        "fcvr00074",
+        "h_1711devr00036",
+        "madm00221",
+        "h_1758jjgg00005",
+        "bonu00047"
+      ],
+      "outcome": "A further exact-code/performer/maker and official-domain search pass did not establish new manufacturer primary-source verification. Third-party-only references remain insufficient. No publication approvals.",
+      "policy": "Maintain pending status until official manufacturer product and performer sources can be checked."
     }
   ]
 }
