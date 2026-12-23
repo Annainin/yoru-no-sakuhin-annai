@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "description": "Manufacturer-page checks for FANZA API review candidates. Records here do not by themselves authorize public publication; media-format and final editorial checks remain separate.",
   "records": [
     {
@@ -27,6 +27,64 @@
         "最終編集・安全性確認"
       ],
       "formatNote": "メーカー公式ページはDVD品番IPVR396・収録68分を表示し、FANZA購入欄にはダウンロード+ストリーミングの案内も表示。API側のvideoa商品とDVD版のリンクを混同しないよう、形式別API照合が必要。",
+      "publishable": false
+    },
+    {
+      "productCode": "mngs00076",
+      "apiProductCode": "mngs00076",
+      "manufacturerProductCode": "MNGS076",
+      "maker": "ムーディーズ",
+      "officialTitle": "ドコでも即ハメおねだり中出しOKレンタル彼女～恋人代行なのに利用時間が過ぎても帰してくれない性欲ビースト24時～",
+      "performer": "美園和花",
+      "releaseDate": "2026-08-18",
+      "duration": "150分",
+      "label": "MOODYZ ニュージーニアス",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://moodyz.com/works/detail/MNGS076",
+      "performerUrl": "https://moodyz.com/actress/detail/712401",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "公式出演者プロフィール"
+      ],
+      "remainingChecks": [
+        "同意表現の編集審査"
+      ],
+      "publicationHoldReason": "タイトルと公式紹介文に帰宅を妨げる状況を示す表現があり、同意の明確さを確認できないため公開保留。",
+      "publishable": false
+    },
+    {
+      "productCode": "jur00820",
+      "apiProductCode": "jur00820",
+      "manufacturerProductCode": "JUR820",
+      "maker": "マドンナ",
+      "officialTitle": "吹き出る汗、吹き飛ぶ理性―。 宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫ＳＥＸ。",
+      "performer": "さつき芽衣",
+      "releaseDate": "2026-08-25",
+      "duration": "130分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://madonna-av.com/works/detail/JUR820",
+      "performerUrl": "https://madonna-av.com/actress/detail/766281",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "公式出演者プロフィール"
+      ],
+      "remainingChecks": [
+        "同意表現の編集審査"
+      ],
+      "publicationHoldReason": "公式紹介文に言葉で抵抗する描写があり、同意が明確でないため公開保留。",
       "publishable": false
     }
   ]
