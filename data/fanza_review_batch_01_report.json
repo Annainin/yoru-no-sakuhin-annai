@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "createdAt": "2026-12-23",
+  "createdAt": "2026-12-24",
   "batch": "01",
   "status": "review_in_progress_not_publishable",
   "scope": "First review queue: 20 standard candidates and 10 VR candidates",
@@ -68,9 +68,41 @@
       "note": "The API candidate date was 2026-09-18; the manufacturer official page shows 2026-09-22, which is used. The label was not visible on the official product page and remains unconfirmed.",
       "publicationStatus": "published_in_catalog",
       "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-snos396.html"
+    },
+    {
+      "productCode": "mngs00079",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://moodyz.com/works/detail/MNGS079",
+      "verifiedFields": "official title, performer 彩月七緒, release date 2026-11-03, DVD MNGS079, runtime 160 minutes, label MOODYZ ニュージーニアス",
+      "note": "MOODYZ公式個別ページで全主要情報を照合。公開前の編集方針チェックは継続し、現時点では未掲載。",
+      "publicationStatus": "editorial_review_pending"
+    },
+    {
+      "productCode": "achj00093",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://madonna-av.com/works/detail/ACHJ093",
+      "verifiedFields": "official title, performer 神宮寺ナオ, release date 2026-10-13, DVD ACHJ093, runtime 150 minutes, label ACHIJO",
+      "note": "マドンナ公式個別ページで主要情報を照合。作品説明に同意の曖昧さが残るため公開保留。",
+      "publicationStatus": "held_editorial_review"
+    },
+    {
+      "productCode": "ipzz00970",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://ideapocket.com/works/detail/IPZZ970",
+      "verifiedFields": "official title, performer 花咲澪, release date 2026-10-13, DVD IPZZ970, runtime 120 minutes, label ティッシュ",
+      "note": "IDEAPOCKET公式個別ページで主要情報を照合。作品説明に施術の強要・性的強制の記述があるため公開対象外として保留。",
+      "publicationStatus": "held_editorial_coercion"
+    },
+    {
+      "productCode": "jur00867",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://madonna-av.com/works/detail/JUR867",
+      "verifiedFields": "official title, performer 三浦奈々, release date 2026-10-13, DVD JUR867, runtime 140 minutes, label Madonna",
+      "note": "マドンナ公式個別ページで主要情報を照合。作品説明に脅迫を伴う性的強制の記述があるため公開対象外として保留。",
+      "publicationStatus": "held_editorial_coercion"
     }
   ],
-  "overallDecision": "IPVR396, IPVR381, MIDA819, IPZZ982, IDPC010, and SNOS396 have been verified on manufacturer official individual product pages and are published in catalog v6.3.21. Seven VR candidates remain pending. Other standard candidates remain on hold unless individually verified.",
+  "overallDecision": "IPVR396, IPVR381, MIDA819, IPZZ982, IDPC010, SNOS396 remain published. Four additional standard candidates now have official product-page verification; MNGS079 awaits editorial review, while ACHJ093, IPZZ970 and JUR867 are held under the site's consent/coercion policy. Eight VR candidates remain pending.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -94,11 +126,14 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 8,
+    "standardCandidatesWithRecordedChecks": 12,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
     "publicationApproved": 6,
-    "standardVerifiedAndPublished": 4
+    "standardVerifiedAndPublished": 4,
+    "standardOfficialPagesVerified": 8,
+    "standardEditorialHold": 3,
+    "standardEditorialReviewPending": 1
   }
 }
