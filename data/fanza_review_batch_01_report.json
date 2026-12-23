@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-23",
+  "batch": "01",
+  "status": "review_in_progress_not_publishable",
+  "scope": "First review queue: 20 standard candidates and 10 VR candidates",
+  "findings": [
+    {
+      "productCode": "mida00817",
+      "result": "third_party_reference_only",
+      "note": "Search found a third-party award article that repeats the candidate code, title/performer context and a release-date reference. This is not a manufacturer official individual product page and cannot satisfy the site's official-source rule.",
+      "source": "https://note.com/ctrlplus_er/n/n04e94b656ae2",
+      "next": "Locate the exact MIDA-817 individual page on the manufacturer official site; until then keep on hold."
+    },
+    {
+      "productCode": "atid00701",
+      "result": "third_party_reference_only",
+      "note": "Search surfaced third-party database/wiki pages matching the candidate code and performer, but no exact manufacturer official individual product page was confirmed.",
+      "sources": [
+        "https://seesaawiki.jp/av_name/d/ATID-701",
+        "https://www.avbase.net/works/attackers:ATID-701"
+      ],
+      "next": "Search ATTACKERS official site for the exact title/code and confirm all core fields."
+    },
+    {
+      "productCode": "snos00486",
+      "result": "no_exact_match_confirmed",
+      "note": "S1 official site search surfaced a series listing containing an older/other debut title for the performer, not an exact match to this candidate's code/title. Do not treat the artist/series page as product verification.",
+      "source": "https://s1s1s1.com/works/list/series/414",
+      "next": "Locate exact SNOS-486 individual product page."
+    },
+    {
+      "productCode": "idpc00010",
+      "result": "performer_profile_only",
+      "note": "IDEAPOCKET official site confirms the performer profile exists, but the search result did not establish the exact IDPC-010 product page or core product fields.",
+      "source": "https://ideapocket.com/actress/ka?page=2",
+      "next": "Locate exact product page; performer profile alone is insufficient."
+    }
+  ],
+  "overallDecision": "No candidate in this batch is approved for publication on the evidence gathered so far. Keep the public catalog unchanged. Continue exact product-level checks, and hold any item whose title or description suggests age ambiguity, coercion, non-consent, family-role ambiguity, or compilation status.",
+  "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability."
+}
