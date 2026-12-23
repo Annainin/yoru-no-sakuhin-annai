@@ -181,6 +181,36 @@
       ],
       "publicationHoldReason": "メーカー公式紹介文に性的強制を明示する描写があるため、公開対象外として保留。",
       "publishable": false
+    },
+    {
+      "productCode": "pppe00436",
+      "apiProductCode": "pppe00436",
+      "manufacturerProductCode": "PPPE436",
+      "maker": "OPPAI",
+      "officialTitle": "全裸巨乳家政婦",
+      "performer": "三木環奈",
+      "releaseDate": "2026-08-18",
+      "duration": "150分",
+      "label": "OPPAI",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://oppai-av.com/works/detail/PPPE436",
+      "performerUrl": "https://oppai-av.com/actress/detail/848271",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "公式出演者プロフィール",
+        "18歳以上の共通注記"
+      ],
+      "remainingChecks": [],
+      "formatNote": "メーカー公式ページでDVDとダウンロード＋ストリーミングの導線を確認。DMM API候補日は2026-08-14だが、メーカー公式DVD発売日2026-08-18を採用。カタログのアフィリエイトURLはvideoa商品に対応するため、ページ上の購入形式はダウンロード＋ストリーミングのみ表示。",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-pppe00436.html",
+      "publishable": true
     }
   ]
 }
