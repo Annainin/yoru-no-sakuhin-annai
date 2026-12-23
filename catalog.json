@@ -1,7 +1,7 @@
 {
-  "version": "6.3.20",
-  "updatedAt": "2026-12-23",
-  "description": "Ver.6.3.20。メーカー公式個別商品ページで主要情報を照合したVR作品2件を追加。通常作品・VR作品を区分して掲載。",
+  "version": "6.3.21",
+  "updatedAt": "2026-12-24",
+  "description": "Ver.6.3.21。MOODYZ公式個別商品ページで主要情報を照合した作品1件を追加。通常作品・VR作品を区分して掲載。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -185,6 +185,20 @@
       "verificationSources": [
         "https://ideapocket.com/actress/detail/857909",
         "https://ideapocket.com/works/detail/IPVR381"
+      ]
+    },
+    {
+      "id": "himari",
+      "name": "Himari",
+      "sourceUrl": "https://moodyz.com/actress/detail/838922",
+      "sourceLabel": "MOODYZ公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "MOODYZ公式出演者ページおよびMIDA819の公式個別商品ページで氏名を確認。掲載作品はメーカー公式個別商品ページで主要項目を照合済みです。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://moodyz.com/actress/detail/838922",
+        "https://moodyz.com/works/detail/MIDA819"
       ]
     }
   ],
@@ -1107,6 +1121,37 @@
       "imageContentId": "ipvr00381",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipvr00381&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-mida819",
+      "displayTitle": "凄いパイズリ、凄い挟射｜Himari",
+      "titleKind": "official_title",
+      "performerIds": [
+        "himari"
+      ],
+      "releaseDate": "2026-10-20",
+      "duration": "150分",
+      "durationMinutes": 150,
+      "productCode": "MIDA819",
+      "maker": "MOODYZ",
+      "label": "MOODYZ DIVA",
+      "workType": "standard",
+      "format": "DVD",
+      "sourceUrl": "https://moodyz.com/works/detail/MIDA819",
+      "sourceLabel": "MOODYZ公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "MOODYZ公式個別商品ページで正式タイトル、出演者Himari、発売日2026年10月20日、DVD品番MIDA819、収録時間150分、レーベルMOODYZ DIVAを同一ページで照合。DMM API候補の発売日表記と差異があったため、メーカー公式表示の2026年10月20日を採用。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "Himari出演のMOODYZ作品。メーカー公式個別商品ページで作品名、出演者、発売日、品番、収録時間を確認しています。",
+      "verificationSources": [
+        "https://moodyz.com/works/detail/MIDA819"
+      ],
+      "officialTitle": "凄いパイズリ、凄い挟射",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/mida00819/mida00819pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "mida00819",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00819&af_id=shu1129-990&ch=api"
     }
   ]
 }
