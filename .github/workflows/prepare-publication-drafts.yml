@@ -1,0 +1,25 @@
+name: Prepare FANZA publication drafts
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare review-only publication drafts
+        run: python3 scripts/prepare_fanza_publication_drafts.py
+
+      - name: Upload draft file for human review
+        uses: actions/upload-artifact@v4
+        with:
+          name: fanza-publication-drafts
+          path: data/fanza_publication_drafts.json
+          if-no-files-found: error
+          retention-days: 14
