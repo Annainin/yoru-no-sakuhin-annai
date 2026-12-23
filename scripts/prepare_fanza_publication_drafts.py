@@ -40,7 +40,15 @@ def build_drafts(queue_data, verification_data, catalog_data):
         catalog_keys |= code_keys(work.get("apiProductCode"))
         catalog_keys |= code_keys(work.get("id"))
 
-    queue_records = queue_data.get("records", [])
+    # The current review queue groups candidates under firstBatch/secondBatch
+    # by work type. Also accept a flat records array for future schema versions.
+    queue_records = list(queue_data.get("records", []))
+    for batch_name in ("firstBatch", "secondBatch"):
+        batch = queue_data.get(batch_name, {})
+        if isinstance(batch, dict):
+            for group in batch.values():
+                if isinstance(group, list):
+                    queue_records.extend(group)
     drafts = []
     for verified in verification_data.get("records", []):
         if not is_eligible(verified):
