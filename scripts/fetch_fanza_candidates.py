@@ -7,27 +7,40 @@ API_ID = os.environ["DMM_API_ID"]
 AFFILIATE_ID = os.environ["DMM_AFFILIATE_ID"]
 API_URL = "https://api.dmm.com/affiliate/v3/ItemList"
 OUT = Path("data/fanza_candidates.json")
-HITS = 100
+HITS_PER_REQUEST = 100
+SCAN_LIMIT = 500
 
 def fetch(offset):
     params = {
         "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
         "site": "FANZA", "service": "digital", "floor": "videoa",
-        "hits": HITS, "offset": offset, "sort": "rank", "output": "json"
+        "hits": HITS_PER_REQUEST, "offset": offset, "sort": "rank", "output": "json"
     }
     url = API_URL + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
     with urllib.request.urlopen(req, timeout=40) as res:
         return json.load(res)
 
+def first_name(items):
+    if isinstance(items, dict):
+        items = [items]
+    if not isinstance(items, list) or not items:
+        return ""
+    return str(items[0].get("name", "")) if isinstance(items[0], dict) else ""
+
 def main():
     catalog = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
     existing = {str(w.get("productCode", "")).replace("-", "").lower() for w in catalog.get("works", [])}
-    payload = fetch(1)
-    result = payload.get("result", {})
-    items = result.get("items", [])
+    all_items, api_total = [], None
+    for offset in range(1, SCAN_LIMIT + 1, HITS_PER_REQUEST):
+        payload = fetch(offset)
+        result = payload.get("result", {})
+        api_total = result.get("total_count", api_total)
+        all_items.extend(result.get("items", []))
+        time.sleep(0.25)
+
     candidates, skipped, seen = [], 0, set()
-    for item in items:
+    for item in all_items:
         info = item.get("iteminfo") or {}
         code = str(item.get("product_code") or "").strip()
         cid = str(item.get("content_id") or "").strip()
@@ -42,6 +55,9 @@ def main():
         actresses = info.get("actress") or []
         if isinstance(actresses, dict):
             actresses = [actresses]
+        makers = info.get("maker") or []
+        labels = info.get("label") or []
+        genres = info.get("genre") or []
         candidates.append({
             "productCode": code or cid,
             "contentId": cid,
@@ -51,10 +67,10 @@ def main():
             "productUrl": item.get("URL", ""),
             "releaseDate": item.get("date", ""),
             "duration": item.get("volume", ""),
-            "maker": (info.get("maker") or [{}])[0].get("name", "") if isinstance(info.get("maker") or [], list) and info.get("maker") else "",
-            "label": (info.get("label") or [{}])[0].get("name", "") if isinstance(info.get("label") or [], list) and info.get("label") else "",
+            "maker": first_name(makers),
+            "label": first_name(labels),
             "actresses": [{"name": x.get("name", ""), "id": x.get("id", "")} for x in actresses if isinstance(x, dict)],
-            "genres": [{"name": x.get("name", ""), "id": x.get("id", "")} for x in (info.get("genre") or []) if isinstance(x, dict)],
+            "genres": [{"name": x.get("name", ""), "id": x.get("id", "")} for x in genres if isinstance(x, dict)],
             "source": "DMM Webサービス 商品情報API",
             "reviewStatus": "needs_verification"
         })
@@ -62,14 +78,16 @@ def main():
     OUT.write_text(json.dumps({
         "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "source": "FANZA digital/videoa",
-        "requested": HITS,
-        "apiTotalCount": result.get("total_count"),
-        "fetched": len(items),
+        "scanLimit": SCAN_LIMIT,
+        "requestedPerPage": HITS_PER_REQUEST,
+        "apiTotalCount": api_total,
+        "fetched": len(all_items),
         "newCandidates": len(candidates),
         "skippedExistingOrIncomplete": skipped,
         "candidates": candidates
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Fetched {len(items)} API items; {len(candidates)} new candidates; {skipped} skipped.")
+    vr_count = sum(1 for x in candidates if any("VR" in str(g.get("name", "")).upper() for g in x["genres"]))
+    print(f"Scanned {len(all_items)} API items; {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
     print("Saved review-only candidates to data/fanza_candidates.json. Live catalog was NOT changed.")
 
 if __name__ == "__main__":
