@@ -1,7 +1,7 @@
 {
-  "version": "6.3.23",
+  "version": "6.3.24",
   "updatedAt": "2026-12-24",
-  "description": "Ver.6.3.23。S1公式個別商品ページで確認したVR作品SIVR467を追加。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
+  "description": "Ver.6.3.24。メーカー公式個別商品ページで確認したVR作品SIVR467・IPVR283を追加。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -283,6 +283,20 @@
       "verificationSources": [
         "https://s1s1s1.com/actress/detail/860136",
         "https://s1s1s1.com/works/detail/SIVR467"
+      ]
+    },
+    {
+      "id": "nagahama-mitsuri",
+      "name": "長浜みつり",
+      "sourceUrl": "https://ideapocket.com/actress/detail/835861",
+      "sourceLabel": "IDEAPOCKET公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "IDEAPOCKET公式出演者ページとIPVR283の個別商品ページで氏名を確認。掲載作品はメーカー公式個別商品ページで主要項目を照合済みです。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://ideapocket.com/actress/detail/835861",
+        "https://ideapocket.com/works/detail/IPVR283"
       ]
     }
   ],
@@ -1428,6 +1442,38 @@
       "imageContentId": "sivr00467",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsivr00467&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-ipvr283",
+      "displayTitle": "初８K　発射無制限　即尺即ハメ 天然Gカップ美巨乳「長浜みつり」嬢の極上ソーププレイ超体感VR",
+      "officialTitle": "初８K　発射無制限　即尺即ハメ 天然Gカップ美巨乳「長浜みつり」嬢の極上ソーププレイ超体感VR",
+      "titleKind": "official_title",
+      "performerIds": [
+        "nagahama-mitsuri"
+      ],
+      "releaseDate": "2024-11-29",
+      "duration": "79分",
+      "durationMinutes": 79,
+      "productCode": "IPVR283",
+      "maker": "アイデアポケット",
+      "label": "IP-VR",
+      "workType": "vr",
+      "format": "DVD・ダウンロード＋ストリーミング",
+      "sourceUrl": "https://ideapocket.com/works/detail/IPVR283",
+      "sourceLabel": "IDEAPOCKET公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "IDEAPOCKET公式個別商品ページで正式タイトル・出演者・発売日・品番・収録時間・レーベルを同一ページで照合。メーカー公式ページには出演者は全員18歳以上との共通注記があります。FANZA API候補とも品番・出演者・発売日が一致しています。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "長浜みつり出演のIDEAPOCKET VR作品。メーカー公式個別商品ページで正式タイトル、出演者、発売日、品番、収録時間を確認しています。",
+      "verificationSources": [
+        "https://ideapocket.com/works/detail/IPVR283",
+        "https://ideapocket.com/actress/detail/835861"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/ipvr00283/ipvr00283pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "ipvr00283",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipvr00283&af_id=shu1129-990&ch=api"
     }
   ]
 }
