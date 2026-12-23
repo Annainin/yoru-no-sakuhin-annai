@@ -35,9 +35,19 @@
       "note": "IDEAPOCKET official site confirms the performer profile exists, but the search result did not establish the exact IDPC-010 product page or core product fields.",
       "source": "https://ideapocket.com/actress/ka?page=2",
       "next": "Locate exact product page; performer profile alone is insufficient."
+    },
+    {
+      "productCode": "mida00819",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://moodyz.com/works/detail/MIDA819",
+      "verifiedFields": "official title 凄いパイズリ、凄い挟射, performer Himari, release date 2026-10-20, DVD product code MIDA819, runtime 150 minutes, label MOODYZ DIVA",
+      "note": "The DMM API candidate date was 2026-10-16, but the manufacturer's official individual page shows 2026-10-20; the catalog uses the official date. Performer profile is also confirmed on the official MOODYZ profile page.",
+      "performerSource": "https://moodyz.com/actress/detail/838922",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-mida819.html"
     }
   ],
-  "overallDecision": "IPVR396 and IPVR381 have been verified on manufacturer official individual product pages and are published in catalog v6.3.20. Eight VR candidates remain pending. The standard candidates are still on hold.",
+  "overallDecision": "IPVR396, IPVR381, and MIDA819 have been verified on manufacturer official individual product pages and are published in catalog v6.3.21. Seven VR candidates remain pending. Standard candidates remain on hold unless individually verified.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -61,10 +71,11 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 4,
+    "standardCandidatesWithRecordedChecks": 5,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
-    "publicationApproved": 2
+    "publicationApproved": 3,
+    "standardVerifiedAndPublished": 1
   }
 }
