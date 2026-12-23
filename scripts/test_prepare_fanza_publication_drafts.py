@@ -1,0 +1,65 @@
+import unittest
+
+from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible
+
+
+class PublicationDraftTests(unittest.TestCase):
+    def test_zero_padded_api_code_matches_official_code(self):
+        self.assertIn("pred890", code_keys("pred00890"))
+        self.assertIn("pred890", code_keys("PRED890"))
+
+    def test_published_catalog_item_is_not_drafted(self):
+        verified = {
+            "productCode": "pred00890", "manufacturerProductCode": "PRED890",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "publicationStatus": "published_in_catalog",
+        }
+        self.assertFalse(is_eligible(verified))
+
+    def test_held_item_is_not_drafted(self):
+        verified = {
+            "verificationStatus": "official_maker_product_page", "publishable": False,
+            "remainingChecks": [], "publicationHoldReason": "hold",
+        }
+        self.assertFalse(is_eligible(verified))
+
+    def test_cleared_unpublished_candidate_becomes_draft_only(self):
+        queue = {"records": [{
+            "productCode": "new00123", "apiProductCode": "new00123",
+            "manufacturerProductCode": "NEW123", "maker": "Maker",
+            "imageUrl": "https://example.com/image.jpg",
+            "affiliateUrl": "https://example.com/affiliate",
+            "formatCandidate": "配信",
+        }]}
+        verification = {"records": [{
+            "productCode": "new00123", "manufacturerProductCode": "NEW123",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "officialTitle": "Official title",
+            "performer": "Performer", "maker": "Maker", "releaseDate": "2026-12-01",
+            "officialUrl": "https://maker.example/works/NEW123",
+            "verifiedFields": ["title", "performer"],
+        }]}
+        catalog = {"works": []}
+        drafts = build_drafts(queue, verification, catalog)
+        self.assertEqual(len(drafts), 1)
+        self.assertEqual(drafts[0]["draftStatus"], "awaiting_human_review")
+        self.assertIn("自動公開は禁止", drafts[0]["publicationGate"])
+
+    def test_catalog_duplicate_is_excluded_by_manufacturer_code(self):
+        queue = {"records": [{
+            "productCode": "pred00890", "manufacturerProductCode": "PRED890",
+            "imageUrl": "https://example.com/image.jpg",
+            "affiliateUrl": "https://example.com/affiliate",
+        }]}
+        verification = {"records": [{
+            "productCode": "pred00890", "manufacturerProductCode": "PRED890",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "officialTitle": "Title", "performer": "Name",
+            "releaseDate": "2026-09-15", "officialUrl": "https://maker.example",
+        }]}
+        catalog = {"works": [{"productCode": "PRED890"}]}
+        self.assertEqual(build_drafts(queue, verification, catalog), [])
+
+
+if __name__ == "__main__":
+    unittest.main()
