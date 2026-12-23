@@ -13,6 +13,8 @@ on:
       - 'scripts/validate_catalog.py'
       - 'scripts/triage_fanza_candidates.py'
       - 'scripts/test_triage_fanza_candidates.py'
+      - 'scripts/prepare_fanza_publication_drafts.py'
+      - 'scripts/test_prepare_fanza_publication_drafts.py'
       - '.github/workflows/validate-catalog.yml'
 permissions:
   contents: read
@@ -24,5 +26,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Test conservative candidate screening rules
         run: python3 -m unittest scripts/test_triage_fanza_candidates.py -v
+      - name: Test safe publication draft preparation
+        run: python3 -m unittest scripts/test_prepare_fanza_publication_drafts.py -v
       - name: Validate catalog, detail pages and sitemaps
         run: python3 scripts/validate_catalog.py
