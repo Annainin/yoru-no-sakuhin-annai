@@ -519,8 +519,23 @@
           "フェラ",
           "主観"
         ],
-        "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "verificationStatus": "manufacturer_official_product_page",
+        "reviewStatus": "official_page_verified_pending_publication",
+        "officialVerification": {
+          "result": "manufacturer_official_product_page_verified",
+          "officialUrl": "https://ideapocket.com/works/detail/IPVR396",
+          "verifiedFields": {
+            "officialTitle": "FIRST VR IMPRESSION 篠崎沙帆 解禁　しごできバリキャリ丸の内OLの休日は対照的イチャキス激甘ほんわか彼女 8K VR",
+            "performer": "篠崎沙帆",
+            "releaseDate": "2026-12-23",
+            "manufacturerProductCode": "IPVR396",
+            "runtimeMinutes": 68,
+            "label": "IP-VR"
+          },
+          "note": "IDEAPOCKETメーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを同一ページ上で照合。ページ末尾に出演者は全員18歳以上とのメーカー共通注記あり。",
+          "sourceLines": "60-70, 76-102, 152-154",
+          "catalogReady": true
+        }
       },
       {
         "productCode": "mdvr00464",
@@ -545,7 +560,7 @@
           "長身"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_not_located_pending"
       },
       {
         "productCode": "13dsvr02041",
@@ -569,7 +584,12 @@
           "コスプレ"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "third_party_only_pending_official_page",
+        "reviewNote": {
+          "result": "third_party_reference_only",
+          "note": "第三者Wikiでは同じVR作品とSOD品番3DSVR-2041の関連が示されたが、メーカー公式個別商品ページは未確認。API上の配信コード13dsvr02041との対応もメーカー一次情報で再確認が必要。",
+          "source": "https://seesaawiki.jp/av_name/d/3DSVR-2041"
+        }
       },
       {
         "productCode": "vrkm01906",
@@ -592,7 +612,12 @@
           "主観"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "third_party_only_pending_official_page",
+        "reviewNote": {
+          "result": "third_party_listing_only",
+          "note": "第三者の出演者作品一覧にVRKM-1906の掲載はあるが、メーカー公式個別商品ページでの照合は未完了。",
+          "source": "https://javcodewiki.com/en/star/2309.html"
+        }
       },
       {
         "productCode": "aqumam00044",
@@ -617,7 +642,7 @@
           "痴女"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_not_located_pending"
       },
       {
         "productCode": "ipvr00381",
@@ -641,8 +666,23 @@
           "エステ",
           "主観"
         ],
-        "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "verificationStatus": "manufacturer_official_product_page",
+        "reviewStatus": "official_page_verified_pending_publication",
+        "officialVerification": {
+          "result": "manufacturer_official_product_page_verified",
+          "officialUrl": "https://ideapocket.com/works/detail/IPVR381",
+          "verifiedFields": {
+            "officialTitle": "ワンランク上のオンナに癒されたいーー。エロティックな空気と柔らかいJカップおっぱいに包まれる極上の昇天射精をアナタに… 神乳密着メンズエステ",
+            "performer": "ひなの花音",
+            "releaseDate": "2026-08-06",
+            "manufacturerProductCode": "IPVR381",
+            "runtimeMinutes": 77,
+            "label": "IP-VR"
+          },
+          "note": "IDEAPOCKETメーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを同一ページ上で照合。ページ末尾に出演者は全員18歳以上とのメーカー共通注記あり。",
+          "sourceLines": "52-62, 66-96, 146-148",
+          "catalogReady": true
+        }
       },
       {
         "productCode": "crvr00421",
@@ -671,7 +711,7 @@
           "お姉さん"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_not_located_pending"
       },
       {
         "productCode": "crvr00416",
@@ -700,7 +740,12 @@
           "メイド"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "third_party_only_pending_official_page",
+        "reviewNote": {
+          "result": "third_party_reference_only",
+          "note": "第三者サイトで品番・出演者・発売日の記載は確認できたが、CRYSTAL VRメーカー公式個別ページは未確認。",
+          "source": "https://18asiaworld.com/work/crvr-416/?lang=en"
+        }
       },
       {
         "productCode": "fcvr00074",
@@ -725,7 +770,7 @@
           "尻フェチ"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_not_located_pending"
       },
       {
         "productCode": "h_1711devr00036",
@@ -747,7 +792,7 @@
           "8KVR"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_not_located_pending"
       }
     ]
   }
