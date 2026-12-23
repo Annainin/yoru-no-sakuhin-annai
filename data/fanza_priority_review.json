@@ -458,8 +458,8 @@
         "主観"
       ],
       "informationSource": "DMM Webサービス 商品情報API",
-      "verificationStatus": "pending_official_maker_check",
-      "manufacturerOfficialUrl": null,
+      "verificationStatus": "official_maker_product_page",
+      "manufacturerOfficialUrl": "https://ideapocket.com/works/detail/IPVR396",
       "reviewChecklist": [
         "メーカー公式個別商品ページで正式タイトルを確認",
         "出演者名を確認",
@@ -468,7 +468,22 @@
         "作品区分と安全性を確認",
         "確認日を記録"
       ],
-      "publishable": false
+      "publishable": false,
+      "officialCheckedAt": "2026-12-23",
+      "officiallyVerifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "発売日",
+        "メーカー品番",
+        "収録時間"
+      ],
+      "officialProductCode": "IPVR396",
+      "officialDuration": "68分",
+      "remainingChecks": [
+        "DMM API商品との形式・リンク整合性",
+        "サイト掲載用の短縮タイトル",
+        "最終編集・安全性確認"
+      ]
     },
     {
       "reviewRank": 2,
