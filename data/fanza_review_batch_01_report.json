@@ -31,10 +31,13 @@
     },
     {
       "productCode": "idpc00010",
-      "result": "performer_profile_only",
-      "note": "IDEAPOCKET official site confirms the performer profile exists, but the search result did not establish the exact IDPC-010 product page or core product fields.",
-      "source": "https://ideapocket.com/actress/ka?page=2",
-      "next": "Locate exact product page; performer profile alone is insufficient."
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://ideapocket.com/works/detail/IDPC010",
+      "performerSource": "https://ideapocket.com/actress/detail/874787",
+      "verifiedFields": "official title, performer 希月あまね, release date 2026-11-03, DVD product code IDPC010, runtime 120 minutes, label ティッシュ",
+      "note": "The previously recorded performer-profile-only status is superseded by this exact official product page check. The API candidate date was 2026-10-30; the official date 2026-11-03 is used.",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-idpc010.html"
     },
     {
       "productCode": "mida00819",
@@ -45,9 +48,29 @@
       "performerSource": "https://moodyz.com/actress/detail/838922",
       "publicationStatus": "published_in_catalog",
       "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-mida819.html"
+    },
+    {
+      "productCode": "ipzz00982",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://ideapocket.com/works/detail/IPZZ982",
+      "performerSource": "https://ideapocket.com/actress/detail/831643",
+      "verifiedFields": "official title, performer 明日葉みつは, release date 2026-11-03, DVD product code IPZZ982, runtime 150 minutes, label ティッシュ",
+      "note": "The API candidate date was 2026-10-30; the manufacturer official page shows 2026-11-03, which is used in the catalog.",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipzz982.html"
+    },
+    {
+      "productCode": "snos00396",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://s1s1s1.com/works/detail/SNOS396",
+      "performerSource": "https://s1s1s1.com/actress/detail/851017",
+      "verifiedFields": "official title, performer みなみ羽琉, release date 2026-09-22, DVD product code SNOS396, runtime 120 minutes; label not confirmed",
+      "note": "The API candidate date was 2026-09-18; the manufacturer official page shows 2026-09-22, which is used. The label was not visible on the official product page and remains unconfirmed.",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-snos396.html"
     }
   ],
-  "overallDecision": "IPVR396, IPVR381, and MIDA819 have been verified on manufacturer official individual product pages and are published in catalog v6.3.21. Seven VR candidates remain pending. Standard candidates remain on hold unless individually verified.",
+  "overallDecision": "IPVR396, IPVR381, MIDA819, IPZZ982, IDPC010, and SNOS396 have been verified on manufacturer official individual product pages and are published in catalog v6.3.21. Seven VR candidates remain pending. Other standard candidates remain on hold unless individually verified.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -71,11 +94,11 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 5,
+    "standardCandidatesWithRecordedChecks": 8,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
-    "publicationApproved": 3,
-    "standardVerifiedAndPublished": 1
+    "publicationApproved": 6,
+    "standardVerifiedAndPublished": 4
   }
 }
