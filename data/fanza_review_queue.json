@@ -620,6 +620,12 @@
             "date": "2026-12-24",
             "searchStatus": "third_party_metadata_found_official_page_not_verified",
             "note": "2026-12-24再調査。第三者データベースではMADM-221／桜野桃／クリスタル映像／2026-08-11／131分の候補情報を確認。ただしメーカー公式個別商品ページ・公式出演者プロフィールの一次情報を取得できず、第三者情報のみでは掲載しない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "桜野桃・MADM221・Crystal映像の組合せを再検索。メーカー公式個別商品ページおよび公式プロフィールを確認できず。第三者情報のみのため未確認を維持。"
           }
         ],
         "lastResearchedAt": "2026-12-24"
@@ -655,6 +661,12 @@
             "date": "2026-12-24",
             "searchStatus": "third_party_metadata_found_official_page_not_verified",
             "note": "2026-12-24再調査。第三者データベースではJJGG-005／竹内美雨／ぎがdeれいん／2026-08-08／102分の候補情報を確認。ただしメーカー公式個別商品ページ・公式出演者プロフィールの一次情報を取得できず、第三者情報のみでは掲載しない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "竹内美雨・JJGG005・ぎがdeれいんの組合せを再検索。メーカー公式個別商品ページおよび公式プロフィールを確認できず。第三者情報のみのため未確認を維持。"
           }
         ],
         "lastResearchedAt": "2026-12-24"
@@ -687,6 +699,12 @@
             "date": "2026-12-24",
             "searchStatus": "official_page_not_located",
             "note": "2026-12-24再調査。BONU-047／新村あかりについて、品番・出演者の組み合わせを確認できるメーカー公式個別商品ページおよび公式プロフィールを特定できず。検索結果に出た第三者情報も一次情報として採用せず、未確認のまま保留。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "新村あかり・BONU047・煩悩組/妄想族の組合せを再検索。信頼できるメーカー公式個別商品ページまたは公式プロフィールを確認できず。未確認を維持。"
           }
         ],
         "lastResearchedAt": "2026-12-24"
@@ -766,6 +784,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "品番・出演者名・メーカー名を組み合わせて公式ドメインを優先検索。メーカー公式の個別商品ページ／出演者プロフィールを確認できる一次情報は今回の検索結果から得られず。既存の第三者情報は公式照合の代替にしない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "白川美玲・MDVR464・MOODYZの組合せ、およびMOODYZ公式ドメインを対象に再検索。公式個別商品ページを検索結果から確認できず。第三者情報のみでは未確認扱いを維持。"
           }
         ]
       },
@@ -804,6 +828,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "検索結果で第三者Wikiに配信コード13DSVR02041とメーカー品番3DSVR-2041の対応、鳥羽いく、SODVR、2026-11-16の記載を再確認。SOD公式個別ページまたはメーカー公式一次情報は検索結果から確認できず。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "鳥羽いく・13DSVR02041/3DSVR-2041・SODの組合せを再検索。第三者Wiki上の配信品番対応は確認できるが、SOD公式一次情報は未確認。配信コードとメーカー品番の対応を公式照合できるまで保留。"
           }
         ]
       },
@@ -841,6 +871,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "品番・出演者名・メーカー名を組み合わせて公式ドメインを優先検索。メーカー公式の個別商品ページ／出演者プロフィールを確認できる一次情報は今回の検索結果から得られず。既存の第三者情報は公式照合の代替にしない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "響蓮・VRKM1906・KMPの組合せを再検索。メーカー公式個別商品ページまたは公式プロフィールを確認できず。第三者作品一覧のみでは掲載不可。"
           }
         ]
       },
@@ -875,6 +911,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "品番・出演者名・メーカー名を組み合わせて公式ドメインを優先検索。メーカー公式の個別商品ページ／出演者プロフィールを確認できる一次情報は今回の検索結果から得られず。既存の第三者情報は公式照合の代替にしない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "小早川怜子・AQUAMAM00044・AQUAの組合せを再検索。公式個別商品ページを確認できず。API候補情報のみの状態を維持。"
           }
         ]
       },
@@ -955,6 +997,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "品番・出演者名・メーカー名を組み合わせて公式ドメインを優先検索。メーカー公式の個別商品ページ／出演者プロフィールを確認できる一次情報は今回の検索結果から得られず。既存の第三者情報は公式照合の代替にしない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "善場まみ・CRVR421・CRYSTAL VRの組合せを再検索。公式個別商品ページを確認できず。API候補情報のみの状態を維持。"
           }
         ]
       },
@@ -998,6 +1046,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "品番・出演者名・メーカー名を組み合わせて公式ドメインを優先検索。メーカー公式の個別商品ページ／出演者プロフィールを確認できる一次情報は今回の検索結果から得られず。既存の第三者情報は公式照合の代替にしない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "逢沢みゆ・CRVR416・CRYSTAL VRの組合せを再検索。第三者サイトの品番・出演者・発売日情報は見つかるが、メーカー公式一次情報は未確認。"
           }
         ]
       },
@@ -1032,6 +1086,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "品番・出演者名・メーカー名を組み合わせて公式ドメインを優先検索。メーカー公式の個別商品ページ／出演者プロフィールを確認できる一次情報は今回の検索結果から得られず。既存の第三者情報は公式照合の代替にしない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "響蓮・FCVR074・Fitchの組合せを再検索。メーカー公式個別商品ページを確認できず。API候補情報のみの状態を維持。"
           }
         ]
       },
@@ -1063,6 +1123,12 @@
             "method": "exact product code + performer + maker; official-domain targeted search",
             "outcome": "no_new_official_source_confirmed",
             "detail": "品番・出演者名・メーカー名を組み合わせて公式ドメインを優先検索。メーカー公式の個別商品ページ／出演者プロフィールを確認できる一次情報は今回の検索結果から得られず。既存の第三者情報は公式照合の代替にしない。"
+          },
+          {
+            "date": "2026-12-24",
+            "method": "exact code + performer + maker; targeted official-domain search",
+            "outcome": "no_new_official_primary_source_confirmed",
+            "detail": "結月りあ・DEVR036・DOCの組合せを再検索。第三者掲載情報以外にメーカー公式個別商品ページを確認できず。"
           }
         ]
       }
@@ -1149,6 +1215,12 @@
       "scope": "8 pending VR candidates",
       "outcome": "No additional manufacturer-official individual product or performer pages confirmed. 13DSVR02041 third-party code mapping reconfirmed only; all eight remain pending and unpublished.",
       "policy": "Do not promote third-party metadata to official verification; retain existing publication status."
+    },
+    {
+      "date": "2026-12-24",
+      "scope": "second-pass research: 8 VR + 3 standard pending candidates",
+      "outcome": "No new manufacturer-official product pages or performer profiles confirmed. Third-party listings for 13DSVR02041 and CRVR00416 remain secondary references only. No candidates approved for publication.",
+      "policy": "Do not publish based on API or third-party metadata alone."
     }
   ]
 }
