@@ -1,0 +1,25 @@
+name: Check previously removed VR products
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check-vr-codes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check exact VR product codes through FANZA API
+        env:
+          DMM_API_ID: ${{ secrets.DMM_API_ID }}
+          DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
+        run: python scripts/check_fanza_vr_codes.py
+      - name: Commit check report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fanza_vr_code_check.json
+          git commit -m "Check previously removed VR products via FANZA API" || echo "No changes to commit"
+          git push
