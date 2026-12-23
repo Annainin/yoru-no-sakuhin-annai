@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 
 INPUT = Path("data/fanza_candidates.json")
 OUTPUT = Path("data/fanza_priority_review.json")
+VERIFICATION_LOG = Path("data/fanza_official_verification.json")
 
 RULES = {
     "age_or_school_ambiguity": r"女子校生|女子高生|高校|中学|小学生|未成年|少女|児童|幼女|ＪＫ|JK|J○|Ｊ○|J●|制服|学生|勉強|成績|教育ママ|保母|保育|部員|ブルマ|体操服|家庭教師|保健室|ランドセル|幼なじみ|幼馴染|思春期|学生寮|学園|生徒|教室|スクール|女子大生",
@@ -93,6 +94,28 @@ def main():
     vr = [item for item in pool if is_vr(item)][:10]
     selected = [make_record(item, i + 1, "standard") for i, item in enumerate(standard)]
     selected.extend(make_record(item, i + 1, "vr") for i, item in enumerate(vr))
+
+    # Preserve manually checked manufacturer-page confirmations across future scans.
+    if VERIFICATION_LOG.exists():
+        verification_data = json.loads(VERIFICATION_LOG.read_text(encoding="utf-8"))
+        verified_by_code = {
+            re.sub(r"[^a-z0-9]", "", str(row.get("productCode", "")).lower()): row
+            for row in verification_data.get("records", [])
+        }
+        for record in selected:
+            key = re.sub(r"[^a-z0-9]", "", str(record.get("productCode", "")).lower())
+            verified = verified_by_code.get(key)
+            if verified:
+                record.update({
+                    "verificationStatus": verified.get("verificationStatus", "pending_official_maker_check"),
+                    "manufacturerOfficialUrl": verified.get("officialUrl"),
+                    "officialCheckedAt": verified.get("checkedAt"),
+                    "officiallyVerifiedFields": verified.get("verifiedFields", []),
+                    "officialProductCode": verified.get("manufacturerProductCode"),
+                    "officialDuration": verified.get("duration"),
+                    "remainingChecks": verified.get("remainingChecks", []),
+                    "publishable": bool(verified.get("publishable", False)),
+                })
 
     result = {
         "createdAt": datetime.now(timezone.utc).isoformat(),
