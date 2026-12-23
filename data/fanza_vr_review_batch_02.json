@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-24",
+  "batch": "VR-02",
+  "source": "FANZA API candidate list cross-checked against S1 manufacturer official page",
+  "criteria": "Confirm title, performer, release date, manufacturer product code, runtime and work format on manufacturer official individual product page; verify performer profile separately.",
+  "totals": {
+    "checked": 1,
+    "officialProductPageVerified": 1,
+    "thirdPartyOnly": 0,
+    "officialPageNotLocated": 0,
+    "approvedForPublication": 1
+  },
+  "verifiedWorks": [
+    {
+      "productCode": "SIVR467",
+      "apiProductCode": "sivr00467",
+      "apiTitle": "【VR】VR NO.1 STYLE 紫堂るい 解禁 アナザーストーリー 家庭教師が憧れの天然Icupグラビアアイドルだったら…",
+      "apiPerformer": "紫堂るい",
+      "maker": "エスワン ナンバーワンスタイル",
+      "officialUrl": "https://s1s1s1.com/works/detail/SIVR467",
+      "performerProfileUrl": "https://s1s1s1.com/actress/detail/860136",
+      "verifiedFields": {
+        "officialTitle": "VR NO.1 STYLE 紫堂るい 解禁　アナザーストーリー 家庭教師が憧れの天然Icupグラビアアイドルだったら…",
+        "performer": "紫堂るい",
+        "releaseDate": "2026-02-04",
+        "manufacturerProductCode": "SIVR467",
+        "runtimeMinutes": 113,
+        "series": "S1 VR"
+      },
+      "officialSourceNotes": "S1公式個別商品ページで主要項目を確認。ページに出演者は全員18歳以上との共通注記あり。",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-sivr467.html",
+      "publicationStatus": "published_in_catalog"
+    }
+  ],
+  "overallDecision": "SIVR467 matched the FANZA API candidate to S1's official individual product page and the official performer profile. It is suitable for publication as a single-performer VR title. The entry is added to catalog v6.3.23; other VR candidates remain unreviewed or on hold."
+}
