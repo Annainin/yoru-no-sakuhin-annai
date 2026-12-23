@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Build a conservative, review-only queue from the latest FANZA API candidate batch."""
+import json, re
+from pathlib import Path
+from datetime import datetime, timezone
+
+INPUT = Path("data/fanza_candidates.json")
+OUTPUT = Path("data/fanza_priority_review.json")
+
+RULES = {
+    "age_or_school_ambiguity": r"女子校生|女子高生|高校|中学|小学生|未成年|少女|児童|幼女|ＪＫ|JK|J○|Ｊ○|J●|制服|学生|勉強|成績|教育ママ|保母|保育|部員|ブルマ|体操服|家庭教師|保健室|ランドセル|幼なじみ|幼馴染|思春期|学生寮|学園|生徒|教室|スクール|女子大生",
+    "coercion_or_criminal_theme": r"強制|強●|監禁|痴漢|凌辱|レイプ|レ●プ|無理やり|抵抗|嫌が|睡眠|昏睡|泥酔|盗撮|隠し撮り|拉致|強姦|暴行|不意打ち|つけ回し|つけまわし|戸惑|泣き叫|脅迫|弱みを握|言いなり|逆らえ|無断|ハメ撮り|盗み撮り|辱め|羞恥|力づく|力ずく|強要|させられ|逃げ|嫌だ|嫌なのに|帰してくれない|帰さない|捕食|声が出せない|気絶|薬漬け|奴隷|奴●|脅す|脅|黙って|痛めつけ|拘束|縛り|縛|折檻|強引|襲う|襲われ|NTR|寝取られ|媚薬|理解らせ|調教|服従|支配|洗脳|薬で|追い込|屈服|お仕置|監視|ストーカー",
+    "family_relationship_ambiguity": r"義父|義母|義兄|義妹|義姉|実父|実母|父親|親父|母親|母娘|父娘|近親|親子|兄妹|姉弟|叔父|叔母|祖父|祖母|家族",
+    "compilation_or_collection": r"BEST|ベスト|総集編|完全版|コンプリート|コレクション|100タイトル|1000タイトル|全[0-9０-９]+タイトル|[0-9０-９]+タイトル|[0-9０-９]+人全員|ランキング",
+}
+COMPILED = {k: re.compile(v, re.I) for k, v in RULES.items()}
+
+def is_vr(item):
+    genres = item.get("genres") or []
+    return any("VR" in str(g.get("name", "")).upper() for g in genres) or bool(re.search(r"【VR】|\\bVR\\b", item.get("title", ""), re.I))
+
+def reasons(item):
+    text = str(item.get("title", "")) + " " + " ".join(str(g.get("name", "")) for g in item.get("genres") or [])
+    return [name for name, pattern in COMPILED.items() if pattern.search(text)]
+
+def make_record(item, rank, work_type):
+    actress = item["actresses"][0]
+    return {
+        "reviewRank": rank,
+        "productCode": item.get("productCode", ""),
+        "contentId": item.get("contentId", ""),
+        "officialTitleCandidate": item.get("title", ""),
+        "performerCandidate": actress.get("name", ""),
+        "performerApiId": actress.get("id", ""),
+        "makerCandidate": item.get("maker", ""),
+        "labelCandidate": item.get("label", ""),
+        "releaseDateCandidate": str(item.get("releaseDate", ""))[:10],
+        "durationCandidate": item.get("duration", ""),
+        "workType": work_type,
+        "formatCandidate": "配信",
+        "imageUrl": item.get("imageUrl", ""),
+        "affiliateUrl": item.get("affiliateUrl", ""),
+        "productUrl": item.get("productUrl", ""),
+        "genres": [g.get("name", "") for g in item.get("genres") or []],
+        "informationSource": "DMM Webサービス 商品情報API",
+        "verificationStatus": "pending_official_maker_check",
+        "manufacturerOfficialUrl": None,
+        "reviewChecklist": [
+            "メーカー公式個別商品ページで正式タイトルを確認",
+            "出演者名を確認",
+            "品番を確認",
+            "発売日を確認",
+            "作品区分と安全性を確認",
+            "確認日を記録",
+        ],
+        "publishable": False,
+    }
+
+def main():
+    data = json.loads(INPUT.read_text(encoding="utf-8"))
+    items = data.get("candidates", [])
+    pool = []
+    hold_counts = {}
+    for item in items:
+        item_reasons = reasons(item)
+        for reason in item_reasons:
+            hold_counts[reason] = hold_counts.get(reason, 0) + 1
+        actresses = item.get("actresses") or []
+        genres = item.get("genres") or []
+        single_work = any(g.get("name") == "単体作品" for g in genres)
+        complete = all(item.get(k) for k in ("title", "productCode", "maker", "releaseDate", "imageUrl", "affiliateUrl"))
+        if len(actresses) == 1 and single_work and complete and not item_reasons:
+            pool.append(item)
+
+    pool.sort(key=lambda x: (str(x.get("releaseDate", "")), str(x.get("productCode", ""))), reverse=True)
+    standard = [x for x in pool if not is_vr(x)][:10]
+    vr = [x for x in pool if is_vr(x)][:10]
+    selected = [make_record(x, i + 1, "standard") for i, x in enumerate(standard)]
+    selected += [make_record(x, i + 1, "vr") for i, x in enumerate(vr)]
+    result = {
+        "createdAt": datetime.now(timezone.utc).isoformat(),
+        "sourceFile": str(INPUT),
+        "source": "FANZA digital/videoa API candidate batch",
+        "scanned": len(items),
+        "candidatePoolAfterConservativeScreen": len(pool),
+        "priorityBatch": {"standard": len(standard), "vr": len(vr), "total": len(selected)},
+        "notSelectedFromCandidatePool": len(pool) - len(selected),
+        "holdReasonCountsOverlap": hold_counts,
+        "selectionRules": [
+            "出演者情報が1名だけ取得できている",
+            "ジャンル情報に「単体作品」がある",
+            "作品名・メーカー・発売日・画像・アフィリエイトリンクがそろっている",
+            "年齢・学校設定、非同意・犯罪・暴力、近親関係、総集編等を示す語句が見つかった候補は自動で保留",
+            "通常作品とVR作品を分け、発売日の新しい順に各最大10件を選定",
+        ],
+        "importantLimitations": [
+            "この自動判定は候補を優先順位付けするための一次スクリーニングであり、安全性や公式情報を証明するものではない。",
+            "選定した作品もメーカー公式個別商品ページでの照合が完了するまで公開不可。",
+            "メーカー公式ページURLは推測で作成せず、確認後に登録する。",
+            "既存の公開カタログ catalog.json は変更していない。",
+        ],
+        "candidates": selected,
+    }
+    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    print(f"Priority review queue: {len(standard)} standard + {len(vr)} VR = {len(selected)}.")
+    print("Review-only. Live catalog was NOT changed.")
+
+if __name__ == "__main__":
+    main()
