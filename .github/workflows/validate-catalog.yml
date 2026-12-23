@@ -1,0 +1,24 @@
+name: Catalog integrity check
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'catalog.json'
+      - 'sitemap.html'
+      - 'sitemap.xml'
+      - 'performer-*.html'
+      - 'work-*.html'
+      - 'scripts/validate_catalog.py'
+      - '.github/workflows/validate-catalog.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Validate catalog, detail pages and sitemaps
+        run: python3 scripts/validate_catalog.py
