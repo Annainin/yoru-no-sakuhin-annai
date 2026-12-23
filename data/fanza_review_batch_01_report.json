@@ -151,9 +151,19 @@
       "verifiedFields": "official title, performer 幸村泉希, release date 2026-08-18, DVD product code PRED871, runtime 140 minutes, label エレガンス",
       "note": "PREMIUM公式個別商品ページと公式出演者プロフィールで主要情報を照合。API候補日は2026-08-14、メーカー公式発売日は2026-08-18のため公式日付を採用。公式紹介文に性的強制を明示する描写があるため、編集方針により掲載保留。",
       "publicationStatus": "held_editorial_coercion"
+    },
+    {
+      "productCode": "pppe00436",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://oppai-av.com/works/detail/PPPE436",
+      "performerSource": "https://oppai-av.com/actress/detail/848271",
+      "verifiedFields": "official title 全裸巨乳家政婦, performer 三木環奈, DVD release date 2026-08-18, product code PPPE436, runtime 150 minutes, label OPPAI",
+      "note": "OPPAI公式個別商品ページと公式出演者プロフィールで主要情報を照合。メーカー公式ページの全出演者18歳以上の共通注記も確認。API候補日は2026-08-14だが、メーカー公式DVD発売日2026-08-18を採用。",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-pppe00436.html"
     }
   ],
-  "overallDecision": "Nine works (seven standard and two VR) are verified against manufacturer official individual product pages and published in catalog v6.3.25. MIDA817, MNGS076, JUR820, NSFS504 and PRED871 remain held for age-ambiguous or consent/coercion-related wording. ACHJ093 and IPZZ970/JUR867 also remain held for consent/coercion concerns; MNGS079 remains in editorial review. Four standard candidates and eight VR candidates remain pending official-page review.",
+  "overallDecision": "Ten works (eight standard and two VR) are verified against manufacturer official individual product pages and published in catalog v6.3.26. MIDA817, MNGS076, JUR820, NSFS504 and PRED871 remain held for age-ambiguous or consent/coercion-related wording. ACHJ093 and IPZZ00970/JUR867 also remain held for consent/coercion concerns; MNGS079 remains in editorial review. Three standard candidates and eight VR candidates remain pending official-page review.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -177,16 +187,16 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 16,
+    "standardCandidatesWithRecordedChecks": 17,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
-    "publicationApproved": 9,
-    "standardVerifiedAndPublished": 7,
-    "standardOfficialPagesVerified": 16,
+    "publicationApproved": 10,
+    "standardVerifiedAndPublished": 8,
+    "standardOfficialPagesVerified": 17,
     "standardEditorialHold": 8,
     "standardEditorialReviewPending": 1,
     "standardNoOfficialMatch": 0,
-    "standardUnreviewed": 4
+    "standardUnreviewed": 3
   }
 }
