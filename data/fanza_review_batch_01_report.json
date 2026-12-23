@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "createdAt": "2026-12-24",
   "batch": "01",
-  "status": "review_in_progress_not_publishable",
+  "status": "review_in_progress_partial_publication",
   "scope": "First review queue: 20 standard candidates and 10 VR candidates",
   "findings": [
     {
@@ -102,7 +102,7 @@
       "publicationStatus": "held_editorial_coercion"
     }
   ],
-  "overallDecision": "IPVR396, IPVR381, MIDA819, IPZZ982, IDPC010, SNOS396 remain published. Four additional standard candidates now have official product-page verification; MNGS079 awaits editorial review, while ACHJ093, IPZZ970 and JUR867 are held under the site's consent/coercion policy. Eight VR candidates remain pending.",
+  "overallDecision": "Six candidates (four standard works and two VR works) have been verified against manufacturer official individual product pages and published in catalog v6.3.21. Three standard candidates remain on editorial hold, one is pending editorial review, three checked candidates still lack a sufficient official match, and nine standard candidates remain unreviewed. Eight VR candidates remain pending; no unverified candidates are published.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -126,7 +126,7 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 12,
+    "standardCandidatesWithRecordedChecks": 11,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
@@ -134,6 +134,8 @@
     "standardVerifiedAndPublished": 4,
     "standardOfficialPagesVerified": 8,
     "standardEditorialHold": 3,
-    "standardEditorialReviewPending": 1
+    "standardEditorialReviewPending": 1,
+    "standardNoOfficialMatch": 3,
+    "standardUnreviewed": 9
   }
 }
