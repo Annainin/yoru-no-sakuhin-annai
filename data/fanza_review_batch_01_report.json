@@ -132,9 +132,19 @@
       "verifiedFields": "official title, performer 保科希帆, cell release date 2026-08-25, manufacturer code NSFS-504, runtime 106 minutes, official genre 和姦",
       "note": "ながえSTYLE公式作品ページと公式出演者ページで主要情報を確認。API候補日は2026-08-22、メーカー公式セル発売日は2026-08-25のため公式日付を採用。公式ジャンルは和姦だが、題名に「力づく」の表現があるため編集確認として公開保留。",
       "publicationStatus": "held_editorial_consent_review"
+    },
+    {
+      "productCode": "pred00890",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452",
+      "performerSource": "https://premium-beauty.com/actress/detail/800157",
+      "verifiedFields": "official title, performer 楪カレン, DVD release date 2026-09-15, product code PRED890, runtime 120 minutes, label エレガンス",
+      "note": "PREMIUM公式個別商品ページと公式出演者プロフィールで主要情報を照合。メーカー公式ページの全出演者18歳以上の共通注記も確認。FANZA API候補日は2026-09-11だが、公式ページはDVD発売日2026-09-15を表示し、配信日と発売日が異なると明記されているため公式日付を採用。",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-pred00890.html"
     }
   ],
-  "overallDecision": "Eight works remain published in catalog v6.3.22. MIDA817, MNGS076, JUR820 and NSFS504 are officially verified but held for age-ambiguous or consent/force-coded wording. ACHJ093 and IPZZ970/JUR867 remain held for consent/coercion concerns; MNGS079 remains in editorial review. Six standard candidates and eight VR candidates remain pending official-page review.",
+  "overallDecision": "Nine works (seven standard and two VR) are verified against manufacturer official individual product pages and published in catalog v6.3.25. MIDA817, MNGS076, JUR820 and NSFS504 remain held for age-ambiguous or consent/force-coded wording. ACHJ093 and IPZZ970/JUR867 remain held for consent/coercion concerns; MNGS079 remains in editorial review. Five standard candidates and eight VR candidates remain pending official-page review.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -158,16 +168,16 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 14,
+    "standardCandidatesWithRecordedChecks": 15,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
-    "publicationApproved": 8,
-    "standardVerifiedAndPublished": 6,
-    "standardOfficialPagesVerified": 14,
+    "publicationApproved": 9,
+    "standardVerifiedAndPublished": 7,
+    "standardOfficialPagesVerified": 15,
     "standardEditorialHold": 7,
     "standardEditorialReviewPending": 1,
     "standardNoOfficialMatch": 0,
-    "standardUnreviewed": 6
+    "standardUnreviewed": 5
   }
 }
