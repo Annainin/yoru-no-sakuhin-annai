@@ -37,7 +37,7 @@
       "next": "Locate exact product page; performer profile alone is insufficient."
     }
   ],
-  "overallDecision": "Two VR candidates have been matched to manufacturer official individual product pages, but no candidate is yet approved for publication. The other eight VR candidates and sixteen standard candidates in this batch remain pending; the four standard checks already recorded are on hold. Keep the public catalog unchanged.",
+  "overallDecision": "Two VR candidates (IPVR396, IPVR381) have been verified against manufacturer official individual product pages and added to the public catalog. The other eight VR candidates and sixteen standard candidates in this batch remain pending; the four standard checks already recorded are on hold. Public catalog now contains 31 works.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -46,7 +46,8 @@
       "officialSource": "https://ideapocket.com/works/detail/IPVR396",
       "verifiedFields": "official title, performer 篠崎沙帆, release date 2026-12-23, maker product code IPVR396, runtime 68 minutes, label IP-VR",
       "note": "API candidate and manufacturer's individual page match. Manufacturer page includes the common notice that all performers are 18 or older.",
-      "publicationStatus": "not_published"
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00396.html"
     },
     {
       "productCode": "ipvr00381",
@@ -54,7 +55,8 @@
       "officialSource": "https://ideapocket.com/works/detail/IPVR381",
       "verifiedFields": "official title, performer ひなの花音, release date 2026-08-06, maker product code IPVR381, runtime 77 minutes, label IP-VR",
       "note": "API candidate and manufacturer's individual page match. Manufacturer page includes the common notice that all performers are 18 or older.",
-      "publicationStatus": "not_published"
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00381.html"
     }
   ],
   "progress": {
@@ -63,6 +65,6 @@
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
-    "publicationApproved": 0
+    "publicationApproved": 2
   }
 }
