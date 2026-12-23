@@ -121,6 +121,36 @@
       ],
       "publicationHoldReason": "公式ページでは和姦ジャンルで本人が相手に近づく筋書きだが、力づくを示す表現もあるため、サイト編集方針に基づき公開前確認を継続。",
       "publishable": false
+    },
+    {
+      "productCode": "pred00890",
+      "apiProductCode": "pred00890",
+      "manufacturerProductCode": "PRED890",
+      "maker": "PREMIUM",
+      "officialTitle": "〖オナニー特化〗〖じっくりドアップ長回し〗〖激エグ猥褻アングル〗オナニーのためだけに楪カレンのドスケベボディを濃縮撮影した連続中出しセックス記録",
+      "performer": "楪カレン",
+      "releaseDate": "2026-09-15",
+      "duration": "120分",
+      "label": "エレガンス",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452",
+      "performerUrl": "https://premium-beauty.com/actress/detail/800157",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "公式出演者プロフィール",
+        "18歳以上の共通注記"
+      ],
+      "remainingChecks": [],
+      "formatNote": "メーカー公式ページでDVDとダウンロード＋ストリーミングの購入導線を確認。DMM APIの候補日2026-09-11とは差があるが、公式ページに配信日と発売日が異なる場合があると明記されているため、DVD発売日2026-09-15を採用。",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-pred00890.html",
+      "publishable": true
     }
   ]
 }
