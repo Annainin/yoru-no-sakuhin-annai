@@ -1,7 +1,7 @@
 {
-  "version": "6.3.22",
+  "version": "6.3.23",
   "updatedAt": "2026-12-24",
-  "description": "Ver.6.3.22。メーカー公式個別商品ページで主要情報を照合した通常作品2件（SNOS486・ATID701）を追加。掲載作品37件、出演者18名。MIDA817は公式確認済みだが年齢表現の編集審査により保留。",
+  "description": "Ver.6.3.23。S1公式個別商品ページで確認したVR作品SIVR467を追加。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -269,6 +269,20 @@
       "verificationSources": [
         "https://attackers.net/actress/detail/869426",
         "https://attackers.net/works/detail/ATID701"
+      ]
+    },
+    {
+      "id": "shido-rui",
+      "name": "紫堂るい",
+      "sourceUrl": "https://s1s1s1.com/actress/detail/860136",
+      "sourceLabel": "S1公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "S1公式出演者ページでプロフィールを確認。掲載作品SIVR467はメーカー公式個別商品ページで主要項目を照合済みです。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://s1s1s1.com/actress/detail/860136",
+        "https://s1s1s1.com/works/detail/SIVR467"
       ]
     }
   ],
@@ -1382,6 +1396,38 @@
       "imageContentId": "atid00701",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Datid00701&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-sivr467",
+      "displayTitle": "VR NO.1 STYLE 紫堂るい 解禁　アナザーストーリー 家庭教師が憧れの天然Icupグラビアアイドルだったら…",
+      "officialTitle": "VR NO.1 STYLE 紫堂るい 解禁　アナザーストーリー 家庭教師が憧れの天然Icupグラビアアイドルだったら…",
+      "titleKind": "official_title",
+      "performerIds": [
+        "shido-rui"
+      ],
+      "releaseDate": "2026-02-04",
+      "duration": "113分",
+      "durationMinutes": 113,
+      "productCode": "SIVR467",
+      "maker": "エスワン ナンバーワンスタイル",
+      "label": "S1 VR",
+      "workType": "vr",
+      "format": "DVD・ダウンロード＋ストリーミング",
+      "sourceUrl": "https://s1s1s1.com/works/detail/SIVR467",
+      "sourceLabel": "S1公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "S1公式個別商品ページで正式タイトル・出演者・発売日・品番・収録時間・シリーズを同一ページで照合。商品ページには出演者は全員18歳以上とのメーカー共通注記があります。FANZA APIの候補情報とも品番・出演者・発売日が一致しています。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "紫堂るい出演のS1 VR作品。メーカー公式個別商品ページで正式タイトル、出演者、発売日、品番、収録時間を確認しています。",
+      "verificationSources": [
+        "https://s1s1s1.com/works/detail/SIVR467",
+        "https://s1s1s1.com/actress/detail/860136"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/sivr00467/sivr00467pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "sivr00467",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsivr00467&af_id=shu1129-990&ch=api"
     }
   ]
 }
