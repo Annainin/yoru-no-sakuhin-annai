@@ -86,6 +86,41 @@
       ],
       "publicationHoldReason": "公式紹介文に言葉で抵抗する描写があり、同意が明確でないため公開保留。",
       "publishable": false
+    },
+    {
+      "productCode": "nsfs00504",
+      "apiProductCode": "nsfs00504",
+      "manufacturerProductCode": "NSFS-504",
+      "maker": "ながえSTYLE",
+      "officialTitle": "ある人妻の下心・・ 力づくでやられたい。5",
+      "performer": "保科希帆",
+      "releaseDate": "2026-08-25",
+      "rentalStartDate": "2026-09-24",
+      "duration": "106分",
+      "officialGenre": [
+        "ながえSTYLE",
+        "ドラマ",
+        "人妻",
+        "和姦"
+      ],
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://www.nagae-style.com/works/31930/",
+      "performerUrl": "https://www.nagae-style.com/actress/%E4%BF%9D%E7%A7%91%E5%B8%8C%E5%B8%86/",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "セル発売日",
+        "メーカー品番",
+        "収録時間",
+        "公式ジャンル",
+        "公式出演者ページ"
+      ],
+      "remainingChecks": [
+        "題名・紹介文の「力づく」表現に関する編集確認"
+      ],
+      "publicationHoldReason": "公式ページでは和姦ジャンルで本人が相手に近づく筋書きだが、力づくを示す表現もあるため、サイト編集方針に基づき公開前確認を継続。",
+      "publishable": false
     }
   ]
 }
