@@ -127,7 +127,7 @@ def main():
             ("statWorks", len(works), "work"),
             ("statActors", len(performers), "performer"),
         ):
-            match = re.search(r'<strong id="' + element_id + r'">\\s*(\\d+)\\s*</strong>', index_html)
+            match = re.search(r'<strong id="' + element_id + r'">\s*(\d+)\s*</strong>', index_html)
             if not match:
                 error(f"index.html missing numeric counter {element_id}")
             elif int(match.group(1)) != expected_count:
