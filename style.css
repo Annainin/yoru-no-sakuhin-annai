@@ -39,3 +39,19 @@
 /* Always show official title immediately below the jacket in every work card */
 .work-card .work-name-label{display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:4!important;clear:both!important;width:100%!important;height:auto!important;min-height:0!important;box-sizing:border-box!important;padding:12px 14px!important;margin:0!important;background:#111d2c!important;color:#f2e5c6!important;font-size:1rem!important;font-weight:800!important;line-height:1.6!important;white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere!important;border-bottom:1px solid rgba(201,164,92,.35)!important}
 @media(max-width:700px){.work-card .work-name-label{font-size:.9rem!important;line-height:1.55!important;padding:11px 10px!important}}
+
+
+/* Final card layout: preserve the complete jacket and keep title in its own row */
+.work-card{display:flex!important;flex-direction:column!important;align-items:stretch!important;overflow:hidden!important}
+.work-card .thumb{display:block!important;position:relative!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important;min-height:0!important;max-height:none!important;overflow:hidden!important;box-sizing:border-box!important;flex:0 0 auto!important;background:#080d16!important}
+.work-card .thumb:before,.work-card .thumb:after{display:none!important;content:none!important}
+.work-card .thumb .work-jacket{display:block!important;position:static!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:center center!important;background:#080d16!important}
+.work-card .work-info{display:flex!important;flex-direction:column!important;align-items:stretch!important;position:relative!important;flex:1 0 auto!important;min-width:0!important;width:100%!important;box-sizing:border-box!important;padding:12px!important;overflow:visible!important}
+.work-card .work-info .work-name-label{display:block!important;position:static!important;flex:0 0 auto!important;width:100%!important;height:auto!important;min-height:0!important;box-sizing:border-box!important;margin:0 0 11px!important;padding:0 0 10px!important;background:transparent!important;color:#f2e5c6!important;font-size:1rem!important;font-weight:800!important;line-height:1.55!important;white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere!important;border:0!important;border-bottom:1px solid rgba(201,164,92,.35)!important;z-index:auto!important}
+.work-card .work-info .work-meta{display:block!important;position:static!important;flex:0 0 auto!important}
+@media(max-width:700px){
+ .work-card .thumb{height:auto!important;aspect-ratio:16/9!important}
+ .work-card .thumb .work-jacket{height:100%!important;aspect-ratio:16/9!important;object-fit:contain!important}
+ .work-card .work-info{padding:10px!important}
+ .work-card .work-info .work-name-label{font-size:.88rem!important;line-height:1.5!important;margin-bottom:9px!important;padding-bottom:8px!important}
+}
