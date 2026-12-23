@@ -1504,11 +1504,11 @@
       "maker": "PREMIUM",
       "label": "エレガンス",
       "workType": "standard",
-      "format": "DVD・ダウンロード＋ストリーミング",
+      "format": "ダウンロード＋ストリーミング",
       "sourceUrl": "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452",
       "sourceLabel": "PREMIUM公式個別商品ページ",
       "verificationStatus": "official_maker_product_page",
-      "verificationNote": "PREMIUM公式個別商品ページで正式タイトル・出演者・発売日・DVD品番・収録時間・レーベルを照合。出演者公式プロフィールも確認し、メーカー公式ページの共通注記で出演者が全員18歳以上であることを確認。FANZA API候補日は2026年9月11日だが、メーカー公式商品ページには2026年9月15日と記載。メーカー注記では配信日と発売日が異なる場合があるため、公式DVD発売日を採用。",
+      "verificationNote": "PREMIUM公式個別商品ページで正式タイトル・出演者・発売日・DVD品番・収録時間・レーベルを照合。出演者公式プロフィールも確認し、メーカー公式ページの共通注記で出演者が全員18歳以上であることを確認。FANZA API候補日は2026年9月11日だが、メーカー公式商品ページにはDVD発売日2026年9月15日と記載。メーカー注記では配信日と発売日が異なる場合があるため、公式日付を採用。公式ページではDVD販売も確認できるが、今回登録したアフィリエイトリンクは動画配信ページのため、サイト上の購入形式はダウンロード＋ストリーミングのみ表示。",
       "checkedAt": "2026-12-24",
       "editorialSummary": "楪カレン出演のPREMIUM作品。メーカー公式個別商品ページで正式タイトル、出演者、発売日、品番、収録時間、レーベルを確認しています。",
       "verificationSources": [
