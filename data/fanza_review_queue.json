@@ -534,8 +534,21 @@
           "お姉さん",
           "若妻・幼妻"
         ],
-        "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "verificationStatus": "manufacturer_official_product_page_verified",
+        "reviewStatus": "editorial_hold_coercion",
+        "officialSource": "https://premium-beauty.com/works/detail/PRED871?page_from=actress&sys_code=79247",
+        "performerSource": "https://premium-beauty.com/actress/detail/860975",
+        "officialReleaseDate": "2026-08-18",
+        "verifiedFields": {
+          "officialTitle": "夫の上司に乳首を狙われて…チクビ奴隷にさせられたワタシ…。",
+          "performer": "幸村泉希",
+          "releaseDate": "2026-08-18",
+          "manufacturerProductCode": "PRED871",
+          "runtimeMinutes": 140,
+          "label": "エレガンス",
+          "performerAgeNotice": "メーカー公式ページに出演女優は全て18歳以上との共通注記"
+        },
+        "reviewNote": "PREMIUM公式個別商品ページと公式出演者プロフィールで正式タイトル・出演者・発売日・DVD品番・収録時間・レーベルを確認。FANZA API候補日は2026-08-14、メーカー公式DVD発売日は2026-08-18のため公式日付を採用。公式紹介文に「強制絶頂」等の性的強制を明示する表現があるため、編集方針により掲載対象外として保留。"
       },
       {
         "productCode": "pppe00436",
