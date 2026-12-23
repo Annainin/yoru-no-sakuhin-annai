@@ -55,3 +55,7 @@
  .work-card .work-info{padding:10px!important}
  .work-card .work-info .work-name-label{font-size:.88rem!important;line-height:1.5!important;margin-bottom:9px!important;padding-bottom:8px!important}
 }
+
+/* Keep the entire source jacket visible without cropping */
+.work-card .thumb .work-jacket{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important}
+@media(max-width:700px){.work-card .thumb .work-jacket{width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}}
