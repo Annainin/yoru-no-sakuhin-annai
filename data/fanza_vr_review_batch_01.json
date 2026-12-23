@@ -36,7 +36,7 @@
       "sourceLines": "60-70, 76-102, 152-154",
       "catalogReady": true,
       "publicationStatus": "published_in_catalog",
-      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00396.html"
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr396.html"
     },
     {
       "productCode": "ipvr00381",
@@ -61,7 +61,7 @@
       "sourceLines": "52-62, 66-96, 146-148",
       "catalogReady": true,
       "publicationStatus": "published_in_catalog",
-      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00381.html"
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr381.html"
     }
   ],
   "pendingWorks": [
@@ -142,6 +142,6 @@
       "reviewNote": "現時点の検索ではメーカー公式個別商品ページを確認できていない。見つかっていないことは不存在の証明ではない。"
     }
   ],
-  "overallDecision": "IPVR396 and IPVR381 were added to catalog version 6.3.20 after manufacturer official product-page verification. The other eight VR candidates remain on hold pending primary-source review.",
+  "overallDecision": "IPVR396 and IPVR381 have been verified on manufacturer official individual product pages and are published in catalog v6.3.20. Eight VR candidates remain pending. The standard candidates are still on hold.",
   "publicCatalogChanged": true
 }
