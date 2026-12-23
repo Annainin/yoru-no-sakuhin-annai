@@ -414,8 +414,21 @@
           "単体作品",
           "人妻・主婦"
         ],
-        "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "verificationStatus": "manufacturer_official_product_page_verified",
+        "reviewStatus": "editorial_hold_consent_review",
+        "officialSource": "https://www.nagae-style.com/works/31930/",
+        "officialReleaseDate": "2026-08-25",
+        "performerSource": "https://www.nagae-style.com/actress/%E4%BF%9D%E7%A7%91%E5%B8%8C%E5%B8%86/",
+        "verifiedFields": {
+          "officialTitle": "ある人妻の下心・・ 力づくでやられたい。5",
+          "performer": "保科希帆",
+          "releaseDate": "2026-08-25",
+          "manufacturerProductCode": "NSFS-504",
+          "rentalStartDate": "2026-09-24",
+          "runtimeMinutes": 106,
+          "officialGenre": "和姦"
+        },
+        "reviewNote": "ながえSTYLE公式作品ページと公式出演者ページで正式タイトル・出演者・セル発売日・品番・収録時間を確認。FANZA API候補日の2026-08-22に対し公式セル発売日は2026-08-25のため公式日付を採用。公式ジャンルは「和姦」と表示され、あらすじも本人が相手に近づく筋書きだが、題名と説明に「力づく」の表現があるため、公開前の編集確認として保留。"
       },
       {
         "productCode": "jur00820",
