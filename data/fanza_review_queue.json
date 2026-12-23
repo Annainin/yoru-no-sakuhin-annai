@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "createdAt": "2026-12-23T14:51:12.776Z",
   "source": "DMM/FANZA Webサービス ItemList API",
-  "sourceNote": "API取得情報のみ。メーカー公式個別商品ページの照合は未実施。",
-  "publicationStatus": "not_published",
+  "sourceNote": "API取得情報を候補として使用。個別作品ごとにメーカー公式個別商品ページ照合後、適合した作品のみ公開。",
+  "publicationStatus": "partially_published",
   "rules": {
     "include": "単体作品ジャンル、出演者1名、メーカー・発売日・画像・アフィリエイトURLが揃う候補",
     "hold": "年齢・学生表現、同意不明/犯罪的テーマ、家族関係の曖昧さ、総集編・BEST等の疑いがあるものは保留",
@@ -520,7 +520,7 @@
           "主観"
         ],
         "verificationStatus": "manufacturer_official_product_page",
-        "reviewStatus": "official_page_verified_pending_publication",
+        "reviewStatus": "published",
         "officialVerification": {
           "result": "manufacturer_official_product_page_verified",
           "officialUrl": "https://ideapocket.com/works/detail/IPVR396",
@@ -535,7 +535,9 @@
           "note": "IDEAPOCKETメーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを同一ページ上で照合。ページ末尾に出演者は全員18歳以上とのメーカー共通注記あり。",
           "sourceLines": "60-70, 76-102, 152-154",
           "catalogReady": true
-        }
+        },
+        "publicationStatus": "published",
+        "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00396.html"
       },
       {
         "productCode": "mdvr00464",
@@ -667,7 +669,7 @@
           "主観"
         ],
         "verificationStatus": "manufacturer_official_product_page",
-        "reviewStatus": "official_page_verified_pending_publication",
+        "reviewStatus": "published",
         "officialVerification": {
           "result": "manufacturer_official_product_page_verified",
           "officialUrl": "https://ideapocket.com/works/detail/IPVR381",
@@ -682,7 +684,9 @@
           "note": "IDEAPOCKETメーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを同一ページ上で照合。ページ末尾に出演者は全員18歳以上とのメーカー共通注記あり。",
           "sourceLines": "52-62, 66-96, 146-148",
           "catalogReady": true
-        }
+        },
+        "publicationStatus": "published",
+        "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00381.html"
       },
       {
         "productCode": "crvr00421",
