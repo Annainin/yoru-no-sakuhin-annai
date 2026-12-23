@@ -865,7 +865,11 @@
         "巨乳",
         "主観"
       ],
-      "reviewStatus": "needs_official_verification"
+      "reviewStatus": "published_in_catalog",
+      "verificationStatus": "manufacturer_official_product_page_verified",
+      "officialSource": "https://ideapocket.com/works/detail/IPVR283",
+      "performerSource": "https://ideapocket.com/actress/detail/835861",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr283.html"
     },
     {
       "productCode": "55tmavr00250",
@@ -1632,11 +1636,11 @@
   "reviewPolicy": "API data is candidate data only. Do not publish until title, performer, release date, product code and manufacturer/product page are independently checked.",
   "publicationSnapshot": {
     "asOf": "2026-12-24",
-    "catalogVersion": "6.3.23",
-    "publishedWorks": 38,
-    "performers": 19,
-    "verifiedIndividualProductPages": 36,
+    "catalogVersion": "6.3.24",
+    "publishedWorks": 39,
+    "performers": 20,
+    "verifiedIndividualProductPages": 37,
     "verifiedOfficialListingAndReleaseDate": 2,
-    "publishedVRWorks": 3
+    "publishedVRWorks": 4
   }
 }
