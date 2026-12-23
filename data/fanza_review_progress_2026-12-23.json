@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23",
+  "status": "review_in_progress_not_published",
+  "note": "候補30作品の一次照合メモ。API情報や第三者情報だけではメーカー公式確認済みにしない。公開カタログは変更していない。",
+  "checked": [
+    {
+      "productCode": "ipvr00396",
+      "title": "FIRST VR IMPRESSION 篠崎沙帆 解禁 しごできバリキャリ丸の内OLの休日は対照的イチャキス激甘ほんわか彼女 8K VR",
+      "maker": "アイデアポケット",
+      "status": "official_release_listing_confirmed",
+      "confirmed": [
+        "メーカー公式発売日一覧に該当タイトル掲載",
+        "発売日一覧に作品名と出演者名の表示あり"
+      ],
+      "notConfirmed": [
+        "個別作品ページでの全項目照合"
+      ],
+      "source": "https://ideapocket.com/works/list/date/2026-12-23",
+      "note": "メーカー公式の発売日一覧で確認。個別作品ページでの確認とは区別する。"
+    },
+    {
+      "productCode": "snos00486",
+      "title": "3本番 初めてのエッチ体験で原石劇変 蒼井すずセカンドAV",
+      "maker": "エスワン ナンバーワンスタイル",
+      "status": "third_party_only_not_officially_verified",
+      "confirmed": [
+        "第三者販売店・作品データベースで品番とタイトルの一致"
+      ],
+      "notConfirmed": [
+        "メーカー公式個別ページ",
+        "メーカー公式情報による発売日・出演者の全項目照合"
+      ],
+      "sources": [
+        "https://www.suruga-ya.jp/product/detail/332121123",
+        "https://voice-avi.com/aoi-suzu/"
+      ]
+    },
+    {
+      "productCode": "atid00701",
+      "title": "以前から好きだった同期入社のちょっと生意気なあの子と二人だけの地方出張。宿泊先で堪らずキスしたらまさかの展開、関西弁の強欲エロ雌だった！ 中森ななみ",
+      "maker": "アタッカーズ",
+      "status": "third_party_only_not_officially_verified",
+      "confirmed": [
+        "第三者データベースで品番・作品名・出演者の一致"
+      ],
+      "notConfirmed": [
+        "メーカー公式個別ページ",
+        "メーカー公式情報による全項目照合"
+      ],
+      "sources": [
+        "https://www.avbase.net/works/attackers:ATID-701"
+      ]
+    },
+    {
+      "productCode": "idpc00010",
+      "title": "規格外のKcupたわわお姉さん 禁欲＆媚薬でエロスあらわ 希月あまね",
+      "maker": "アイデアポケット",
+      "status": "not_confirmed",
+      "confirmed": [],
+      "notConfirmed": [
+        "メーカー公式個別ページ",
+        "品番と出演者を同時に確認できる公式情報"
+      ]
+    },
+    {
+      "productCode": "mida00817",
+      "title": "新人 隠れ巨乳Fカップ専属 風見渚月 AV Debut！",
+      "maker": "ムーディーズ",
+      "status": "not_confirmed",
+      "confirmed": [],
+      "notConfirmed": [
+        "メーカー公式個別ページ",
+        "品番と出演者を同時に確認できる公式情報"
+      ]
+    },
+    {
+      "productCode": "mdvr00464",
+      "title": "【VR】175cm 9頭身スケベボディ 100年に1人のキレイなお姉さん白川美玲にダイナミックに弄ばれる世界",
+      "maker": "ムーディーズ",
+      "status": "not_confirmed",
+      "confirmed": [
+        "メーカー公式情報配信アカウントの投稿に白川美玲のVR作品告知あり"
+      ],
+      "notConfirmed": [
+        "当該品番MDVR-464との公式な直接紐付け",
+        "メーカー公式個別ページ"
+      ],
+      "note": "出演者のVR告知のみでは品番一致を確定しない。"
+    }
+  ],
+  "nextStep": "残りの候補についてもメーカー公式の個別作品ページまたは公式発売日一覧で照合し、公式確認段階を分けて記録する。"
+}
