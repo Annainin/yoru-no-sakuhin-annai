@@ -7,27 +7,32 @@
   "findings": [
     {
       "productCode": "mida00817",
-      "result": "third_party_reference_only",
-      "note": "Search found a third-party award article that repeats the candidate code, title/performer context and a release-date reference. This is not a manufacturer official individual product page and cannot satisfy the site's official-source rule.",
-      "source": "https://note.com/ctrlplus_er/n/n04e94b656ae2",
-      "next": "Locate the exact MIDA-817 individual page on the manufacturer official site; until then keep on hold."
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://moodyz.com/works/detail/MIDA817",
+      "performerSource": "https://moodyz.com/actress/ka",
+      "verifiedFields": "official title, performer 風見渚月, release date 2026-10-06, DVD MIDA817, runtime 190 minutes, label MOODYZ DIVA",
+      "note": "MOODYZ公式個別商品ページで主要情報および出演者18歳以上の共通注記を確認。ただし公式紹介文に「少女」という年齢を想起させる表現があるため、編集方針に従い掲載保留。",
+      "publicationStatus": "held_editorial_age_wording"
     },
     {
       "productCode": "atid00701",
-      "result": "third_party_reference_only",
-      "note": "Search surfaced third-party database/wiki pages matching the candidate code and performer, but no exact manufacturer official individual product page was confirmed.",
-      "sources": [
-        "https://seesaawiki.jp/av_name/d/ATID-701",
-        "https://www.avbase.net/works/attackers:ATID-701"
-      ],
-      "next": "Search ATTACKERS official site for the exact title/code and confirm all core fields."
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://attackers.net/works/detail/ATID701",
+      "performerSource": "https://attackers.net/actress/detail/869426",
+      "verifiedFields": "official title, performer 中森ななみ, release date 2026-09-01, DVD ATID00701, runtime 120 minutes, label 淫魔",
+      "note": "ATTACKERS公式個別商品ページで正式タイトル、出演者、発売日2026年9月1日、DVD品番ATID701、収録時間120分、レーベル淫魔を確認。公式プロフィールも確認。FANZA API候補日の2026年8月28日とは差があるため公式日付を採用。",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-atid701.html"
     },
     {
       "productCode": "snos00486",
-      "result": "no_exact_match_confirmed",
-      "note": "S1 official site search surfaced a series listing containing an older/other debut title for the performer, not an exact match to this candidate's code/title. Do not treat the artist/series page as product verification.",
-      "source": "https://s1s1s1.com/works/list/series/414",
-      "next": "Locate exact SNOS-486 individual product page."
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://s1s1s1.com/works/detail/SNOS486",
+      "performerSource": "https://s1s1s1.com/actress/detail/872700",
+      "verifiedFields": "official title, performer 蒼井すず, release date 2026-11-10, DVD SNOS00486, runtime 150 minutes",
+      "note": "S1公式個別商品ページで正式タイトル、出演者、発売日2026年11月10日、DVD品番SNOS486、収録時間150分を確認。メーカー公式プロフィールと出演者18歳以上の共通注記も確認。FANZA API候補日の2026年11月6日とは差があるため公式日付を採用。",
+      "publicationStatus": "published_in_catalog",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-snos486.html"
     },
     {
       "productCode": "idpc00010",
@@ -102,7 +107,7 @@
       "publicationStatus": "held_editorial_coercion"
     }
   ],
-  "overallDecision": "Six candidates (four standard works and two VR works) have been verified against manufacturer official individual product pages and published in catalog v6.3.21. Three standard candidates remain on editorial hold, one is pending editorial review, three checked candidates still lack a sufficient official match, and nine standard candidates remain unreviewed. Eight VR candidates remain pending; no unverified candidates are published.",
+  "overallDecision": "Eight works (six standard and two VR) are verified against manufacturer official individual product pages and published in catalog v6.3.22. MIDA817 is officially verified but held due to age-ambiguous wording in the maker synopsis. Three other standard candidates remain held for consent/coercion concerns; MNGS079 remains in editorial review. Six standard candidates and eight VR candidates remain pending review.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -126,16 +131,16 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 11,
+    "standardCandidatesWithRecordedChecks": 14,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
-    "publicationApproved": 6,
-    "standardVerifiedAndPublished": 4,
-    "standardOfficialPagesVerified": 8,
-    "standardEditorialHold": 3,
+    "publicationApproved": 8,
+    "standardVerifiedAndPublished": 6,
+    "standardOfficialPagesVerified": 11,
+    "standardEditorialHold": 4,
     "standardEditorialReviewPending": 1,
-    "standardNoOfficialMatch": 3,
-    "standardUnreviewed": 9
+    "standardNoOfficialMatch": 0,
+    "standardUnreviewed": 6
   }
 }
