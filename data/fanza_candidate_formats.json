@@ -1,0 +1,478 @@
+{
+  "createdAt": "2026-12-23T14:56:56.908477+00:00",
+  "source": "DMM Webサービス 商品情報API",
+  "checkedServiceFloor": "FANZA / mono / dvd",
+  "candidateCount": 20,
+  "exactDvdMatches": 0,
+  "noExactDvdMatch": 20,
+  "apiErrors": 0,
+  "importantLimitations": [
+    "配信(videoa)は候補ファイルに取得済みのAPI商品情報を記録。",
+    "DVDは品番または公式品番の完全一致だけを採用。部分一致は採用しない。",
+    "APIに完全一致がない場合でも、他の販売形式が存在しないと断定しない。",
+    "この確認は公開カタログを変更しない。"
+  ],
+  "results": [
+    {
+      "productCode": "snos00486",
+      "officialProductCode": null,
+      "performerCandidate": "蒼井すず",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "snos00486",
+          "contentId": "snos00486",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=snos00486",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00486&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "snos00486"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "ipzz00982",
+      "officialProductCode": null,
+      "performerCandidate": "明日葉みつは",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "ipzz00982",
+          "contentId": "ipzz00982",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=ipzz00982",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipzz00982&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "ipzz00982"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "mida00819",
+      "officialProductCode": null,
+      "performerCandidate": "Himari",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "mida00819",
+          "contentId": "mida00819",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=mida00819",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00819&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "mida00819"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "mida00817",
+      "officialProductCode": null,
+      "performerCandidate": "風見渚月",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "mida00817",
+          "contentId": "mida00817",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=mida00817",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00817&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "mida00817"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "snos00396",
+      "officialProductCode": null,
+      "performerCandidate": "みなみ羽琉（みなと羽琉）",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "snos00396",
+          "contentId": "snos00396",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=snos00396",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00396&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "snos00396"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "pred00890",
+      "officialProductCode": null,
+      "performerCandidate": "楪カレン",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "pred00890",
+          "contentId": "pred00890",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=pred00890",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dpred00890&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "pred00890"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "atid00701",
+      "officialProductCode": null,
+      "performerCandidate": "中森ななみ",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "atid00701",
+          "contentId": "atid00701",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=atid00701",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Datid00701&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "atid00701"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "jur00820",
+      "officialProductCode": null,
+      "performerCandidate": "さつき芽衣",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "jur00820",
+          "contentId": "jur00820",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=jur00820",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djur00820&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "jur00820"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "pppe00436",
+      "officialProductCode": null,
+      "performerCandidate": "三木環奈",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "pppe00436",
+          "contentId": "pppe00436",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=pppe00436",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dpppe00436&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "pppe00436"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "madm00221",
+      "officialProductCode": null,
+      "performerCandidate": "桜野桃",
+      "workType": "standard",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "madm00221",
+          "contentId": "madm00221",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=madm00221",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmadm00221&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "madm00221"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "ipvr00396",
+      "officialProductCode": "IPVR396",
+      "performerCandidate": "篠崎沙帆",
+      "workType": "vr",
+      "verificationStatus": "official_maker_product_page",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "ipvr00396",
+          "contentId": "ipvr00396",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=ipvr00396",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipvr00396&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "ipvr00396",
+        "IPVR396"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "mdvr00464",
+      "officialProductCode": null,
+      "performerCandidate": "白川美玲",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "mdvr00464",
+          "contentId": "mdvr00464",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=mdvr00464",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmdvr00464&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "mdvr00464"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "13dsvr02041",
+      "officialProductCode": null,
+      "performerCandidate": "鳥羽いく",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "13dsvr02041",
+          "contentId": "13dsvr02041",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=13dsvr02041",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D13dsvr02041&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "13dsvr02041"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "ipvr00381",
+      "officialProductCode": null,
+      "performerCandidate": "ひなの花音",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "ipvr00381",
+          "contentId": "ipvr00381",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=ipvr00381",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipvr00381&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "ipvr00381"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "crvr00421",
+      "officialProductCode": null,
+      "performerCandidate": "善場まみ（茉城まみ）",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "crvr00421",
+          "contentId": "crvr00421",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=crvr00421",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dcrvr00421&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "crvr00421"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "crvr00416",
+      "officialProductCode": null,
+      "performerCandidate": "逢沢みゆ",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "crvr00416",
+          "contentId": "crvr00416",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=crvr00416",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dcrvr00416&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "crvr00416"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "fcvr00074",
+      "officialProductCode": null,
+      "performerCandidate": "響蓮",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "fcvr00074",
+          "contentId": "fcvr00074",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=fcvr00074",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dfcvr00074&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "fcvr00074"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "h_1711devr00036",
+      "officialProductCode": null,
+      "performerCandidate": "結月りあ",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "h_1711devr00036",
+          "contentId": "h_1711devr00036",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=h_1711devr00036",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1711devr00036&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "h_1711devr00036"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "juvr00254",
+      "officialProductCode": null,
+      "performerCandidate": "藤かんな",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "juvr00254",
+          "contentId": "juvr00254",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=juvr00254",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djuvr00254&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "juvr00254"
+      ],
+      "errors": []
+    },
+    {
+      "productCode": "dpvr00032",
+      "officialProductCode": null,
+      "performerCandidate": "山瀬美紀",
+      "workType": "vr",
+      "verificationStatus": "pending_official_maker_check",
+      "formats": {
+        "digitalVideoa": {
+          "format": "digital/videoa",
+          "productCode": "dpvr00032",
+          "contentId": "dpvr00032",
+          "productUrl": "https://video.dmm.co.jp/av/content/?id=dpvr00032",
+          "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Ddpvr00032&af_id=shu1129-990&ch=api",
+          "source": "DMM API candidate batch"
+        },
+        "monoDvd": []
+      },
+      "dvdApiStatus": "no_exact_match",
+      "lookupKeywords": [
+        "dpvr00032"
+      ],
+      "errors": []
+    }
+  ]
+}
