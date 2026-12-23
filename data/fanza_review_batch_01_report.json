@@ -105,9 +105,27 @@
       "verifiedFields": "official title, performer 三浦奈々, release date 2026-10-13, DVD JUR867, runtime 140 minutes, label Madonna",
       "note": "マドンナ公式個別ページで主要情報を照合。作品説明に脅迫を伴う性的強制の記述があるため公開対象外として保留。",
       "publicationStatus": "held_editorial_coercion"
+    },
+    {
+      "productCode": "mngs00076",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://moodyz.com/works/detail/MNGS076",
+      "performerSource": "https://moodyz.com/actress/detail/712401",
+      "verifiedFields": "official title, performer 美園和花, release date 2026-08-18, DVD MNGS076, runtime 150 minutes, label MOODYZ ニュージーニアス",
+      "note": "MOODYZ公式個別商品ページと公式プロフィールを照合。API候補日2026-08-14と公式日付2026-08-18に差があるため公式日付を採用。作品タイトル・紹介文の帰宅を妨げる表現により、同意表現の審査として公開保留。",
+      "publicationStatus": "held_editorial_consent_review"
+    },
+    {
+      "productCode": "jur00820",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://madonna-av.com/works/detail/JUR820",
+      "performerSource": "https://madonna-av.com/actress/detail/766281",
+      "verifiedFields": "official title, performer さつき芽衣, release date 2026-08-25, DVD JUR820, runtime 130 minutes, label Madonna",
+      "note": "Madonna公式個別商品ページと公式プロフィールを照合。API候補日2026-08-21と公式日付2026-08-25に差があるため公式日付を採用。公式紹介文に言葉で抵抗する描写があるため、同意表現の審査として公開保留。",
+      "publicationStatus": "held_editorial_consent_review"
     }
   ],
-  "overallDecision": "Eight works (six standard and two VR) are verified against manufacturer official individual product pages and published in catalog v6.3.22. MIDA817 is officially verified but held due to age-ambiguous wording in the maker synopsis. Three other standard candidates remain held for consent/coercion concerns; MNGS079 remains in editorial review. Six standard candidates and eight VR candidates remain pending review.",
+  "overallDecision": "Eight works (six standard and two VR) remain published in catalog v6.3.22. MIDA817, MNGS076 and JUR820 are officially verified but held for age-ambiguous or consent-ambiguous wording. ACHJ093 and IPZZ970/JUR867 remain held for consent/coercion concerns; MNGS079 remains in editorial review. Four standard candidates and eight VR candidates remain pending official-page review.",
   "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
   "vrFindings": [
     {
@@ -131,16 +149,16 @@
   ],
   "progress": {
     "standardCandidatesInBatch": 20,
-    "standardCandidatesWithRecordedChecks": 14,
+    "standardCandidatesWithRecordedChecks": 16,
     "vrCandidatesInBatch": 10,
     "vrOfficialPagesVerified": 2,
     "vrPending": 8,
     "publicationApproved": 8,
     "standardVerifiedAndPublished": 6,
-    "standardOfficialPagesVerified": 11,
-    "standardEditorialHold": 4,
+    "standardOfficialPagesVerified": 13,
+    "standardEditorialHold": 6,
     "standardEditorialReviewPending": 1,
     "standardNoOfficialMatch": 0,
-    "standardUnreviewed": 6
+    "standardUnreviewed": 4
   }
 }
