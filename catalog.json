@@ -1,7 +1,7 @@
 {
   "version": "6.3.21",
-  "updatedAt": "2026-12-24",
-  "description": "Ver.6.3.21。MOODYZ公式個別商品ページで主要情報を照合した作品1件を追加。通常作品・VR作品を区分して掲載。",
+  "updatedAt": "2026-12-23",
+  "description": "Ver.6.3.21。メーカー公式個別商品ページで主要情報を照合した通常作品4件を追加。既存VR2件と合わせ計6件の新規作品を公開。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -199,6 +199,48 @@
       "verificationSources": [
         "https://moodyz.com/actress/detail/838922",
         "https://moodyz.com/works/detail/MIDA819"
+      ]
+    },
+    {
+      "id": "ashitaba-mitsuha",
+      "name": "明日葉みつは",
+      "sourceUrl": "https://ideapocket.com/actress/detail/831643",
+      "sourceLabel": "IDEAPOCKET公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "IDEAPOCKET公式出演者ページとメーカー公式個別商品ページを確認。掲載作品の主要項目を個別ページで照合済みです。",
+      "checkedAt": "2026-12-23",
+      "verificationSources": [
+        "https://ideapocket.com/actress/detail/831643",
+        "https://ideapocket.com/works/detail/IPZZ982"
+      ]
+    },
+    {
+      "id": "kizuki-amane",
+      "name": "希月あまね",
+      "sourceUrl": "https://ideapocket.com/actress/detail/874787",
+      "sourceLabel": "IDEAPOCKET公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "IDEAPOCKET公式出演者ページとメーカー公式個別商品ページを確認。掲載作品の主要項目を個別ページで照合済みです。",
+      "checkedAt": "2026-12-23",
+      "verificationSources": [
+        "https://ideapocket.com/actress/detail/874787",
+        "https://ideapocket.com/works/detail/IDPC010"
+      ]
+    },
+    {
+      "id": "minami-haru",
+      "name": "みなみ羽琉",
+      "sourceUrl": "https://s1s1s1.com/actress/detail/851017",
+      "sourceLabel": "S1公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "S1公式出演者ページとメーカー公式個別商品ページを確認。掲載作品の主要項目を個別ページで照合済みです。",
+      "checkedAt": "2026-12-23",
+      "verificationSources": [
+        "https://s1s1s1.com/actress/detail/851017",
+        "https://s1s1s1.com/works/detail/SNOS396"
       ]
     }
   ],
@@ -1152,6 +1194,102 @@
       "imageContentId": "mida00819",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00819&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-ipzz982",
+      "displayTitle": "DIGITAL CHANNEL DC144 9.5頭身エロス美神 明日葉みつは 真正ぶっかけ22発",
+      "officialTitle": "DIGITAL CHANNEL DC144 9.5頭身エロス美神 明日葉みつは 真正ぶっかけ22発",
+      "titleKind": "official_title",
+      "performerIds": [
+        "ashitaba-mitsuha"
+      ],
+      "releaseDate": "2026-11-03",
+      "duration": "150分",
+      "durationMinutes": 150,
+      "productCode": "IPZZ982",
+      "maker": "アイデアポケット",
+      "label": "ティッシュ",
+      "workType": "standard",
+      "format": "ダウンロード＋ストリーミング",
+      "sourceUrl": "https://ideapocket.com/works/detail/IPZZ982",
+      "sourceLabel": "アイデアポケット公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "IDEAPOCKET公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを照合。FANZA APIの発売日表示とは差があるため、発売日はメーカー公式表記の2026-11-03を採用。メーカー公式ページに出演者は全員18歳以上との注記あり。",
+      "checkedAt": "2026-12-23",
+      "editorialSummary": "明日葉みつは出演のIDEAPOCKET作品。メーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間を確認しています。",
+      "verificationSources": [
+        "https://ideapocket.com/works/detail/IPZZ982",
+        "https://ideapocket.com/actress/detail/831643"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/ipzz00982/ipzz00982pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "ipzz00982",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipzz00982&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-idpc010",
+      "displayTitle": "規格外のKcupたわわお姉さん 禁欲&媚薬でエロスあらわ",
+      "officialTitle": "規格外のKcupたわわお姉さん 禁欲&媚薬でエロスあらわ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "kizuki-amane"
+      ],
+      "releaseDate": "2026-11-03",
+      "duration": "120分",
+      "durationMinutes": 120,
+      "productCode": "IDPC010",
+      "maker": "アイデアポケット",
+      "label": "ティッシュ",
+      "workType": "standard",
+      "format": "ダウンロード＋ストリーミング",
+      "sourceUrl": "https://ideapocket.com/works/detail/IDPC010",
+      "sourceLabel": "アイデアポケット公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "IDEAPOCKET公式個別商品ページで作品名・出演者・発売日・品番・収録時間・レーベルを照合。FANZA APIの発売日表示とは差があるため、発売日はメーカー公式表記の2026-11-03を採用。メーカー公式ページに出演者は全員18歳以上との注記あり。",
+      "checkedAt": "2026-12-23",
+      "editorialSummary": "希月あまね出演のIDEAPOCKET作品。メーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間を確認しています。",
+      "verificationSources": [
+        "https://ideapocket.com/works/detail/IDPC010",
+        "https://ideapocket.com/actress/detail/874787"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/idpc00010/idpc00010pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "idpc00010",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Didpc00010&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-snos396",
+      "displayTitle": "9つのシチュエーションで世界を揺らすダイナミMカップ",
+      "officialTitle": "9つのシチュエーションで世界を揺らすダイナミMカップ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "minami-haru"
+      ],
+      "releaseDate": "2026-09-22",
+      "duration": "120分",
+      "durationMinutes": 120,
+      "productCode": "SNOS396",
+      "maker": "エスワン ナンバーワンスタイル",
+      "label": "",
+      "workType": "standard",
+      "format": "ダウンロード＋ストリーミング",
+      "sourceUrl": "https://s1s1s1.com/works/detail/SNOS396",
+      "sourceLabel": "エスワン ナンバーワンスタイル公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "S1公式個別商品ページで作品名・出演者・発売日・品番・収録時間を照合。FANZA APIの発売日表示とは差があるため、発売日はメーカー公式表記の2026-09-22を採用。レーベル表記は公式個別ページで確認できなかったため未確認。",
+      "checkedAt": "2026-12-23",
+      "editorialSummary": "みなみ羽琉出演のS1作品。メーカー公式個別商品ページで作品名・出演者・発売日・品番・収録時間を確認しています。",
+      "verificationSources": [
+        "https://s1s1s1.com/works/detail/SNOS396",
+        "https://s1s1s1.com/actress/detail/851017"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/snos00396/snos00396pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "snos00396",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00396&af_id=shu1129-990&ch=api"
     }
   ]
 }
