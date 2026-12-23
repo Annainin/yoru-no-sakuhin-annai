@@ -198,5 +198,17 @@
     "standardEditorialReviewPending": 1,
     "standardNoOfficialMatch": 0,
     "standardUnreviewed": 3
-  }
+  },
+  "researchUpdates": [
+    {
+      "date": "2026-12-24",
+      "productCodes": [
+        "madm00221",
+        "h_1758jjgg00005",
+        "bonu00047"
+      ],
+      "outcome": "No new publication approved. Two candidates have third-party metadata only; one has no reliable official match. All remain pending official verification.",
+      "policy": "Do not publish from third-party metadata alone."
+    }
+  ]
 }
