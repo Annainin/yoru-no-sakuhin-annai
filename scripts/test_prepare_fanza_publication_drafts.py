@@ -60,7 +60,8 @@ class PublicationDraftTests(unittest.TestCase):
             "officialUrl": "https://maker.example/works/NEW123",
         }]}
         self.assertEqual(len(build_drafts(queue, verification, {"works": []})), 1)
-\n    def test_catalog_duplicate_is_excluded_by_manufacturer_code(self):
+
+    def test_catalog_duplicate_is_excluded_by_manufacturer_code(self):
         queue = {"records": [{
             "productCode": "pred00890", "manufacturerProductCode": "PRED890",
             "imageUrl": "https://example.com/image.jpg",
