@@ -614,7 +614,15 @@
           "パイズリ"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_check_pending",
+        "researchLog": [
+          {
+            "date": "2026-12-24",
+            "searchStatus": "third_party_metadata_found_official_page_not_verified",
+            "note": "2026-12-24再調査。第三者データベースではMADM-221／桜野桃／クリスタル映像／2026-08-11／131分の候補情報を確認。ただしメーカー公式個別商品ページ・公式出演者プロフィールの一次情報を取得できず、第三者情報のみでは掲載しない。"
+          }
+        ],
+        "lastResearchedAt": "2026-12-24"
       },
       {
         "productCode": "h_1758jjgg00005",
@@ -641,7 +649,15 @@
           "熟女"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_check_pending",
+        "researchLog": [
+          {
+            "date": "2026-12-24",
+            "searchStatus": "third_party_metadata_found_official_page_not_verified",
+            "note": "2026-12-24再調査。第三者データベースではJJGG-005／竹内美雨／ぎがdeれいん／2026-08-08／102分の候補情報を確認。ただしメーカー公式個別商品ページ・公式出演者プロフィールの一次情報を取得できず、第三者情報のみでは掲載しない。"
+          }
+        ],
+        "lastResearchedAt": "2026-12-24"
       },
       {
         "productCode": "bonu00047",
@@ -665,7 +681,15 @@
           "単体作品"
         ],
         "verificationStatus": "api_candidate_only",
-        "reviewStatus": "official_page_check_pending"
+        "reviewStatus": "official_page_check_pending",
+        "researchLog": [
+          {
+            "date": "2026-12-24",
+            "searchStatus": "official_page_not_located",
+            "note": "2026-12-24再調査。BONU-047／新村あかりについて、品番・出演者の組み合わせを確認できるメーカー公式個別商品ページおよび公式プロフィールを特定できず。検索結果に出た第三者情報も一次情報として採用せず、未確認のまま保留。"
+          }
+        ],
+        "lastResearchedAt": "2026-12-24"
       }
     ],
     "vr": [
