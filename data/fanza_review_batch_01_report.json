@@ -37,6 +37,32 @@
       "next": "Locate exact product page; performer profile alone is insufficient."
     }
   ],
-  "overallDecision": "No candidate in this batch is approved for publication on the evidence gathered so far. Keep the public catalog unchanged. Continue exact product-level checks, and hold any item whose title or description suggests age ambiguity, coercion, non-consent, family-role ambiguity, or compilation status.",
-  "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability."
+  "overallDecision": "Two VR candidates have been matched to manufacturer official individual product pages, but no candidate is yet approved for publication. The other eight VR candidates and sixteen standard candidates in this batch remain pending; the four standard checks already recorded are on hold. Keep the public catalog unchanged.",
+  "reminder": "DMM/FANZA API data confirms API retrieval only. It does not establish manufacturer official verification or editorial suitability.",
+  "vrFindings": [
+    {
+      "productCode": "ipvr00396",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://ideapocket.com/works/detail/IPVR396",
+      "verifiedFields": "official title, performer 篠崎沙帆, release date 2026-12-23, maker product code IPVR396, runtime 68 minutes, label IP-VR",
+      "note": "API candidate and manufacturer's individual page match. Manufacturer page includes the common notice that all performers are 18 or older.",
+      "publicationStatus": "not_published"
+    },
+    {
+      "productCode": "ipvr00381",
+      "result": "manufacturer_official_product_page_verified",
+      "officialSource": "https://ideapocket.com/works/detail/IPVR381",
+      "verifiedFields": "official title, performer ひなの花音, release date 2026-08-06, maker product code IPVR381, runtime 77 minutes, label IP-VR",
+      "note": "API candidate and manufacturer's individual page match. Manufacturer page includes the common notice that all performers are 18 or older.",
+      "publicationStatus": "not_published"
+    }
+  ],
+  "progress": {
+    "standardCandidatesInBatch": 20,
+    "standardCandidatesWithRecordedChecks": 4,
+    "vrCandidatesInBatch": 10,
+    "vrOfficialPagesVerified": 2,
+    "vrPending": 8,
+    "publicationApproved": 0
+  }
 }
