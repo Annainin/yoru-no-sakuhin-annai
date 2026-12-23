@@ -107,12 +107,37 @@ def main():
             locs = [node.text for node in root.iter() if node.tag.endswith("loc")]
             if len(locs) != len(set(locs)):
                 error("sitemap.xml contains duplicate URLs")
+            base_url = "https://annainin.github.io/yoru-no-sakuhin-annai/"
             for w in works:
-                expected = "https://annainin.github.io/yoru-no-sakuhin-annai/" + str(w.get("id", "")).strip() + ".html"
+                expected = base_url + str(w.get("id", "")).strip() + ".html"
+                if expected not in locs:
+                    error(f"sitemap.xml missing {expected}")
+            for p in performers:
+                expected = base_url + "performer-" + str(p.get("id", "")).strip() + ".html"
                 if expected not in locs:
                     error(f"sitemap.xml missing {expected}")
         except Exception as exc:
             error(f"sitemap.xml is invalid: {exc}")
+
+    # Public counters and editorial disclosure must stay aligned with catalog totals.
+    index_path = ROOT / "index.html"
+    if index_path.is_file():
+        index_html = index_path.read_text(encoding="utf-8")
+        for element_id, expected_count, label in (
+            ("statWorks", len(works), "work"),
+            ("statActors", len(performers), "performer"),
+        ):
+            match = re.search(r'<strong id="' + element_id + r'">\\s*(\\d+)\\s*</strong>', index_html)
+            if not match:
+                error(f"index.html missing numeric counter {element_id}")
+            elif int(match.group(1)) != expected_count:
+                error(f"index.html {label} counter is {match.group(1)}; catalog has {expected_count}")
+
+    policy_path = ROOT / "editorial-policy.html"
+    if policy_path.is_file():
+        policy_html = policy_path.read_text(encoding="utf-8")
+        if f"{len(works)}件中" not in policy_html:
+            error(f"editorial-policy.html does not disclose current total of {len(works)} works")
 
     print(f"Catalog version: {catalog.get('version', '(missing)')}")
     print(f"Works: {len(works)} | Performers: {len(performers)}")
