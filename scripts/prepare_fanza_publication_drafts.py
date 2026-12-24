@@ -34,9 +34,17 @@ def record_code_keys(record):
 
 
 def is_eligible(verified):
+    # Accept only explicit manufacturer-official product-page verification states.
+    # A loose substring check could accidentally admit unrelated statuses containing
+    # the word "product" without proving that a primary source was checked.
     status = str(verified.get("verificationStatus", "")).lower()
+    official_statuses = {
+        "official_maker_product_page",
+        "manufacturer_official_product_page_verified",
+    }
     return (
-        ("official" in status and ("maker" in status or "product" in status))
+        status in official_statuses
+        and bool(verified.get("officialUrl"))
         and verified.get("publishable") is True
         and not verified.get("remainingChecks")
         and not verified.get("publicationHoldReason")
