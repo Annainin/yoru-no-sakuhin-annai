@@ -242,6 +242,37 @@
       "publishable": true,
       "publicationStatus": "published_in_catalog",
       "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-mngs00079.html"
+    },
+    {
+      "productCode": "mimk00285",
+      "apiProductCode": "mimk00285",
+      "manufacturerProductCode": "MIMK285",
+      "maker": "ムーディーズ",
+      "label": "まんきつ",
+      "officialTitle": "中身は純情乙女なギャルの発情乳首が限界！ 両片想いが実らないギャルさんはイラムラチクニーが止まらない！ シリーズ累計11万部突破純愛×乳首（!?）ラブコメディ！",
+      "performer": "椿りか",
+      "releaseDate": "2026-08-04",
+      "duration": "120分",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://moodyz.com/works/detail/MIMK285",
+      "performerUrl": "https://moodyz.com/actress/detail/713578",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "公式出演者プロフィール",
+        "18歳以上の共通注記"
+      ],
+      "remainingChecks": [
+        "登場人物の年齢・学校設定の明確化"
+      ],
+      "publicationHoldReason": "MOODYZ公式紹介文に「クラスメイト」との設定があるが、登場人物の年齢・学校設定を公式ページから確認できないため、サイトの年齢・学校表現に関する保守的な編集基準により公開保留。出演女優が18歳以上との共通注記だけでは登場人物の設定年齢を確定できない。",
+      "formatNote": "メーカー公式ページはDVD品番MIMK285・収録120分・DVD発売日2026-08-04を表示。API配信候補日2026-07-31とは異なるため、公式DVD発売日を記録。FANZA購入欄にはダウンロード＋ストリーミングとDVDの両方を表示するが、公開時はAPIアフィリエイトURLの形式照合が別途必要。",
+      "publishable": false
     }
   ]
 }
