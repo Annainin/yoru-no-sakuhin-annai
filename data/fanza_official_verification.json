@@ -351,6 +351,36 @@
       ],
       "publicationHoldReason": "REbecca公式サイトの検索一覧・作品一覧で「Nene キミと過ごす夏・三澄寧々」の作品名と出演者・三澄寧々を確認。ただし公式ページ上でAPI候補の品番REBD-1051（h_346rebd01051）との対応、個別商品ページ、発売日・収録時間を確定できていない。第三者サイトに掲載された品番・発売日等は公式確認として採用せず、同一作品・品番の対応が確定するまで公開保留。",
       "publishable": false
+    },
+    {
+      "productCode": "ipzz00810",
+      "apiProductCode": "ipzz00810",
+      "manufacturerProductCode": "IPZZ810",
+      "maker": "アイデアポケット",
+      "officialTitle": "リゾートバイトを始めた僕が海の家で働く笑顔眩しい健康的巨乳お姉さんの肉食騎乗位に1週間ずっと搾り取られたひと夏の甘エロい想い出。",
+      "performer": "長浜みつり",
+      "releaseDate": "2026-05-12",
+      "duration": "120分",
+      "label": "ティッシュ",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://ideapocket.com/works/detail/IPZZ810",
+      "performerUrl": "https://ideapocket.com/actress/detail/835861",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "公式出演者プロフィール",
+        "発売日",
+        "メーカー品番",
+        "収録時間",
+        "単体作品区分",
+        "18歳以上の共通注記",
+        "FANZAダウンロード＋ストリーミング購入導線"
+      ],
+      "remainingChecks": [],
+      "formatNote": "IDEAPOCKET公式個別商品ページで正式タイトル、出演者・長浜みつり、DVD品番IPZZ810、公式発売日2026-05-12、収録時間120分、単体作品、FANZAダウンロード＋ストリーミング購入導線を確認。公式出演者プロフィールでも長浜みつりを確認。作品紹介は大学生設定だが、未成年を示す記述はなく、公式共通注記で出演女優18歳以上を確認。API候補コードipzz00810は公式品番IPZZ810とゼロ埋め差を除いて一致。API候補の発売日2026-05-08は採用せず、公式DVD発売日を採用。公開対象形式はアフィリエイトリンクと一致するダウンロード＋ストリーミングのみとし、DVDリンクは別導線のため掲載しない。",
+      "publicationStatus": "verified_pending_draft",
+      "publishable": true
     }
   ]
 }
