@@ -21,8 +21,29 @@ def fetch(offset):
     }
     url = API_URL + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
-    with urllib.request.urlopen(req, timeout=40) as res:
-        return json.load(res)
+    # Transient API/network failures should not immediately abort the daily run.
+    # Retry rate limits and server errors with a short exponential backoff.
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as res:
+                payload = json.load(res)
+            if not isinstance(payload, dict) or not isinstance(payload.get("result"), dict):
+                raise ValueError(f"FANZA API returned an unexpected response at offset {offset}")
+            return payload
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429 and exc.code < 500:
+                raise
+            if attempt == 3:
+                raise
+            wait = 2 ** (attempt + 1)
+            print(f"FANZA API HTTP {exc.code} at offset {offset}; retrying in {wait}s ({attempt + 1}/3).")
+            time.sleep(wait)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+            if attempt == 3:
+                raise
+            wait = 2 ** (attempt + 1)
+            print(f"FANZA API/network error at offset {offset}: {exc}; retrying in {wait}s ({attempt + 1}/3).")
+            time.sleep(wait)
 
 def code_keys(value):
     """Return compact and zero-padding-insensitive product-code aliases."""
