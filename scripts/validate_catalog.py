@@ -181,6 +181,30 @@ def main():
             elif int(match.group(1)) != expected_count:
                 error(f"index.html {label} counter is {match.group(1)}; catalog has {expected_count}")
 
+    # Catalog description and homepage notice must reflect the same live totals.
+    expected_work_label = f"掲載作品{len(works)}件"
+    expected_performer_label = f"出演者{len(performers)}名"
+    description = str(catalog.get("description", ""))
+    if expected_work_label not in description:
+        error(f"catalog.description does not disclose {expected_work_label}")
+    if expected_performer_label not in description:
+        error(f"catalog.description does not disclose {expected_performer_label}")
+    if index_path.is_file() and expected_work_label not in index_html:
+        error(f"index.html does not disclose {expected_work_label}")
+
+    # The public dashboard is generated after catalog validation in the workflow.
+    status_path = ROOT / "automation-status.json"
+    if status_path.is_file():
+        try:
+            public_status = json.loads(status_path.read_text(encoding="utf-8"))
+            status_catalog = public_status.get("catalog", {})
+            if status_catalog.get("works") != len(works):
+                error(f"automation-status.json work count is {status_catalog.get('works')}; catalog has {len(works)}")
+            if status_catalog.get("performers") != len(performers):
+                error(f"automation-status.json performer count is {status_catalog.get('performers')}; catalog has {len(performers)}")
+        except Exception as exc:
+            error(f"automation-status.json is invalid JSON: {exc}")
+
     policy_path = ROOT / "editorial-policy.html"
     if policy_path.is_file():
         policy_html = policy_path.read_text(encoding="utf-8")
