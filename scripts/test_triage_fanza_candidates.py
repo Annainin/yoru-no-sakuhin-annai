@@ -92,11 +92,7 @@ class TriageRulesTest(unittest.TestCase):
             input_path.write_text(json.dumps({"candidates": [reviewed, fresh]}), encoding="utf-8")
             queue_path.write_text(json.dumps({"items": [{"productCode": "TEST00001"}]}), encoding="utf-8")
             verification_path.write_text(json.dumps({"records": []}), encoding="utf-8")
-            with patch.object(triage, "INPUT", input_path), \\
-                 patch.object(triage, "OUTPUT", output_path), \\
-                 patch.object(triage, "REVIEW_QUEUE", queue_path), \\
-                 patch.object(triage, "VERIFICATION_LOG", verification_path), \\
-                 redirect_stdout(StringIO()):
+            with patch.object(triage, "INPUT", input_path), patch.object(triage, "OUTPUT", output_path), patch.object(triage, "REVIEW_QUEUE", queue_path), patch.object(triage, "VERIFICATION_LOG", verification_path), redirect_stdout(StringIO()):
                 triage.main()
             result = json.loads(output_path.read_text(encoding="utf-8"))
             self.assertEqual(1, result["alreadyReviewedExcluded"])
