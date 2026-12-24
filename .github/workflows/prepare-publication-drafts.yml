@@ -13,6 +13,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Test safe publication draft preparation
+        run: python3 -m unittest scripts.test_prepare_fanza_publication_drafts -v
+
+      - name: Validate catalog integrity
+        run: python3 scripts/validate_catalog.py
+
       - name: Prepare review-only publication drafts
         run: python3 scripts/prepare_fanza_publication_drafts.py
 
