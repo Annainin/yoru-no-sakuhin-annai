@@ -30,6 +30,12 @@ class DynamicDetailPageStructureTests(unittest.TestCase):
             html, ("actorName", "actorSource", "actorStatus", "actorWorkCount", "actorWorks")
         ), [])
 
+    def test_legacy_static_detail_page_is_allowed(self):
+        html = '<h1>作品詳細</h1><p>メーカー公式情報を掲載</p>'
+        self.assertEqual(page_structure_errors(
+            html, ("detailTitle", "detailPerformers", "detailSpecs", "detailSource", "relatedGrid")
+        ), [])
+
     def test_missing_dynamic_hook_is_reported(self):
         html = '<h1 id="detailTitle"></h1><script src="app.js"></script>'
         self.assertEqual(
