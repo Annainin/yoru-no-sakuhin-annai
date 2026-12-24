@@ -34,14 +34,28 @@ def code_keys(value):
     return keys
 
 
-def collect_catalog_codes(catalog):
-    """Collect every known product/content/image code from catalog works."""
+def collect_known_codes(*sources):
+    """Collect product-code aliases recursively from catalog and review records."""
     found = set()
-    for work in catalog.get("works", []):
-        for field in ("productCode", "contentId", "imageContentId",
-                      "manufacturerProductCode", "apiProductCode", "officialProductCode"):
-            found.update(code_keys(work.get(field)))
+    code_fields = ("productCode", "contentId", "imageContentId",
+                   "manufacturerProductCode", "apiProductCode", "officialProductCode")
+    def walk(value):
+        if isinstance(value, dict):
+            for field in code_fields:
+                found.update(code_keys(value.get(field)))
+            for child in value.values():
+                walk(child)
+        elif isinstance(value, list):
+            for child in value:
+                walk(child)
+    for source in sources:
+        walk(source)
     return found
+
+
+def collect_catalog_codes(catalog):
+    """Backward-compatible helper for catalog-only duplicate checks."""
+    return collect_known_codes(catalog)
 
 
 def first_name(items):
@@ -53,7 +67,12 @@ def first_name(items):
 
 def main():
     catalog = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
-    existing = collect_catalog_codes(catalog)
+    review_queue_path = Path("data/fanza_review_queue.json")
+    verification_path = Path("data/fanza_official_verification.json")
+    review_queue = json.loads(review_queue_path.read_text(encoding="utf-8")) if review_queue_path.exists() else {}
+    verification = json.loads(verification_path.read_text(encoding="utf-8")) if verification_path.exists() else {}
+    # Do not repeatedly fetch works already published, held, or awaiting manual review.
+    existing = collect_known_codes(catalog, review_queue, verification)
     all_items, api_total = [], None
     for offset in range(1, SCAN_LIMIT + 1, HITS_PER_REQUEST):
         payload = fetch(offset)
