@@ -247,7 +247,7 @@ def main():
     index_path.write_text(index_html, encoding="utf-8")
     for page_path in ROOT.glob("*.html"):
         page_html = page_path.read_text(encoding="utf-8")
-        page_html = page_html.replace("app.js?v=20261224-catalog-sync", "app.js?v=20261224-api-catalog")
+        page_html = re.sub(r'app\\.js(?:\\?v=[^"\\']*)?', "app.js?v=20261224-samples-prices", page_html)
         page_path.write_text(page_html, encoding="utf-8")
 
     policy_path = ROOT / "editorial-policy.html"
