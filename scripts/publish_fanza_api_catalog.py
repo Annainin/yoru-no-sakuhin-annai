@@ -7,7 +7,7 @@ import html
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,12 +69,15 @@ def collect_reviewed(value, found):
 
 def make_work_page(template, work_id, title):
     page = template.replace("work-mngs00079.html", work_id + ".html")
-    page = page.replace("撮影会を舞台にした彩月七緒出演作品", title)
+    page = page.replace("撮影会を舞台にした彩月七緒出演作品", esc(title))
+    page = page.replace("画像・動画・公式紹介文の転載は行わず、正式な広告リンクも未掲載です。", "画像・動画・公式紹介文の転載は行いません。広告リンクはFANZA配信ページへ移動します。")
     return page
 
 def make_performer_page(template, performer_id, name):
     page = template.replace("performer-satsuki-nao.html", "performer-" + performer_id + ".html")
-    page = page.replace("彩月七緒", name)
+    page = page.replace("彩月七緒", esc(name))
+    page = page.replace("メーカー公式個別商品ページで照合した作品一覧。", "FANZA/DMM商品情報APIに基づく掲載作品一覧。")
+    page = page.replace("公式プロフィール・出演者一覧への出典と、個別作品ページまで照合できた作品を表示します。", "FANZA/DMM商品情報APIの出演者情報と、掲載中の作品情報を表示します。")
     return page
 
 def main():
@@ -119,6 +122,9 @@ def main():
         if not all((code, title, item.get("maker"), item.get("releaseDate"), actress.get("name"), actress.get("id"))):
             continue
         if not all(safe_https(item.get(k)) for k in ("imageUrl", "affiliateUrl", "productUrl")):
+            continue
+        affiliate_query = parse_qs(urlparse(item["affiliateUrl"]).query)
+        if not affiliate_query.get("af_id"):
             continue
         release = str(item.get("releaseDate", ""))[:10]
         try:
@@ -229,6 +235,10 @@ def main():
     index_html = re.sub(r"掲載作品\d+件のうち\d+件はメーカー公式.*?掲載しません。", f"掲載作品{len(works)}件。作品情報はFANZA/DMM商品情報APIを基礎に自動精査し、メーカー公式確認済み情報とAPI情報由来の記録を区別します。画像はAPIから取得した商品画像を使用します。", index_html)
     index_html = re.sub(r"掲載作品\d+件", f"掲載作品{len(works)}件", index_html)
     index_path.write_text(index_html, encoding="utf-8")
+    for page_path in ROOT.glob("*.html"):
+        page_html = page_path.read_text(encoding="utf-8")
+        page_html = page_html.replace("app.js?v=20261224-catalog-sync", "app.js?v=20261224-api-catalog")
+        page_path.write_text(page_html, encoding="utf-8")
 
     policy_path = ROOT / "editorial-policy.html"
     policy = policy_path.read_text(encoding="utf-8")
