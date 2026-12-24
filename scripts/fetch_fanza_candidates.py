@@ -8,7 +8,7 @@ AFFILIATE_ID = os.environ["DMM_AFFILIATE_ID"]
 API_URL = "https://api.dmm.com/affiliate/v3/ItemList"
 OUT = Path("data/fanza_candidates.json")
 HITS_PER_REQUEST = 100
-SCAN_LIMIT = 500
+SCAN_LIMIT = 1000
 
 def fetch(offset):
     params = {
