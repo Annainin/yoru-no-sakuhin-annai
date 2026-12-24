@@ -1202,7 +1202,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T05:14:55.944Z",
+  "updatedAt": "2026-12-24T06:00:00.000Z",
   "secondBatch": {
     "vr": [
       {
@@ -1295,6 +1295,25 @@
           "officialPerformer": "東雲怜弥（公式出演者ページで確認）"
         },
         "reviewNote": "DMM API候補では出演者が「豊岡さつき」と記録されているが、SILK LABO公式の商品一覧は「スキンシップ・レッスン」を掲載し、公式出演者ページは東雲怜弥の出演作品として掲載。出演者情報が一致しないため、API候補と公式作品の同一性・品番対応を確認できない。公式個別商品ページと正確な品番も未確認。第三者サイトの情報は採用せず公開保留。"
+      },
+      {
+        "productCode": "h_346rebd01051",
+        "title": "Nene キミと過ごす夏・三澄寧々",
+        "performer": "三澄寧々（REbecca公式作品一覧で確認）",
+        "maker": "REbecca",
+        "releaseDate": "2026-07-23（API候補情報・未確認）",
+        "workType": "standard",
+        "imageUrl": "https://pics.dmm.co.jp/digital/video/h_346rebd01051/h_346rebd01051pl.jpg",
+        "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_346rebd01051&af_id=shu1129-990&ch=api",
+        "verificationStatus": "official_listing_verified_code_unconfirmed",
+        "reviewStatus": "editorial_hold",
+        "officialSource": "https://www.rebecca-web.com/search.php?type_id=79",
+        "performerSource": "https://www.rebecca-web.com/search.php?type_id=79",
+        "verifiedFields": {
+          "officialTitle": "Nene キミと過ごす夏",
+          "officialPerformer": "三澄寧々"
+        },
+        "reviewNote": "REbecca公式サイトの検索一覧・作品一覧で「Nene キミと過ごす夏・三澄寧々」の作品名と出演者・三澄寧々を確認。ただし公式ページ上でAPI候補の品番REBD-1051（h_346rebd01051）との対応、個別商品ページ、発売日・収録時間を確定できていない。第三者サイトに掲載された品番・発売日等は公式確認として採用せず、同一作品・品番の対応が確定するまで公開保留。"
       }
     ]
   },
@@ -1328,6 +1347,12 @@
       "scope": "priority candidate 1silk02011 / スキンシップ・レッスン",
       "outcome": "SILK LABO公式商品一覧で作品名を確認。公式出演者ページは東雲怜弥の出演作品として掲載。一方、DMM API候補の出演者は豊岡さつきで不一致。公式個別商品ページ・正確な品番対応も未確認のため公開保留として記録。",
       "policy": "APIとメーカー公式情報に出演者不一致がある場合は同一作品と推定せず、第三者情報で補完せず公開しない。"
+    },
+    {
+      "date": "2026-12-24",
+      "scope": "priority candidate h_346rebd01051 / Nene キミと過ごす夏・三澄寧々",
+      "outcome": "REbecca公式検索・作品一覧で作品名と三澄寧々の組み合わせを確認。公式個別商品ページとAPI品番REBD-1051の対応、発売日・収録時間は未確認。第三者サイトの情報は公式確認に転用せず、公開保留として記録。",
+      "policy": "メーカー公式一覧での作品名確認と、品番・個別商品ページの確認を分ける。全項目が一致するまで公開しない。"
     }
   ],
   "priorityRefreshRequestedAt": "2026-12-24",
