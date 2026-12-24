@@ -58,5 +58,20 @@ class TriageRulesTest(unittest.TestCase):
         self.assertFalse(all(incomplete.get(k) for k in ("title", "productCode", "maker", "releaseDate", "imageUrl", "affiliateUrl")))
 
 
+    def test_product_code_normalization_matches_zero_padded_codes(self):
+        self.assertEqual({"mngs00079", "mngs79"}, triage.code_keys("MNGS079"))
+
+    def test_reviewed_codes_are_collected_recursively(self):
+        found = set()
+        triage.collect_reviewed_codes({
+            "firstBatch": {"standard": [{"productCode": "IPZZ00982"}]},
+            "records": [{"manufacturerProductCode": "MNGS079"}],
+        }, found)
+        self.assertIn("ipzz00982", found)
+        self.assertIn("ipzz982", found)
+        self.assertIn("mngs00079", found)
+        self.assertIn("mngs79", found)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
