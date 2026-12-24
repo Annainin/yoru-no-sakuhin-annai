@@ -1374,6 +1374,23 @@
           "label": "ティッシュ"
         },
         "reviewNote": "IDEAPOCKET公式個別商品ページで正式タイトル、出演者・桜空もも、DVD品番IPZZ871、公式発売日2026-08-11、収録時間120分、レーベル「ティッシュ」、単体作品区分、FANZA動画購入導線を確認。公式出演者プロフィールも確認。公式共通注記で出演女優18歳以上を確認。API候補ipzz00871とメーカー品番IPZZ871はゼロ埋め差を除き一致。API候補発売日2026-08-07ではなく公式発売日を採用。FANZAアフィリエイトURLは配信作品ページへの導線で、DVDリンクとは分離して扱う。公開形式はダウンロード＋ストリーミングのみを対象とし、DVD形式を誤って同一リンクで表示しない。"
+      },
+      {
+        "productCode": "jur00812",
+        "title": "宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫SEX。",
+        "performer": "竹内有紀（API候補・公式一覧と不一致）",
+        "maker": "マドンナ",
+        "releaseDate": "2026-07-24（API候補・未確認）",
+        "workType": "standard",
+        "verificationStatus": "official_source_conflict",
+        "reviewStatus": "editorial_hold",
+        "officialSource": "https://madonna-av.com/top",
+        "performerSource": "https://madonna-av.com/top",
+        "verifiedFields": {
+          "officialTitle": "宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫SEX。",
+          "officialPerformer": "小島みなみ（マドンナ公式発売作品一覧）"
+        },
+        "reviewNote": "DMM API候補ではJUR00812／竹内有紀として取得されたが、マドンナ公式トップの発売作品一覧に同一タイトル「宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫SEX。」が掲載され、出演者リンクは小島みなみを示している。公式一覧上でAPI候補の竹内有紀と不一致。品番JUR812との対応も公式個別商品ページで未確認。API候補と公式掲載作品を同一と推定せず、出演者・品番の一致が確認できるまで公開保留。"
       }
     ]
   },
@@ -1425,6 +1442,12 @@
       "scope": "priority candidate ipzz00871 / 桜空もも",
       "outcome": "IDEAPOCKET公式個別商品ページで正式タイトル・出演者・品番IPZZ871・公式発売日2026-08-11・120分・レーベル・単体作品区分を確認。公式出演者プロフィールおよび18歳以上の共通注記も確認。API候補コードと公式品番はゼロ埋め差を除き一致。配信導線をDVDリンクと区別し、下書き生成対象として記録。",
       "policy": "公式個別ページを基準に発売日と品番を採用し、FANZA配信リンクとDVDリンクを混同しない。"
+    },
+    {
+      "date": "2026-12-24",
+      "scope": "priority candidate jur00812 / 竹内有紀",
+      "outcome": "マドンナ公式発売作品一覧で同一タイトルを確認したが、公式リンク先の出演者は小島みなみ。DMM API候補の竹内有紀と不一致。品番JUR812の公式個別ページ対応も未確認。",
+      "policy": "公式情報とAPI候補の出演者が不一致のため、同一作品と推定せず公開保留。"
     }
   ],
   "priorityRefreshRequestedAt": "2026-12-24",
