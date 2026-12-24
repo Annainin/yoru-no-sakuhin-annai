@@ -1223,5 +1223,7 @@
       "outcome": "No new manufacturer-official product pages or performer profiles confirmed. Third-party listings for 13DSVR02041 and CRVR00416 remain secondary references only. No candidates approved for publication.",
       "policy": "Do not publish based on API or third-party metadata alone."
     }
-  ]
+  ],
+  "priorityRefreshRequestedAt": "2026-12-24",
+  "priorityRefreshReason": "審査済み品番を最新の優先候補リストへ反映するための更新トリガー"
 }
