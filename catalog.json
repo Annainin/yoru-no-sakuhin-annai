@@ -1,7 +1,7 @@
 {
-  "version": "6.3.34",
+  "version": "6.3.35",
   "updatedAt": "2026-12-24",
-  "description": "FANZA API連携による自動更新。掲載作品77件、出演者55名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
+  "description": "FANZA API連携による自動更新。掲載作品82件、出演者60名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -755,6 +755,71 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mibb00093"
+      ]
+    },
+    {
+      "id": "fanza-1098305",
+      "name": "由衣陽菜",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=mibb00092",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=mibb00092"
+      ]
+    },
+    {
+      "id": "fanza-1092214",
+      "name": "橘内ひなた",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=mgmq00175",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=mgmq00175"
+      ]
+    },
+    {
+      "id": "fanza-1097130",
+      "name": "白羅冬萌（白岩冬萌）",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=mdvr00461",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=mdvr00461"
+      ]
+    },
+    {
+      "id": "fanza-1106522",
+      "name": "愛那あい",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=lucy00034",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=lucy00034"
+      ]
+    },
+    {
+      "id": "fanza-1097457",
+      "name": "巴ひかり",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=kymi00059",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=kymi00059"
       ]
     }
   ],
@@ -5450,6 +5515,472 @@
         "ビッチ",
         "ボディコン",
         "単体作品"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-mibb00092",
+      "displayTitle": "童顔で豊満ボディー！クビレばっちり身長167cm Gカップ抜群スタイル！立ちバック好きスケベお姉さんがビッチな服着て快楽着衣SEX！ 由衣陽菜",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1098305"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "125分",
+      "productCode": "mibb00092",
+      "contentId": "mibb00092",
+      "maker": "ミル",
+      "makerId": "4809",
+      "label": "----",
+      "labelId": "99999",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "guess",
+          "id": "120751"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=mibb092/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2500~",
+        "list_price": "2500~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "2500",
+              "list_price": "2500"
+            },
+            {
+              "type": "hd",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "2500",
+              "list_price": "2500"
+            },
+            {
+              "type": "androiddl",
+              "price": "2500",
+              "list_price": "2500"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=mibb00092",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "由衣陽菜出演。ミルの2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/mibb00092/mibb00092pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "mibb00092",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmibb00092&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "単体作品",
+        "パンスト・タイツ",
+        "脚フェチ",
+        "尻フェチ",
+        "長身",
+        "ボディコン"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-mgmq00175",
+      "displayTitle": "同僚の隠れビッチ女子社員は高級痴女M性感で働くアナル凸責め風俗嬢 橘内ひなた",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1092214"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "121分",
+      "productCode": "mgmq00175",
+      "contentId": "mgmq00175",
+      "maker": "MEGAMI",
+      "makerId": "6392",
+      "label": "美女神 Queen",
+      "labelId": "25264",
+      "series": [
+        {
+          "name": "同僚の隠れビッチ女子社員は高級痴女M性感で働くアナル凸責め風俗嬢",
+          "id": "4605808"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=mgmq00175/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2980~",
+        "list_price": "2980~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "3480",
+              "list_price": "3480"
+            },
+            {
+              "type": "download",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "iosdl",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "androiddl",
+              "price": "2980",
+              "list_price": "2980"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=mgmq00175",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "橘内ひなた出演。MEGAMIの2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/mgmq00175/mgmq00175pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "mgmq00175",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmgmq00175&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "単体作品",
+        "アナル",
+        "痴女",
+        "フェラ",
+        "手コキ",
+        "M男"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-mdvr00461",
+      "displayTitle": "【VR】乳首舐め手コキ 乳首さわさわディープスロート 乳首ギュイーン杭打ち騎乗位 乳首足裏グリグリ開脚騎乗位 射精の瞬間まで乳首こねくり舐めしゃぶりチク責めエステ 白羅冬萌",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1097130"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "92分",
+      "productCode": "mdvr00461",
+      "contentId": "mdvr00461",
+      "maker": "ムーディーズ",
+      "makerId": "1509",
+      "label": "MOODYZ VR",
+      "labelId": "25848",
+      "series": [
+        {
+          "name": "MOODYZ 8KVR",
+          "id": "4293344"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461-12.jpg"
+      ],
+      "sampleMovieUrl": "",
+      "prices": {
+        "price": "1480~",
+        "list_price": "1480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "8k",
+              "price": "2280",
+              "list_price": "2280"
+            },
+            {
+              "type": "hd",
+              "price": "1780",
+              "list_price": "1780"
+            },
+            {
+              "type": "download",
+              "price": "1480",
+              "list_price": "1480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 2,
+        "average": "3.50"
+      },
+      "workType": "vr",
+      "format": "VR動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=mdvr00461",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "白羅冬萌（白岩冬萌）出演。ムーディーズの2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/mdvr00461/mdvr00461pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "mdvr00461",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmdvr00461&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイクオリティVR",
+        "8KVR",
+        "単体作品",
+        "VR専用",
+        "独占配信",
+        "主観",
+        "中出し",
+        "痴女",
+        "M男",
+        "エステ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-lucy00034",
+      "displayTitle": "僕の自慢のギャル妻はいつでもどこでもフェラしてくる！ 愛那あい",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1106522"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "130分",
+      "productCode": "lucy00034",
+      "contentId": "lucy00034",
+      "maker": "LUCY’S",
+      "makerId": "309940",
+      "label": "LUCY’S",
+      "labelId": "2066856",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "NAGARE",
+          "id": "120732"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=lucy00034/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "3450",
+              "list_price": "3450"
+            },
+            {
+              "type": "hd",
+              "price": "2950",
+              "list_price": "2950"
+            },
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=lucy00034",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "愛那あい出演。LUCY’Sの2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/lucy00034/lucy00034pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "lucy00034",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dlucy00034&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "単体作品",
+        "人妻・主婦",
+        "フェラ",
+        "ギャル",
+        "巨乳",
+        "日焼け"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-kymi00059",
+      "displayTitle": "CFNM完全着衣ピタピタ痴女！こんな変態女とオマ〇コできるなんて、幸せね！ 巴ひかり",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1097457"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "134分",
+      "productCode": "kymi00059",
+      "contentId": "kymi00059",
+      "maker": "ミル",
+      "makerId": "4809",
+      "label": "----",
+      "labelId": "99999",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "夢野あいだ",
+          "id": "101216"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059-12.jpg"
+      ],
+      "sampleMovieUrl": "",
+      "prices": {
+        "price": "2500~",
+        "list_price": "2500~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "2500",
+              "list_price": "2500"
+            },
+            {
+              "type": "hd",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "2500",
+              "list_price": "2500"
+            },
+            {
+              "type": "androiddl",
+              "price": "2500",
+              "list_price": "2500"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=kymi00059",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "巴ひかり出演。ミルの2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/kymi00059/kymi00059pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "kymi00059",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dkymi00059&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "バニーガール",
+        "単体作品",
+        "脚フェチ",
+        "尻フェチ",
+        "痴女",
+        "着エロ"
       ],
       "dataSource": "DMM Webサービス 商品情報API"
     }
