@@ -37,7 +37,10 @@ jobs:
               owner, repo, per_page: 50
             });
             const runs = workflows.data.workflow_runs;
-            const latest = (name) => runs.find(r => r.name === name);
+            const latest = (name) =>
+              runs.find(r => r.name === name && r.status === 'in_progress') ||
+              runs.find(r => r.name === name && ['queued', 'pending'].includes(r.status)) ||
+              runs.find(r => r.name === name);
             const fanza = latest('Fetch FANZA candidate batch');
             const pages = latest('pages build and deployment');
 
