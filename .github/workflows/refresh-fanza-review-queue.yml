@@ -27,6 +27,8 @@ jobs:
       - name: Build and safely commit latest review-only priority queue
         run: |
           set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard origin/main
