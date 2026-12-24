@@ -1,0 +1,104 @@
+name: Monitor site automation
+
+on:
+  workflow_dispatch:
+  schedule:
+    # GitHub scheduled workflows have a 5-minute minimum interval.
+    - cron: '*/5 * * * *'
+  workflow_run:
+    workflows:
+      - Fetch FANZA candidate batch
+    types:
+      - completed
+      - requested
+      - in_progress
+    branches:
+      - main
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+
+concurrency:
+  group: site-automation-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Inspect latest FANZA and Pages runs
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const workflows = await github.rest.actions.listWorkflowRunsForRepo({
+              owner, repo, per_page: 50
+            });
+            const runs = workflows.data.workflow_runs;
+            const latest = (name) => runs.find(r => r.name === name);
+            const fanza = latest('Fetch FANZA candidate batch');
+            const pages = latest('pages build and deployment');
+
+            const lines = [
+              '# Site automation monitor',
+              '',
+              `Checked at: ${new Date().toISOString()}`,
+              '',
+              `- FANZA batch: ${fanza ? `${fanza.status} / ${fanza.conclusion || 'running'} (#${fanza.run_number})` : 'not found'}`,
+              `- Pages deployment: ${pages ? `${pages.status} / ${pages.conclusion || 'running'} (#${pages.run_number})` : 'not found'}`,
+              ''
+            ];
+
+            const failures = [];
+            if (!fanza) failures.push('FANZA workflow run was not found.');
+            else if (fanza.status === 'completed' && fanza.conclusion !== 'success') {
+              failures.push(`FANZA batch #${fanza.run_number} ended: ${fanza.conclusion}. ${fanza.html_url}`);
+            }
+            if (pages && pages.status === 'completed' && pages.conclusion !== 'success') {
+              failures.push(`Pages deployment #${pages.run_number} ended: ${pages.conclusion}. ${pages.html_url}`);
+            }
+
+            if (fanza && fanza.status === 'completed' && fanza.conclusion === 'success') {
+              lines.push(`Latest successful FANZA run: ${fanza.html_url}`);
+            }
+            if (failures.length) {
+              lines.push('## Detected issues', ...failures.map(x => `- ${x}`));
+              core.setFailed(failures.join('\n'));
+            } else {
+              lines.push('No completed-run errors detected.');
+            }
+            await core.summary.addRaw(lines.join('\n')).write();
+
+      - name: Open or update a single incident issue on failure
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const title = '[自動監視] サイト自動処理でエラーを検知';
+            const existing = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', per_page: 100
+            });
+            const found = existing.data.find(i => i.title === title);
+            const body = [
+              'GitHub Actions の監視処理が、FANZA自動処理またはPages公開の異常を検知しました。',
+              '',
+              `検知時刻: ${new Date().toISOString()}`,
+              `監視ワークフロー: ${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`,
+              '',
+              '最新の実行ログと対象ワークフローを確認し、原因を特定してください。作品の審査基準や公開条件は自動で緩和しません。'
+            ].join('\n');
+            if (found) {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number: found.number, body
+              });
+            } else {
+              await github.rest.issues.create({
+                owner, repo, title, body
+              });
+            }
