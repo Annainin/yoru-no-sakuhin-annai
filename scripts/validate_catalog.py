@@ -58,6 +58,18 @@ def main():
     performer_ids = [str(p.get("id", "")).strip() for p in performers]
     work_ids = [str(w.get("id", "")).strip() for w in works]
     product_codes = [str(w.get("productCode", "")).replace("-", "").strip().lower() for w in works]
+    # Trusted affiliate IDs are sourced only from manually/officially verified records.
+    trusted_affiliate_ids = {
+        affiliate_id
+        for work in works
+        if str(work.get("verificationStatus", "")) != "fanza_api_item"
+        for affiliate_id in __import__("urllib.parse", fromlist=["parse_qs"]).parse_qs(
+            __import__("urllib.parse", fromlist=["urlparse"]).urlparse(
+                work.get("affiliateUrl", "")
+            ).query
+        ).get("af_id", [])
+        if affiliate_id
+    }
 
     for label, values in (("performer id", performer_ids), ("work id", work_ids), ("product code", product_codes)):
         if any(not value for value in values):
@@ -101,8 +113,16 @@ def main():
         status = str(w.get("verificationStatus", ""))
         if not (status.startswith("official_") or status == "fanza_api_item"):
             error(f"{wid or code}: verificationStatus must be official_* or fanza_api_item")
-        if status == "fanza_api_item" and w.get("sourceLabel") != "FANZA/DMM Webサービス 商品情報API":
-            error(f"{wid or code}: API-origin record must disclose its source")
+        if status == "fanza_api_item":
+            if w.get("sourceLabel") != "FANZA/DMM Webサービス 商品情報API":
+                error(f"{wid or code}: API-origin record must disclose its source")
+            if not is_safe_https_url(affiliate_url):
+                error(f"{wid or code}: API-origin record requires a valid HTTPS affiliateUrl")
+            else:
+                from urllib.parse import parse_qs
+                affiliate_ids = parse_qs(urlparse(affiliate_url).query).get("af_id", [])
+                if not affiliate_ids or not any(aid in trusted_affiliate_ids for aid in affiliate_ids):
+                    error(f"{wid or code}: API-origin affiliate ID does not match trusted catalog IDs")
         refs = w.get("performerIds")
         if not isinstance(refs, list) or not refs:
             error(f"{wid or code}: performerIds missing")
