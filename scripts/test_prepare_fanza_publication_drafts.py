@@ -84,6 +84,21 @@ class PublicationDraftTests(unittest.TestCase):
         }
         self.assertFalse(is_eligible(verified))
 
+    def test_unrecognized_product_status_is_not_eligible(self):
+        verified = {
+            "verificationStatus": "third_party_product_page",
+            "officialUrl": "https://example.com/product",
+            "publishable": True, "remainingChecks": [],
+        }
+        self.assertFalse(is_eligible(verified))
+
+    def test_official_status_without_official_url_is_not_eligible(self):
+        verified = {
+            "verificationStatus": "official_maker_product_page",
+            "publishable": True, "remainingChecks": [],
+        }
+        self.assertFalse(is_eligible(verified))
+
     def test_cleared_unpublished_candidate_becomes_draft_only(self):
         queue = {"records": [{
             "productCode": "new00123", "apiProductCode": "new00123",
