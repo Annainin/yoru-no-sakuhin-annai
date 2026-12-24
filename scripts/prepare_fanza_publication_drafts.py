@@ -22,6 +22,17 @@ def code_keys(value):
     return keys
 
 
+def record_code_keys(record):
+    """Collect every supported product-code alias from one catalog or review record."""
+    keys = set()
+    for field in (
+        "productCode", "apiProductCode", "manufacturerProductCode",
+        "officialProductCode", "contentId", "imageContentId", "id",
+    ):
+        keys.update(code_keys(record.get(field)))
+    return keys
+
+
 def is_eligible(verified):
     status = str(verified.get("verificationStatus", "")).lower()
     return (
@@ -36,9 +47,7 @@ def is_eligible(verified):
 def build_drafts(queue_data, verification_data, catalog_data):
     catalog_keys = set()
     for work in catalog_data.get("works", []):
-        catalog_keys |= code_keys(work.get("productCode"))
-        catalog_keys |= code_keys(work.get("apiProductCode"))
-        catalog_keys |= code_keys(work.get("id"))
+        catalog_keys |= record_code_keys(work)
 
     # The current review queue groups candidates under firstBatch/secondBatch
     # by work type. Also accept a flat records array for future schema versions.
@@ -53,17 +62,13 @@ def build_drafts(queue_data, verification_data, catalog_data):
     for verified in verification_data.get("records", []):
         if not is_eligible(verified):
             continue
-        verified_keys = code_keys(verified.get("productCode"))
-        verified_keys |= code_keys(verified.get("apiProductCode"))
-        verified_keys |= code_keys(verified.get("manufacturerProductCode"))
+        verified_keys = record_code_keys(verified)
         if not verified_keys or verified_keys & catalog_keys:
             continue
 
         match = None
         for candidate in queue_records:
-            candidate_keys = code_keys(candidate.get("productCode"))
-            candidate_keys |= code_keys(candidate.get("apiProductCode"))
-            candidate_keys |= code_keys(candidate.get("manufacturerProductCode"))
+            candidate_keys = record_code_keys(candidate)
             if verified_keys & candidate_keys:
                 match = candidate
                 break
