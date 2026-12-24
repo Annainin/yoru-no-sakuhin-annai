@@ -37,7 +37,7 @@ def normalized_product_code_keys(value):
     if not compact:
         return set()
     keys = {compact}
-    match = re.fullmatch(r"([a-z]+)0*(\\d+)", compact)
+    match = re.fullmatch(r"([a-z]+)0*(\d+)", compact)
     if match:
         keys.add(match.group(1) + str(int(match.group(2))))
     return keys
