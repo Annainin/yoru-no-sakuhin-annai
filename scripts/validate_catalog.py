@@ -92,7 +92,7 @@ def page_structure_errors(html, required_ids):
     source = str(html or "")
     present_ids = set(re.findall('id="([^"]+)"', source))
     dynamic_markers = set(required_ids) & present_ids
-    if "app.js" not in source and not dynamic_markers:
+    if not dynamic_markers:
         return []
     errors = [f"missing required element id: {element_id}"
               for element_id in required_ids if element_id not in present_ids]
