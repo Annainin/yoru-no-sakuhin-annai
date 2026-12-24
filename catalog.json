@@ -1,7 +1,7 @@
 {
-  "version": "6.3.36",
+  "version": "6.3.37",
   "updatedAt": "2026-12-24",
-  "description": "FANZA API連携による自動更新。掲載作品87件、出演者65名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
+  "description": "FANZA API連携による自動更新。掲載作品92件、出演者70名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -885,6 +885,71 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bhg00059"
+      ]
+    },
+    {
+      "id": "fanza-1093790",
+      "name": "小野坂ゆいか",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=avsa00472",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=avsa00472"
+      ]
+    },
+    {
+      "id": "fanza-27588",
+      "name": "愛川由美",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=aldn00636",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=aldn00636"
+      ]
+    },
+    {
+      "id": "fanza-23130",
+      "name": "川上ゆう（森野雫）",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=aldn00635",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=aldn00635"
+      ]
+    },
+    {
+      "id": "fanza-1020685",
+      "name": "森沢かな（飯岡かなこ）",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=aldn00634",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=aldn00634"
+      ]
+    },
+    {
+      "id": "fanza-1085063",
+      "name": "安堂はるの",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=agkc00001",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=agkc00001"
       ]
     }
   ],
@@ -6542,6 +6607,529 @@
         "超乳",
         "巨乳",
         "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-avsa00472",
+      "displayTitle": "セレブリティファック！ 美脚がバエる極上セレブと着たまま快楽追究SEX！ 小野坂ゆいか",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1093790"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "120分",
+      "productCode": "avsa00472",
+      "contentId": "avsa00472",
+      "maker": "AVS collector’s",
+      "makerId": "40077",
+      "label": "AVSCollector’s",
+      "labelId": "21386",
+      "series": [
+        {
+          "name": "セレブリティファック！",
+          "id": "4592049"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "大志道",
+          "id": "113625"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=avsa00472/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2800~",
+        "list_price": "2800~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "3800",
+              "list_price": "3800"
+            },
+            {
+              "type": "hd",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "download",
+              "price": "2800",
+              "list_price": "2800"
+            },
+            {
+              "type": "iosdl",
+              "price": "2800",
+              "list_price": "2800"
+            },
+            {
+              "type": "androiddl",
+              "price": "2800",
+              "list_price": "2800"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=avsa00472",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "小野坂ゆいか出演。AVS collector’sの2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/avsa00472/avsa00472pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "avsa00472",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Davsa00472&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "単体作品",
+        "着エロ",
+        "長身",
+        "お姉さん",
+        "ビッチ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-aldn00636",
+      "displayTitle": "娘の彼と… 密会中出し続ける日々 愛川由美",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-27588"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "105分",
+      "productCode": "aldn00636",
+      "contentId": "aldn00636",
+      "maker": "タカラ映像",
+      "makerId": "40019",
+      "label": "ALEDDIN",
+      "labelId": "4011",
+      "series": [
+        {
+          "name": "娘の彼と",
+          "id": "4412354"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "九十九究太",
+          "id": "101503"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=aldn636/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "1480~",
+        "list_price": "1480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "4k",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "hd",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "iosdl",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "androiddl",
+              "price": "1480",
+              "list_price": "1480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 2,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=aldn00636",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "愛川由美出演。タカラ映像の2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/aldn00636/aldn00636pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "aldn00636",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Daldn00636&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "中出し",
+        "熟女",
+        "人妻・主婦",
+        "巨乳",
+        "単体作品"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-aldn00635",
+      "displayTitle": "兄嫁と中出ししまくった数日間 川上ゆう",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-23130"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "129分",
+      "productCode": "aldn00635",
+      "contentId": "aldn00635",
+      "maker": "タカラ映像",
+      "makerId": "40019",
+      "label": "ALEDDIN",
+      "labelId": "4011",
+      "series": [
+        {
+          "name": "兄嫁と中出ししまくった数日間",
+          "id": "4504613"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "来生元也",
+          "id": "101616"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=aldn635/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "1480~",
+        "list_price": "1480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "4k",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "hd",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "iosdl",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "androiddl",
+              "price": "1480",
+              "list_price": "1480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=aldn00635",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "川上ゆう（森野雫）出演。タカラ映像の2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/aldn00635/aldn00635pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "aldn00635",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Daldn00635&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "人妻・主婦",
+        "単体作品",
+        "熟女",
+        "中出し"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-aldn00634",
+      "displayTitle": "町内会の集まりで 森沢かな",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1020685"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "120分",
+      "productCode": "aldn00634",
+      "contentId": "aldn00634",
+      "maker": "タカラ映像",
+      "makerId": "40019",
+      "label": "ALEDDIN",
+      "labelId": "4011",
+      "series": [
+        {
+          "name": "町内会の集まりで",
+          "id": "4354530"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "ちんぽす",
+          "id": "121158"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=aldn634/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "1480~",
+        "list_price": "1480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "4k",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "hd",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "iosdl",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "androiddl",
+              "price": "1480",
+              "list_price": "1480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=aldn00634",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "森沢かな（飯岡かなこ）出演。タカラ映像の2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/aldn00634/aldn00634pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "aldn00634",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Daldn00634&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "単体作品",
+        "熟女",
+        "中出し",
+        "巨乳",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-agkc00001",
+      "displayTitle": "接吻百花 スプリットタンよだれマシマシ濃厚べろキスまみれ100％ 安堂はるの",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1085063"
+      ],
+      "releaseDate": "2026-12-19",
+      "duration": "108分",
+      "productCode": "agkc00001",
+      "contentId": "agkc00001",
+      "maker": "SEX Agent/妄想族",
+      "makerId": "45397",
+      "label": "口（SEX Agent/妄想族）",
+      "labelId": "2068656",
+      "series": [
+        {
+          "name": "接吻百花",
+          "id": "4605810"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "おPinkみーちゃん",
+          "id": "121531"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=agkc001/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "1980~",
+        "list_price": "1980~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "4k",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "hd",
+              "price": "2800",
+              "list_price": "2800"
+            },
+            {
+              "type": "iosdl",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "androiddl",
+              "price": "1980",
+              "list_price": "1980"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=agkc00001",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "安堂はるの出演。SEX Agent/妄想族の2026-12-19発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/agkc00001/agkc00001pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "agkc00001",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dagkc00001&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "キス・接吻",
+        "局部アップ",
+        "セクシー",
+        "単体作品",
+        "妄想族",
+        "3P・4P",
+        "その他フェチ"
       ],
       "dataSource": "DMM Webサービス 商品情報API"
     }
