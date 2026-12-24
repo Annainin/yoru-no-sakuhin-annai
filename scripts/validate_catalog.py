@@ -88,12 +88,15 @@ def has_expected_canonical(html, expected_url):
     return expected_url in parser.hrefs
 
 def page_structure_errors(html, required_ids):
-    """Return missing dynamic-page hooks and whether the shared app script is absent."""
+    """Validate dynamic page hooks while allowing older fully static detail pages."""
     source = str(html or "")
     present_ids = set(re.findall('id="([^"]+)"', source))
+    dynamic_markers = set(required_ids) & present_ids
+    if "app.js" not in source and not dynamic_markers:
+        return []
     errors = [f"missing required element id: {element_id}"
               for element_id in required_ids if element_id not in present_ids]
-    if "<script" not in source or "app.js" not in source:
+    if "app.js" not in source:
         errors.append("shared app.js script is missing")
     return errors
 
