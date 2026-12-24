@@ -223,8 +223,8 @@ def main():
     index_html = re.sub(r'(<strong id="statActors">)\d+(</strong>)', rf'\g<1>{len(performers)}\2', index_html)
     index_html = index_html.replace("公式情報を確認した作品", "掲載作品")
     index_html = index_html.replace("40作品を中心に、公式出演者一覧・発売日一覧で確認した2作品は確認範囲を分けて掲載。", "FANZA/DMM商品情報APIを基礎データとして、掲載基準に基づく自動精査を通過した作品を掲載。")
-    index_html = re.sub(r"掲載作品\\d+件のうち\\d+件はメーカー公式.*?掲載しません。", f"掲載作品{len(works)}件。作品情報はFANZA/DMM商品情報APIを基礎に自動精査し、メーカー公式確認済み情報とAPI情報由来の記録を区別します。画像はAPIから取得した商品画像を使用します。", index_html)
-    index_html = re.sub(r"掲載作品\\d+件", f"掲載作品{len(works)}件", index_html)
+    index_html = re.sub(r"掲載作品\d+件のうち\d+件はメーカー公式.*?掲載しません。", f"掲載作品{len(works)}件。作品情報はFANZA/DMM商品情報APIを基礎に自動精査し、メーカー公式確認済み情報とAPI情報由来の記録を区別します。画像はAPIから取得した商品画像を使用します。", index_html)
+    index_html = re.sub(r"掲載作品\d+件", f"掲載作品{len(works)}件", index_html)
     index_path.write_text(index_html, encoding="utf-8")
 
     policy_path = ROOT / "editorial-policy.html"
