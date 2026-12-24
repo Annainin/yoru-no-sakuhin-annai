@@ -103,7 +103,17 @@ def main():
     enriched = 0
     misses = 0
     errors = 0
-    for work in catalog.get("works", []):
+    skipped_api_records = 0
+    works = catalog.get("works", [])
+    total = len(works)
+    for index, work in enumerate(works, 1):
+        # API-origin records are already populated by the publisher; querying
+        # them again on every daily run only adds latency and duplicate misses.
+        if work.get("verificationStatus") == "fanza_api_item":
+            skipped_api_records += 1
+            continue
+        if index == 1 or index % 10 == 0 or index == total:
+            print(f"Supplemental lookup progress: {index}/{total} catalog records checked; API-origin skipped={skipped_api_records}.", flush=True)
         try:
             time.sleep(DELAY)
             item = api_item(work)
@@ -136,7 +146,7 @@ def main():
     if enriched:
         catalog["updatedAt"] = time.strftime("%Y-%m-%d", time.gmtime())
         CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Supplemental API enrichment: changed={enriched}, exact-match misses={misses}, errors={errors}.")
+    print(f"Supplemental API enrichment: changed={enriched}, exact-match misses={misses}, errors={errors}, API-origin records skipped={skipped_api_records}.")
     print("Original titles, official verification status, source links, and affiliate links were not overwritten.")
     return 0
 
