@@ -1202,7 +1202,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T06:00:00.000Z",
+  "updatedAt": "2026-12-24",
   "secondBatch": {
     "vr": [
       {
@@ -1314,6 +1314,36 @@
           "officialPerformer": "三澄寧々"
         },
         "reviewNote": "REbecca公式サイトの検索一覧・作品一覧で「Nene キミと過ごす夏・三澄寧々」の作品名と出演者・三澄寧々を確認。ただし公式ページ上でAPI候補の品番REBD-1051（h_346rebd01051）との対応、個別商品ページ、発売日・収録時間を確定できていない。第三者サイトに掲載された品番・発売日等は公式確認として採用せず、同一作品・品番の対応が確定するまで公開保留。"
+      },
+      {
+        "productCode": "ipzz00810",
+        "title": "リゾートバイトを始めた僕が海の家で働く笑顔眩しい健康的巨乳お姉さんの肉食騎乗位に1週間ずっと搾り取られたひと夏の甘エロい想い出。",
+        "performer": "長浜みつり",
+        "maker": "アイデアポケット",
+        "releaseDate": "2026-05-12",
+        "workType": "standard",
+        "imageUrl": "https://pics.dmm.co.jp/digital/video/ipzz00810/ipzz00810pl.jpg",
+        "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipzz00810&af_id=shu1129-990&ch=api",
+        "genres": [
+          "お姉さん",
+          "巨乳",
+          "痴女",
+          "騎乗位",
+          "単体作品"
+        ],
+        "verificationStatus": "manufacturer_official_product_page_verified",
+        "reviewStatus": "verified_pending_draft",
+        "officialSource": "https://ideapocket.com/works/detail/IPZZ810",
+        "performerSource": "https://ideapocket.com/actress/detail/835861",
+        "verifiedFields": {
+          "officialTitle": "リゾートバイトを始めた僕が海の家で働く笑顔眩しい健康的巨乳お姉さんの肉食騎乗位に1週間ずっと搾り取られたひと夏の甘エロい想い出。",
+          "performer": "長浜みつり",
+          "releaseDate": "2026-05-12",
+          "manufacturerProductCode": "IPZZ810",
+          "runtimeMinutes": 120,
+          "label": "ティッシュ"
+        },
+        "reviewNote": "IDEAPOCKET公式個別商品ページで正式タイトル、出演者・長浜みつり、DVD品番IPZZ810、公式発売日2026-05-12、収録時間120分、単体作品、FANZAダウンロード＋ストリーミング購入導線を確認。公式出演者プロフィールでも長浜みつりを確認。作品紹介は大学生設定だが、未成年を示す記述はなく、公式共通注記で出演女優18歳以上を確認。API候補コードipzz00810は公式品番IPZZ810とゼロ埋め差を除いて一致。API候補の発売日2026-05-08は採用せず、公式DVD発売日を採用。公開対象形式はアフィリエイトリンクと一致するダウンロード＋ストリーミングのみとし、DVDリンクは別導線のため掲載しない。"
       }
     ]
   },
@@ -1353,6 +1383,12 @@
       "scope": "priority candidate h_346rebd01051 / Nene キミと過ごす夏・三澄寧々",
       "outcome": "REbecca公式検索・作品一覧で作品名と三澄寧々の組み合わせを確認。公式個別商品ページとAPI品番REBD-1051の対応、発売日・収録時間は未確認。第三者サイトの情報は公式確認に転用せず、公開保留として記録。",
       "policy": "メーカー公式一覧での作品名確認と、品番・個別商品ページの確認を分ける。全項目が一致するまで公開しない。"
+    },
+    {
+      "date": "2026-12-24",
+      "scope": "priority candidate ipzz00810 / 長浜みつり",
+      "outcome": "IDEAPOCKET公式個別商品ページと公式出演者プロフィールを照合。公式品番IPZZ810、発売日2026-05-12、120分、出演者・長浜みつり、FANZAダウンロード＋ストリーミング導線を確認。API候補ipzz00810とのゼロ埋め差も一致。編集基準上の保留要因なしとして自動下書き生成対象に登録。",
+      "policy": "公式個別商品ページの情報を優先し、アフィリエイトリンクに一致するダウンロード＋ストリーミング形式のみを対象にする。公開前に自動下書きとリンク整合性を確認する。"
     }
   ],
   "priorityRefreshRequestedAt": "2026-12-24",
