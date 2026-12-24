@@ -52,13 +52,13 @@ def collect_reviewed_codes(value, found):
 def find_verified_record(candidate, records):
     """Match a candidate to a prior official check despite zero-padding or code-field differences."""
     candidate_keys = set()
-    for field in ("productCode", "contentId", "manufacturerProductCode", "officialProductCode"):
+    for field in ("productCode", "contentId", "imageContentId", "manufacturerProductCode", "officialProductCode"):
         candidate_keys.update(code_keys(candidate.get(field)))
     if not candidate_keys:
         return None
     for row in records:
         row_keys = set()
-        for field in ("productCode", "contentId", "manufacturerProductCode", "apiProductCode", "officialProductCode"):
+        for field in ("productCode", "contentId", "imageContentId", "manufacturerProductCode", "apiProductCode", "officialProductCode"):
             row_keys.update(code_keys(row.get(field)))
         if candidate_keys.intersection(row_keys):
             return row
