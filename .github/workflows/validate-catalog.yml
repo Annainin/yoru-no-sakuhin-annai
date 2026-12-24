@@ -13,6 +13,7 @@ on:
       - 'performer-*.html'
       - 'work-*.html'
       - 'scripts/validate_catalog.py'
+      - 'scripts/test_validate_catalog_urls.py'
       - 'scripts/fetch_fanza_candidates.py'
       - 'scripts/check_fanza_candidate_formats.py'
       - 'scripts/triage_fanza_candidates.py'
@@ -29,10 +30,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
       - name: Compile candidate automation scripts
-        run: python3 -m py_compile scripts/fetch_fanza_candidates.py scripts/triage_fanza_candidates.py scripts/check_fanza_candidate_formats.py scripts/prepare_fanza_publication_drafts.py
+        run: python3 -m py_compile scripts/validate_catalog.py scripts/fetch_fanza_candidates.py scripts/triage_fanza_candidates.py scripts/check_fanza_candidate_formats.py scripts/prepare_fanza_publication_drafts.py
       - name: Test conservative candidate screening rules
         run: python3 -m unittest scripts/test_triage_fanza_candidates.py -v
       - name: Test safe publication draft preparation
         run: python3 -m unittest scripts/test_prepare_fanza_publication_drafts.py -v
+      - name: Test catalog URL validation
+        run: python3 -m unittest scripts/test_validate_catalog_urls.py -v
       - name: Validate catalog, detail pages and sitemaps
         run: python3 scripts/validate_catalog.py
