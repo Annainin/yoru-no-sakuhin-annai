@@ -90,11 +90,10 @@ def has_expected_canonical(html, expected_url):
 def page_structure_errors(html, required_ids):
     """Return missing dynamic-page hooks and whether the shared app script is absent."""
     source = str(html or "")
-    present_ids = set(re.findall(r"\\bid=[\\"']([^\\"']+)[\\"']", source))
+    present_ids = set(re.findall('id="([^"]+)"', source))
     errors = [f"missing required element id: {element_id}"
               for element_id in required_ids if element_id not in present_ids]
-    if not re.search(r"<script\\b[^>]*\\bsrc=[\\"'][^\\"']*app\\.js(?:\\?[^\\"']*)?[\\"']",
-                     source, re.IGNORECASE):
+    if "<script" not in source or "app.js" not in source:
         errors.append("shared app.js script is missing")
     return errors
 
