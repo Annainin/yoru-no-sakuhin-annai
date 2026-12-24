@@ -87,6 +87,6 @@ jobs:
           # Rebase generated catalog changes onto the newest main. During conflicts, keep this run's freshly validated catalog/status; homepage totals are recalculated immediately afterward.
           git pull --rebase -X theirs origin main
           python3 scripts/sync_homepage_catalog_counts.py
-          git add index.html
-          git commit -m "Sync homepage catalog totals" || echo "Homepage totals already current"
+          git add index.html catalog.json
+          git commit -m "Sync catalog description and homepage totals" || echo "Homepage totals already current"
           git push
