@@ -36,7 +36,7 @@ jobs:
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: python3 scripts/fetch_fanza_candidates.py
       - name: Check automation script syntax
-        run: python3 -m py_compile scripts/audit_fanza_metadata_apis.py scripts/enrich_catalog_from_api.py scripts/publish_fanza_api_catalog.py scripts/validate_catalog.py
+        run: python3 -m py_compile scripts/audit_fanza_metadata_apis.py scripts/enrich_catalog_from_api.py scripts/publish_fanza_api_catalog.py scripts/update_automation_status.py scripts/validate_catalog.py
       - name: Audit complementary FANZA metadata APIs
         continue-on-error: true
         env:
@@ -64,6 +64,15 @@ jobs:
         run: python3 scripts/publish_fanza_api_catalog.py
       - name: Validate generated catalog and pages
         run: python3 scripts/validate_catalog.py
+      - name: Update public automation status dashboard
+        env:
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+          GITHUB_RUN_STARTED_AT: ${{ github.run_started_at }}
+          GITHUB_SHA: ${{ github.sha }}
+          GITHUB_SERVER_URL: ${{ github.server_url }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/update_automation_status.py
       - name: Remove temporary API candidate exports
         run: |
           rm -f data/fanza_candidates.json data/fanza_priority_review.json data/fanza_candidate_formats.json

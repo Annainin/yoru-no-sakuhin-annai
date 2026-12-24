@@ -237,6 +237,21 @@ def main():
             make_work_page(work_template, work_id, str(item["title"])), encoding="utf-8"
         )
         added.append(work)
+    # Persist aggregate publication metrics for the public automation dashboard.
+    summary = {
+        "createdAt": datetime.now(timezone.utc).isoformat(),
+        "eligibleAfterStrictChecks": len(eligible),
+        "publishedThisRun": len(added),
+        "newPerformersThisRun": len(added_performers),
+        "works": len(works),
+        "performers": len(performers),
+        "holdReasonCounts": holds,
+    }
+    (ROOT / "data/fanza_publish_summary.json").write_text(
+        json.dumps(summary, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+    )
+    print(f"Strictly eligible: {len(eligible)}; published: {len(added)}.")
+
     if not added:
         print("No new eligible records to publish.")
         return 0

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="夜の作品案内所の自動更新状況と掲載データの更新記録。">
+<meta name="theme-color" content="#080d16"><link rel="stylesheet" href="style.css">
+<title>自動更新状況｜夜の作品案内所</title>
+<style>
+.status-wrap{max-width:900px;margin:40px auto;padding:0 18px}.status-card{background:#111b2b;border:1px solid #34445d;border-radius:14px;padding:22px;margin:18px 0}.status-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.status-metric{background:#0b1320;border-radius:10px;padding:16px}.status-metric strong{display:block;font-size:1.7rem;color:#e7c77a}.status-metric span{font-size:.9rem;color:#b9c5d5}.status-muted{color:#b9c5d5;font-size:.92rem}.status-link{color:#e7c77a}
+</style></head>
+<body>
+<header class="site-header"><div class="head-inner"><a class="brand" href="index.html"><span class="brand-mark">夜</span><span><strong>夜の作品案内所</strong><small>作品を探すためのポータル</small></span></a><nav class="primary-nav"><a href="index.html">トップへ戻る</a></nav></div></header>
+<main class="status-wrap"><div class="eyebrow">AUTOMATION STATUS</div><h1>自動更新状況</h1>
+<p class="status-muted">GitHub Actionsで定期実行している作品データ取得・精査・公開処理の集計です。</p>
+<section class="status-card"><h2>現在の掲載データ</h2><div class="status-grid"><div class="status-metric"><strong id="works">—</strong><span>掲載作品</span></div><div class="status-metric"><strong id="performers">—</strong><span>出演者</span></div><div class="status-metric"><strong id="published">—</strong><span>今回の追加作品</span></div><div class="status-metric"><strong id="candidates">—</strong><span>今回の新規候補</span></div></div></section>
+<section class="status-card"><h2>最終正常終了</h2><p id="updated" class="status-muted">読み込み中…</p><p id="version" class="status-muted"></p><p id="scan" class="status-muted"></p><p id="review" class="status-muted"></p><p id="runlink" class="status-muted"></p></section>
+<p class="status-muted">※ 候補数は公開数ではありません。作品は重複・情報不足・掲載基準などを確認し、厳格な条件を通過した場合のみ公開します。ここに表示するのは正常終了した最新の記録です。</p>
+</main><footer class="site-footer"><div class="footer-inner"><a class="footer-brand" href="index.html">夜の作品案内所</a></div></footer>
+<script>
+fetch('automation-status.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error('status unavailable');return r.json()}).then(d=>{
+document.getElementById('works').textContent=d.catalog.works;
+document.getElementById('performers').textContent=d.catalog.performers;
+document.getElementById('published').textContent=d.publication.publishedThisRun;
+document.getElementById('candidates').textContent=d.scan.newCandidates;
+document.getElementById('updated').textContent='更新日時：'+new Date(d.updatedAt).toLocaleString('ja-JP');
+document.getElementById('version').textContent='カタログ：v'+d.catalog.version+'（データ更新日 '+d.catalog.updatedAt+'）';
+document.getElementById('scan').textContent='API取得：'+Number(d.scan.fetched).toLocaleString()+'件 / 新規候補 '+Number(d.scan.newCandidates).toLocaleString()+'件';
+document.getElementById('review').textContent='優先確認キュー：'+(d.review.priorityBatch.total||0)+'件 / 厳格条件通過 '+d.publication.eligibleAfterStrictChecks+'件';
+if(d.run.url){const a=document.createElement('a');a.href=d.run.url;a.className='status-link';a.textContent='GitHubで実行記録を見る';document.getElementById('runlink').appendChild(a)}
+}).catch(()=>{document.getElementById('updated').textContent='自動更新状況は、最初の正常終了後に表示されます。'});
+</script></body></html>
