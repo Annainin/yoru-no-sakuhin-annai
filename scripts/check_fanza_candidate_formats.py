@@ -9,8 +9,8 @@ import urllib.request
 from pathlib import Path
 from datetime import datetime, timezone
 
-API_ID = os.environ["DMM_API_ID"]
-AFFILIATE_ID = os.environ["DMM_AFFILIATE_ID"]
+API_ID = os.environ.get("DMM_API_ID", "")
+AFFILIATE_ID = os.environ.get("DMM_AFFILIATE_ID", "")
 API_URL = "https://api.dmm.com/affiliate/v3/ItemList"
 INPUT = Path("data/fanza_priority_review.json")
 OUTPUT = Path("data/fanza_candidate_formats.json")
@@ -18,6 +18,18 @@ OUTPUT = Path("data/fanza_candidate_formats.json")
 
 def normalize(value):
     return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
+
+
+def code_keys(value):
+    """Return strict and zero-padding-normalized product-code keys."""
+    compact = normalize(value)
+    if not compact:
+        return set()
+    keys = {compact}
+    match = re.fullmatch(r"([a-z]+)0*(\\d+)", compact)
+    if match:
+        keys.add(match.group(1) + str(int(match.group(2))))
+    return keys
 
 
 def fetch_dvd(keyword):
@@ -65,11 +77,9 @@ def main():
     data = json.loads(INPUT.read_text(encoding="utf-8"))
     results = []
     for candidate in data.get("candidates", []):
-        targets = {
-            normalize(candidate.get("productCode")),
-            normalize(candidate.get("officialProductCode")),
-        }
-        targets.discard("")
+        targets = set()
+        for value in (candidate.get("productCode"), candidate.get("officialProductCode")):
+            targets.update(code_keys(value))
         terms = []
         for raw in (candidate.get("productCode"), candidate.get("officialProductCode")):
             term = str(raw or "").strip()
@@ -83,10 +93,9 @@ def main():
                 payload = fetch_dvd(term)
                 items = payload.get("result", {}).get("items", [])
                 for item in items:
-                    item_codes = {
-                        normalize(item.get("product_code")),
-                        normalize(item.get("content_id")),
-                    }
+                    item_codes = set()
+                    for value in (item.get("product_code"), item.get("content_id")):
+                        item_codes.update(code_keys(value))
                     if targets.intersection(item_codes):
                         row = clean_match(item)
                         key = normalize(row.get("productCode")) or normalize(row.get("contentId"))
