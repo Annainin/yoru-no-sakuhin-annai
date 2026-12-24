@@ -11,6 +11,7 @@ on:
       - "scripts/publish_fanza_api_catalog.py"
       - "scripts/prepare_fanza_api_drafts.py"
       - "scripts/validate_catalog.py"
+      - "scripts/sync_homepage_catalog_counts.py"
       - "app.js"
       - "genre.html"
       - "style.css"
@@ -36,7 +37,7 @@ jobs:
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: python3 scripts/fetch_fanza_candidates.py
       - name: Check automation script syntax
-        run: python3 -m py_compile scripts/audit_fanza_metadata_apis.py scripts/enrich_catalog_from_api.py scripts/publish_fanza_api_catalog.py scripts/update_automation_status.py scripts/validate_catalog.py
+        run: python3 -m py_compile scripts/audit_fanza_metadata_apis.py scripts/enrich_catalog_from_api.py scripts/publish_fanza_api_catalog.py scripts/update_automation_status.py scripts/sync_homepage_catalog_counts.py scripts/validate_catalog.py
       - name: Audit complementary FANZA metadata APIs
         continue-on-error: true
         env:
@@ -83,5 +84,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "Update FANZA catalog and generated pages" || echo "No changes to commit"
-          git pull --rebase origin main
+          # Rebase on the newest main while preserving homepage edits made by newer commits.
+          git pull --rebase -X ours origin main
+          python3 scripts/sync_homepage_catalog_counts.py
+          git add index.html
+          git commit -m "Sync homepage catalog totals" || echo "Homepage totals already current"
           git push
