@@ -75,3 +75,37 @@
 @media(max-width:600px){.sample-image-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-extras{padding:.8rem}}
 
 .api-credit{display:inline-flex;align-items:center;margin-left:1rem;vertical-align:middle}.api-credit img{display:block;width:135px;height:17px;max-width:100%}@media(max-width:600px){.api-credit{margin:.5rem 0 0}}
+
+
+/* Restore the familiar five-destination navigation while keeping the expanded catalog. */
+.brand{min-width:0;gap:0}
+.brand-mark{display:none}
+.brand strong{letter-spacing:.06em}
+.menu-toggle{display:none!important}
+.primary-nav a{font-size:0!important;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:78px;padding:7px 8px;border:1px solid transparent;text-align:center}
+.primary-nav a:first-child{display:none!important}
+.primary-nav a:nth-child(n+2)::before{line-height:1.25;font-size:1.02rem}
+.primary-nav a:nth-child(n+2)::after{line-height:1.35;font-size:.78rem;color:#dce2ea}
+.primary-nav a:nth-child(2)::before{content:"🔍"}
+.primary-nav a:nth-child(2)::after{content:"検索"}
+.primary-nav a:nth-child(3)::before{content:"🏷️"}
+.primary-nav a:nth-child(3)::after{content:"ジャンル"}
+.primary-nav a:nth-child(4)::before{content:"🏆"}
+.primary-nav a:nth-child(4)::after{content:"ランキング"}
+.primary-nav a:nth-child(5)::before{content:"👤"}
+.primary-nav a:nth-child(5)::after{content:"出演者"}
+.primary-nav a:nth-child(6)::before{content:"📚"}
+.primary-nav a:nth-child(6)::after{content:"ガイド・特集"}
+.primary-nav a:hover::after{color:var(--gold2)}
+.home-shortcuts{grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 34px}
+@media(max-width:900px){.home-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  .site-header .head-inner{align-items:flex-start;gap:8px;padding:10px 15px}
+  .brand{width:100%;min-width:0}
+  .primary-nav,.primary-nav.nav-open{display:grid!important;width:100%;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;justify-content:stretch}
+  .primary-nav a{min-width:0;padding:7px 2px;font-size:0!important}
+  .primary-nav a:nth-child(n+2)::before{font-size:1rem}
+  .primary-nav a:nth-child(n+2)::after{font-size:.68rem}
+  .home-shortcuts{gap:8px}
+  .home-shortcuts .article-link{padding:13px;min-height:126px}
+}
