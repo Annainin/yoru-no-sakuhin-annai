@@ -1,11 +1,11 @@
 {
-  "createdAt": "2026-12-24T04:26:44.003865+00:00",
+  "createdAt": "2026-12-24T13:14:00+09:00",
   "sourceFile": "data/fanza_candidates.json",
   "source": "FANZA digital/videoa API candidate batch",
   "scanned": 500,
   "candidatePoolAfterConservativeScreen": 101,
   "alreadyReviewedExcluded": 32,
-  "reviewedCodeKeyCount": 64,
+  "reviewedCodeKeyCount": 32,
   "priorityBatch": {
     "standard": 20,
     "vr": 6,
