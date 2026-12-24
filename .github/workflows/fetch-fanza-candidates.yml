@@ -10,6 +10,7 @@ on:
       - "scripts/publish_fanza_api_catalog.py"
       - "scripts/validate_catalog.py"
       - "app.js"
+      - "genre.html"
       - ".github/workflows/fetch-fanza-candidates.yml"
   schedule:
     - cron: '17 18 * * *' # Daily at 03:17 JST
