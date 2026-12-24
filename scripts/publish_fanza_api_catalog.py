@@ -95,6 +95,16 @@ def main():
     for w in works:
         for field in ("productCode", "contentId", "imageContentId", "id"):
             existing_keys.update(code_keys(w.get(field)))
+    # Accept only affiliate IDs already established by trusted catalog links.
+    known_affiliate_ids = {
+        affiliate_id
+        for work in works
+        for affiliate_id in parse_qs(urlparse(work.get("affiliateUrl", "")).query).get("af_id", [])
+        if affiliate_id
+    }
+    if not known_affiliate_ids:
+        raise SystemExit("No trusted affiliate IDs found in existing catalog; refusing publication.")
+
     performer_by_name = {p.get("name"): p for p in performers if p.get("name")}
     work_template = WORK_TEMPLATE.read_text(encoding="utf-8")
     performer_template = PERFORMER_TEMPLATE.read_text(encoding="utf-8")
@@ -124,7 +134,10 @@ def main():
         if not all(safe_https(item.get(k)) for k in ("imageUrl", "affiliateUrl", "productUrl")):
             continue
         affiliate_query = parse_qs(urlparse(item["affiliateUrl"]).query)
-        if not affiliate_query.get("af_id"):
+        candidate_affiliate_ids = affiliate_query.get("af_id", [])
+        if not candidate_affiliate_ids or not any(
+            affiliate_id in known_affiliate_ids for affiliate_id in candidate_affiliate_ids
+        ):
             continue
         release = str(item.get("releaseDate", ""))[:10]
         try:
