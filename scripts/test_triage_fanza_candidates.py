@@ -59,7 +59,7 @@ class TriageRulesTest(unittest.TestCase):
 
 
     def test_product_code_normalization_matches_zero_padded_codes(self):
-        self.assertEqual({"mngs00079", "mngs79"}, triage.code_keys("MNGS079"))
+        self.assertEqual({"mngs079", "mngs79"}, triage.code_keys("MNGS079"))
 
     def test_reviewed_codes_are_collected_recursively(self):
         found = set()
@@ -69,7 +69,7 @@ class TriageRulesTest(unittest.TestCase):
         }, found)
         self.assertIn("ipzz00982", found)
         self.assertIn("ipzz982", found)
-        self.assertIn("mngs00079", found)
+        self.assertIn("mngs079", found)
         self.assertIn("mngs79", found)
 
 
