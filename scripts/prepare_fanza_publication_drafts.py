@@ -34,8 +34,8 @@ def record_code_keys(record):
     return keys
 
 
-def is_secure_official_url(value):
-    """Require a well-formed HTTPS URL before accepting an official-source record."""
+def is_secure_https_url(value):
+    """Require a well-formed HTTPS URL for any external resource in a draft."""
     if not isinstance(value, str) or not value.strip():
         return False
     parsed = urlparse(value.strip())
@@ -45,6 +45,11 @@ def is_secure_official_url(value):
         and not parsed.username
         and not parsed.password
     )
+
+
+def is_secure_official_url(value):
+    """Require HTTPS for the manufacturer's official source page."""
+    return is_secure_https_url(value)
 
 
 def is_eligible(verified):
@@ -105,6 +110,9 @@ def build_drafts(queue_data, verification_data, catalog_data):
         release_date = verified.get("releaseDate")
         required = (title, performer, official_url, affiliate_url, image_url, release_date)
         if not all(required):
+            continue
+        # Never place insecure or malformed external links into a draft.
+        if not is_secure_https_url(affiliate_url) or not is_secure_https_url(image_url):
             continue
 
         drafts.append({
