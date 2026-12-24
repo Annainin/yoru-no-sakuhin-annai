@@ -1,7 +1,7 @@
 {
-  "version": "6.3.49",
+  "version": "6.3.50",
   "updatedAt": "2026-12-24",
-  "description": "FANZA API連携による自動更新。掲載作品356件、出演者281名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
+  "description": "FANZA API連携による自動更新。掲載作品382件、出演者297名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -3693,6 +3693,214 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00512"
+      ]
+    },
+    {
+      "id": "fanza-1093154",
+      "name": "あかね麗（二階堂麗）",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00510",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00510"
+      ]
+    },
+    {
+      "id": "fanza-1102921",
+      "name": "小栗操",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00509",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00509"
+      ]
+    },
+    {
+      "id": "fanza-1104322",
+      "name": "月乃ことね",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00508",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00508"
+      ]
+    },
+    {
+      "id": "fanza-1107670",
+      "name": "白石せいら",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00506",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00506"
+      ]
+    },
+    {
+      "id": "fanza-1107859",
+      "name": "佐野秋帆",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00505",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00505"
+      ]
+    },
+    {
+      "id": "fanza-1030864",
+      "name": "吉澤友貴",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00504",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00504"
+      ]
+    },
+    {
+      "id": "fanza-1077065",
+      "name": "渚ひかる",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00502",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00502"
+      ]
+    },
+    {
+      "id": "fanza-1098550",
+      "name": "浦上ひのり",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00500",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_283pmft00500"
+      ]
+    },
+    {
+      "id": "fanza-1051459",
+      "name": "冬愛ことね",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00234",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1607htubo00234"
+      ]
+    },
+    {
+      "id": "fanza-1110674",
+      "name": "槻本あすか",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00233",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1607htubo00233"
+      ]
+    },
+    {
+      "id": "fanza-1103438",
+      "name": "塚原かえで",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00232",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1607htubo00232"
+      ]
+    },
+    {
+      "id": "fanza-1109070",
+      "name": "中島美南",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00231",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1607htubo00231"
+      ]
+    },
+    {
+      "id": "fanza-12565",
+      "name": "倖田李梨（倖田美梨、岩下美季）",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00229",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1607htubo00229"
+      ]
+    },
+    {
+      "id": "fanza-1059940",
+      "name": "田所百合",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00227",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1607htubo00227"
+      ]
+    },
+    {
+      "id": "fanza-1111018",
+      "name": "清乃みより",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00226",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1607htubo00226"
+      ]
+    },
+    {
+      "id": "fanza-1108497",
+      "name": "片岡ゆう",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1601hfc00044",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1601hfc00044"
       ]
     }
   ],
@@ -35352,6 +35560,2434 @@
         "OL",
         "ビジネススーツ",
         "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00511",
+      "displayTitle": "性処理動画 ビジネスホテル無防備オナニー 巨乳OL（さくらさん）",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1068193"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "23分",
+      "productCode": "h_283pmft00511",
+      "contentId": "h_283pmft00511",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "性処理動画 ビジネスホテル無防備オナニー",
+          "id": "4605781"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00511/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00511",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "辻さくら出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00511/h_283pmft00511pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00511",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00511&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "単体作品",
+        "巨乳",
+        "美乳",
+        "OL",
+        "ビジネススーツ",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00510",
+      "displayTitle": "性処理動画 ビジネスホテル無防備オナニー 巨乳OL（麗さん）",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1093154"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "28分",
+      "productCode": "h_283pmft00510",
+      "contentId": "h_283pmft00510",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "性処理動画 ビジネスホテル無防備オナニー",
+          "id": "4605781"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00510/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00510",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "あかね麗（二階堂麗）出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00510/h_283pmft00510pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00510",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00510&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "単体作品",
+        "巨乳",
+        "美乳",
+        "OL",
+        "ビジネススーツ",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00509",
+      "displayTitle": "性処理動画 ビジネスホテル無防備オナニー 巨乳OL（操さん）",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1102921"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "18分",
+      "productCode": "h_283pmft00509",
+      "contentId": "h_283pmft00509",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "性処理動画 ビジネスホテル無防備オナニー",
+          "id": "4605781"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00509/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00509",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "小栗操出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00509/h_283pmft00509pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00509",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00509&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "単体作品",
+        "巨乳",
+        "美乳",
+        "OL",
+        "ビジネススーツ",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00508",
+      "displayTitle": "性処理動画 ビジネスホテル無防備オナニー 巨乳OL（ことねさん）",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1104322"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "20分",
+      "productCode": "h_283pmft00508",
+      "contentId": "h_283pmft00508",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "性処理動画 ビジネスホテル無防備オナニー",
+          "id": "4605781"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508jp-1.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00508/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00508",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "月乃ことね出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00508/h_283pmft00508pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00508",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00508&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "単体作品",
+        "巨乳",
+        "美乳",
+        "OL",
+        "ビジネススーツ",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00507",
+      "displayTitle": "誘惑シコシコ自撮りオナニー まみ 善場まみ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1096367"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "13分",
+      "productCode": "h_283pmft00507",
+      "contentId": "h_283pmft00507",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00507/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00507",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "善場まみ（茉城まみ）出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00507/h_283pmft00507pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00507",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00507&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "美乳",
+        "巨乳",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00506",
+      "displayTitle": "誘惑シコシコ自撮りオナニー せいら 白石せいら",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1107670"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "13分",
+      "productCode": "h_283pmft00506",
+      "contentId": "h_283pmft00506",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00506/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00506",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "白石せいら出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00506/h_283pmft00506pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00506",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00506&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "アクメ・オーガズム",
+        "巨乳",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00505",
+      "displayTitle": "誘惑シコシコ自撮りオナニー 秋帆 佐野秋帆",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1107859"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "21分",
+      "productCode": "h_283pmft00505",
+      "contentId": "h_283pmft00505",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00505/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00505",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "佐野秋帆出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00505/h_283pmft00505pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00505",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00505&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "巨尻",
+        "美乳",
+        "巨乳",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00504",
+      "displayTitle": "誘惑シコシコ自撮りオナニー 友貴 吉澤友貴",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1030864"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "22分",
+      "productCode": "h_283pmft00504",
+      "contentId": "h_283pmft00504",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00504/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00504",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "吉澤友貴出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00504/h_283pmft00504pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00504",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00504&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "美乳",
+        "巨乳",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00503",
+      "displayTitle": "誘惑シコシコ自撮りオナニー 陽菜 由衣陽菜",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1098305"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "28分",
+      "productCode": "h_283pmft00503",
+      "contentId": "h_283pmft00503",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00503/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00503",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "由衣陽菜出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00503/h_283pmft00503pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00503",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00503&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "巨尻",
+        "美乳",
+        "巨乳",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00502",
+      "displayTitle": "誘惑シコシコ自撮りオナニー ひかる 渚ひかる",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1077065"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "25分",
+      "productCode": "h_283pmft00502",
+      "contentId": "h_283pmft00502",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00502/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00502",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "渚ひかる出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00502/h_283pmft00502pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00502",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00502&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "アクメ・オーガズム",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00500",
+      "displayTitle": "誘惑シコシコ自撮りオナニー ひのり 浦上ひのり",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1098550"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "21分",
+      "productCode": "h_283pmft00500",
+      "contentId": "h_283pmft00500",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00500/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "4.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00500",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "浦上ひのり出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00500/h_283pmft00500pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00500",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00500&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "巨尻",
+        "美乳",
+        "巨乳",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h283pmft00499",
+      "displayTitle": "誘惑シコシコ自撮りオナニー ひかり 巴ひかり",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1097457"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "27分",
+      "productCode": "h_283pmft00499",
+      "contentId": "h_283pmft00499",
+      "maker": "プリモ",
+      "makerId": "45486",
+      "label": "プリモ",
+      "labelId": "22297",
+      "series": [
+        {
+          "name": "誘導シコシコ自撮りオナニー",
+          "id": "4605765"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_283pmft00499/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "200~",
+        "list_price": "200~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "700",
+              "list_price": "700"
+            },
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "200",
+              "list_price": "200"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_283pmft00499",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "巴ひかり出演。プリモの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_283pmft00499/h_283pmft00499pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_283pmft00499",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_283pmft00499&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "アクメ・オーガズム",
+        "美乳",
+        "巨乳",
+        "オナニー"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00235",
+      "displayTitle": "「れいか 44歳」 豊田怜花",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1107691"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "18分",
+      "productCode": "h_1607htubo00235",
+      "contentId": "h_1607htubo00235",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00235/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00235",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "豊田怜花出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00235/h_1607htubo00235pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00235",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00235&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "熟女",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00234",
+      "displayTitle": "「ことね 34歳」 冬愛ことね",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1051459"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "17分",
+      "productCode": "h_1607htubo00234",
+      "contentId": "h_1607htubo00234",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00234/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00234",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "冬愛ことね出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00234/h_1607htubo00234pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00234",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00234&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "熟女",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00233",
+      "displayTitle": "「あすか 31歳」 槻本あすか",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1110674"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "19分",
+      "productCode": "h_1607htubo00233",
+      "contentId": "h_1607htubo00233",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00233/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00233",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "槻本あすか出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00233/h_1607htubo00233pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00233",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00233&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "熟女",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00232",
+      "displayTitle": "「かえで 31歳」 塚原かえで",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1103438"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "18分",
+      "productCode": "h_1607htubo00232",
+      "contentId": "h_1607htubo00232",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00232/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00232",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "塚原かえで出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00232/h_1607htubo00232pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00232",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00232&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "熟女",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00231",
+      "displayTitle": "「みなみ 40歳」 中島美南",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1109070"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "13分",
+      "productCode": "h_1607htubo00231",
+      "contentId": "h_1607htubo00231",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00231/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00231",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "中島美南出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00231/h_1607htubo00231pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00231",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00231&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00230",
+      "displayTitle": "「りな 41歳」 彩奈リナ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1034956"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "16分",
+      "productCode": "h_1607htubo00230",
+      "contentId": "h_1607htubo00230",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00230/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00230",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "彩奈リナ（七原あかり）出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00230/h_1607htubo00230pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00230",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00230&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00229",
+      "displayTitle": "「りり 54歳」 倖田李梨",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-12565"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "13分",
+      "productCode": "h_1607htubo00229",
+      "contentId": "h_1607htubo00229",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00229/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00229",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "倖田李梨（倖田美梨、岩下美季）出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00229/h_1607htubo00229pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00229",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00229&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "熟女",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00228",
+      "displayTitle": "「メイ 32歳」 深月めい",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1070843"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "17分",
+      "productCode": "h_1607htubo00228",
+      "contentId": "h_1607htubo00228",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00228/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00228",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "深月めい出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00228/h_1607htubo00228pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00228",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00228&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "ディルド",
+        "オナニー",
+        "熟女",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00227",
+      "displayTitle": "「百合 47歳」 田所百合",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1059940"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "17分",
+      "productCode": "h_1607htubo00227",
+      "contentId": "h_1607htubo00227",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00227/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00227",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "田所百合出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00227/h_1607htubo00227pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00227",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00227&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00226",
+      "displayTitle": "「みより 25歳」 清乃みより",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1111018"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "15分",
+      "productCode": "h_1607htubo00226",
+      "contentId": "h_1607htubo00226",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00226/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00226",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "清乃みより出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00226/h_1607htubo00226pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00226",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00226&af_id=shu1129-990&ch=api",
+      "genres": [
+        "人妻・主婦",
+        "オナニー",
+        "ディルド",
+        "巨乳",
+        "ハイビジョン",
+        "単体作品"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1607htubo00225",
+      "displayTitle": "「ゆみ 61歳」 愛川由美",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-27588"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "18分",
+      "productCode": "h_1607htubo00225",
+      "contentId": "h_1607htubo00225",
+      "maker": "人妻のツボ",
+      "makerId": "301438",
+      "label": "人妻のツボ",
+      "labelId": "2063604",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1607htubo00225/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "500",
+              "list_price": "500"
+            },
+            {
+              "type": "download",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "androiddl",
+              "price": "400",
+              "list_price": "400"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1607htubo00225",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "愛川由美出演。人妻のツボの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1607htubo00225/h_1607htubo00225pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1607htubo00225",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1607htubo00225&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "熟女",
+        "巨乳",
+        "ディルド",
+        "オナニー",
+        "人妻・主婦"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1601hfc00044",
+      "displayTitle": "ニューハーフ逆ナンパ中出し 片岡ゆう",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1108497"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "56分",
+      "productCode": "h_1601hfc00044",
+      "contentId": "h_1601hfc00044",
+      "maker": "はーふちゃん",
+      "makerId": "301237",
+      "label": "はーふちゃん",
+      "labelId": "2063603",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "加藤助六",
+          "id": "117393"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1601hfc00044/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "400~",
+        "list_price": "400~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "980",
+              "list_price": "980"
+            },
+            {
+              "type": "download",
+              "price": "580",
+              "list_price": "580"
+            },
+            {
+              "type": "stream",
+              "price": "400",
+              "list_price": "400"
+            },
+            {
+              "type": "iosdl",
+              "price": "580",
+              "list_price": "580"
+            },
+            {
+              "type": "androiddl",
+              "price": "580",
+              "list_price": "580"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1601hfc00044",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "片岡ゆう出演。はーふちゃんの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1601hfc00044/h_1601hfc00044pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1601hfc00044",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1601hfc00044&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨乳",
+        "アナル",
+        "逆ナン",
+        "ニューハーフ",
+        "女装・男の娘"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1231ss00158ex",
+      "displayTitle": "Pure Beauty 月野かすみ（特典映像付き）",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1064154"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "111分",
+      "productCode": "h_1231ss00158ex",
+      "contentId": "h_1231ss00158ex",
+      "maker": "ファインピクチャーズ",
+      "makerId": "60828",
+      "label": "SHOOTING STAR（ファインピクチャーズ）",
+      "labelId": "9387",
+      "series": [
+        {
+          "name": "Pure Beauty",
+          "id": "4601719"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1231ss00158ex/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "4290",
+        "list_price": "4290",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "4290",
+              "list_price": "4290"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1231ss00158ex",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "月野かすみ出演。ファインピクチャーズの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1231ss00158ex/h_1231ss00158expl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1231ss00158ex",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1231ss00158ex&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "巨乳",
+        "セクシー",
+        "単体作品",
+        "イメージビデオ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1231ss00158",
+      "displayTitle": "Pure Beauty 月野かすみ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1064154"
+      ],
+      "releaseDate": "2026-12-04",
+      "duration": "99分",
+      "productCode": "h_1231ss00158",
+      "contentId": "h_1231ss00158",
+      "maker": "ファインピクチャーズ",
+      "makerId": "60828",
+      "label": "SHOOTING STAR（ファインピクチャーズ）",
+      "labelId": "9387",
+      "series": [
+        {
+          "name": "Pure Beauty",
+          "id": "4601719"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=n_1428ss158/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2842~",
+        "list_price": "2842~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "3590",
+              "list_price": "3590"
+            },
+            {
+              "type": "download",
+              "price": "2842",
+              "list_price": "2842"
+            },
+            {
+              "type": "iosdl",
+              "price": "2842",
+              "list_price": "2842"
+            },
+            {
+              "type": "androiddl",
+              "price": "2842",
+              "list_price": "2842"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1231ss00158",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "月野かすみ出演。ファインピクチャーズの2026-12-04発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1231ss00158/h_1231ss00158pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1231ss00158",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1231ss00158&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "巨乳",
+        "セクシー",
+        "単体作品",
+        "イメージビデオ"
       ],
       "dataSource": "DMM Webサービス 商品情報API"
     }
