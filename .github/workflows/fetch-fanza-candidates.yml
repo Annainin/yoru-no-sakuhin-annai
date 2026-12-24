@@ -1,6 +1,13 @@
 name: Fetch FANZA candidate batch
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/publish_fanza_api_catalog.py"
+      - "scripts/validate_catalog.py"
+      - ".github/workflows/fetch-fanza-candidates.yml"
   schedule:
     - cron: '17 18 * * 0' # Every Monday at 03:17 JST
 permissions:
@@ -23,6 +30,8 @@ jobs:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: python3 scripts/check_fanza_candidate_formats.py
+      - name: Check automation script syntax
+        run: python3 -m py_compile scripts/publish_fanza_api_catalog.py scripts/validate_catalog.py
       - name: Publish up to five eligible API records
         run: python3 scripts/publish_fanza_api_catalog.py
       - name: Validate generated catalog and pages
