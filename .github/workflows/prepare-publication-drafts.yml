@@ -12,6 +12,10 @@ on:
       - "data/fanza_review_queue.json"
       - "data/fanza_official_verification.json"
       - "catalog.json"
+      - "sitemap.html"
+      - "sitemap.xml"
+      - "work-*.html"
+      - "performer-*.html"
       - ".github/workflows/prepare-publication-drafts.yml"
 
 permissions:
