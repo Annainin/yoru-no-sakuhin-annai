@@ -61,7 +61,7 @@ jobs:
           path: data/fanza_api_publication_drafts.json
           if-no-files-found: error
           retention-days: 14
-      - name: Publish up to five eligible API records
+      - name: Publish up to twenty eligible API records
         run: python3 scripts/publish_fanza_api_catalog.py
       - name: Validate generated catalog and pages
         run: python3 scripts/validate_catalog.py

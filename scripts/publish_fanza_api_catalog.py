@@ -16,7 +16,7 @@ CANDIDATES = ROOT / "data/fanza_candidates.json"
 WORK_TEMPLATE = ROOT / "work-mngs00079.html"
 PERFORMER_TEMPLATE = ROOT / "performer-satsuki-nao.html"
 BASE = "https://annainin.github.io/yoru-no-sakuhin-annai/"
-MAX_PER_RUN = 5
+MAX_PER_RUN = 20
 
 HOLD_RULES = {
     "age_or_school_ambiguity": r"女子校生|女子高生|高校|中学|小学生|未成年|少女|児童|幼女|JK|ＪＫ|J○|Ｊ○|J●|学生|学園|生徒|教室|スクール|女子大生|制服|保育|保母|ランドセル|ブルマ|体操服|思春期|幼なじみ|幼馴染|学生寮|部員|家庭教師|保健室",
