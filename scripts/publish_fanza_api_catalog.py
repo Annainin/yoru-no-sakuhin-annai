@@ -1,0 +1,257 @@
+#!/usr/bin/env python3
+"""Safely publish a small batch of eligible FANZA API records into the static catalog."""
+import json
+import re
+import html
+import sys
+from datetime import date, datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG = ROOT / "catalog.json"
+CANDIDATES = ROOT / "data/fanza_candidates.json"
+WORK_TEMPLATE = ROOT / "work-mngs00079.html"
+PERFORMER_TEMPLATE = ROOT / "performer-satsuki-nao.html"
+BASE = "https://annainin.github.io/yoru-no-sakuhin-annai/"
+MAX_PER_RUN = 5
+
+HOLD_RULES = {
+    "age_or_school_ambiguity": r"女子校生|女子高生|高校|中学|小学生|未成年|少女|児童|幼女|JK|ＪＫ|学生|学園|生徒|教室|スクール|女子大生|制服|保育|ランドセル|ブルマ|体操服|思春期|幼なじみ|幼馴染",
+    "coercion_or_criminal_theme": r"強制|監禁|痴漢|凌辱|レイプ|レ●プ|無理やり|抵抗|嫌が|睡眠|昏睡|泥酔|盗撮|隠し撮り|拉致|強姦|暴行|脅迫|強要|帰してくれない|奴隷|媚薬|調教|洗脳|薬漬け|襲われ|NTR|寝取られ|拘束|縛り|強引|襲う|嫌だ|逃げられない|声が出せない",
+    "family_relationship_ambiguity": r"義父|義母|義兄|義妹|義姉|実父|実母|父親|母親|母娘|父娘|近親|親子|兄妹|姉弟|叔父|叔母|祖父|祖母|家族",
+    "compilation_or_collection": r"BEST|ベスト|総集編|完全版|コンプリート|コレクション|ランキング|全[0-9０-９]+タイトル",
+    "scatological_or_excretion_theme": r"うんこ|糞|便|排泄|スカトロ|飲尿|放尿|おしっこ|小便|尿道|尿|お漏らし|おもらし|ゲロ|嘔吐|浣腸|便器|肉便器",
+}
+HOLD_RE = {k: re.compile(v, re.I) for k, v in HOLD_RULES.items()}
+
+def safe_https(value):
+    if not isinstance(value, str) or not value.strip():
+        return False
+    try:
+        p = urlparse(value.strip())
+        _ = p.port
+    except ValueError:
+        return False
+    return p.scheme == "https" and bool(p.hostname) and not p.username and not p.password
+
+def compact(value):
+    return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
+
+def code_keys(value):
+    key = compact(value)
+    if not key:
+        return set()
+    found = {key}
+    m = re.fullmatch(r"([a-z]+)0*(\d+)", key)
+    if m:
+        found.add(m.group(1) + str(int(m.group(2))))
+    return found
+
+def esc(value):
+    return html.escape(str(value or ""), quote=True)
+
+def load_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def make_work_page(template, work_id, title):
+    page = template.replace("work-mngs00079.html", work_id + ".html")
+    page = page.replace("撮影会を舞台にした彩月七緒出演作品", title)
+    return page
+
+def make_performer_page(template, performer_id, name):
+    page = template.replace("performer-satsuki-nao.html", "performer-" + performer_id + ".html")
+    page = page.replace("彩月七緒", name)
+    return page
+
+def main():
+    if not CANDIDATES.exists():
+        raise SystemExit("candidate file missing")
+    catalog = load_json(CATALOG)
+    source = load_json(CANDIDATES)
+    works = catalog.setdefault("works", [])
+    performers = catalog.setdefault("performers", [])
+    existing_keys = set()
+    for w in works:
+        for field in ("productCode", "contentId", "imageContentId", "id"):
+            existing_keys.update(code_keys(w.get(field)))
+    performer_by_name = {p.get("name"): p for p in performers if p.get("name")}
+    work_template = WORK_TEMPLATE.read_text(encoding="utf-8")
+    performer_template = PERFORMER_TEMPLATE.read_text(encoding="utf-8")
+    today = date.today().isoformat()
+    eligible = []
+    holds = {}
+    for item in source.get("candidates", []):
+        code = item.get("productCode") or item.get("contentId")
+        keys = code_keys(code) | code_keys(item.get("contentId"))
+        if not keys or keys & existing_keys:
+            continue
+        actresses = item.get("actresses") or []
+        genres = item.get("genres") or []
+        genre_names = [str(g.get("name", "")) for g in genres]
+        title = str(item.get("title", ""))
+        combined = title + " " + " ".join(genre_names)
+        reasons = [name for name, pattern in HOLD_RE.items() if pattern.search(combined)]
+        if reasons:
+            for reason in reasons:
+                holds[reason] = holds.get(reason, 0) + 1
+            continue
+        if len(actresses) != 1 or not any(g == "単体作品" for g in genre_names):
+            continue
+        actress = actresses[0]
+        if not all((code, title, item.get("maker"), item.get("releaseDate"), actress.get("name"), actress.get("id"))):
+            continue
+        if not all(safe_https(item.get(k)) for k in ("imageUrl", "affiliateUrl", "productUrl")):
+            continue
+        release = str(item.get("releaseDate", ""))[:10]
+        try:
+            parsed = date.fromisoformat(release)
+        except ValueError:
+            continue
+        if release > today:
+            continue
+        eligible.append((release, compact(code), item, keys))
+    eligible.sort(key=lambda row: (row[0], row[1]), reverse=True)
+
+    added = []
+    for release, normalized, item, keys in eligible:
+        if len(added) >= MAX_PER_RUN:
+            break
+        code = str(item.get("productCode") or item.get("contentId"))
+        slug = compact(code)
+        if not slug:
+            continue
+        work_id = "work-" + slug
+        if any(w.get("id") == work_id for w in works) or (ROOT / (work_id + ".html")).exists():
+            continue
+        actress = item["actresses"][0]
+        name = str(actress["name"]).strip()
+        api_id = str(actress["id"]).strip()
+        performer = performer_by_name.get(name)
+        if performer:
+            performer_id = performer["id"]
+        else:
+            performer_id = "fanza-" + compact(api_id)
+            if not performer_id or any(p.get("id") == performer_id for p in performers):
+                continue
+            performer = {
+                "id": performer_id,
+                "name": name,
+                "sourceUrl": item["productUrl"],
+                "sourceLabel": "FANZA商品情報API（出演者情報）",
+                "sourceType": "fanza_api_item",
+                "catalogStatus": "api_verified",
+                "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+                "checkedAt": date.today().isoformat(),
+                "verificationSources": [item["productUrl"]],
+            }
+            performers.append(performer)
+            performer_by_name[name] = performer
+            (ROOT / ("performer-" + performer_id + ".html")).write_text(
+                make_performer_page(performer_template, performer_id, name), encoding="utf-8"
+            )
+        duration = item.get("duration")
+        try:
+            duration_text = str(int(float(duration))) + "分" if duration not in (None, "") else ""
+        except (TypeError, ValueError):
+            duration_text = ""
+        genres = [str(g.get("name", "")) for g in item.get("genres") or [] if g.get("name")]
+        is_vr = any("VR" in g.upper() for g in genres) or bool(re.search(r"\bVR\b|【VR】", str(item.get("title", "")), re.I))
+        work = {
+            "id": work_id,
+            "displayTitle": str(item["title"]),
+            "titleKind": "official_title",
+            "performerIds": [performer_id],
+            "releaseDate": release,
+            "duration": duration_text,
+            "productCode": code,
+            "contentId": item.get("contentId"),
+            "maker": str(item["maker"]),
+            "label": str(item.get("label") or ""),
+            "workType": "vr" if is_vr else "standard",
+            "format": "VR動画配信" if is_vr else "動画配信",
+            "sourceUrl": item["productUrl"],
+            "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+            "verificationStatus": "fanza_api_item",
+            "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+            "checkedAt": date.today().isoformat(),
+            "editorialSummary": f"{name}出演。{item['maker']}の{release}発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+            "imageUrl": item["imageUrl"],
+            "imageSource": "DMM Webサービス 商品情報API",
+            "imageContentId": item.get("contentId") or code,
+            "affiliateUrl": item["affiliateUrl"],
+            "genres": genres,
+            "dataSource": "DMM Webサービス 商品情報API",
+        }
+        works.append(work)
+        existing_keys.update(keys)
+        (ROOT / (work_id + ".html")).write_text(
+            make_work_page(work_template, work_id, str(item["title"])), encoding="utf-8"
+        )
+        added.append(work)
+    if not added:
+        print("No new eligible records to publish.")
+        return 0
+
+    catalog["updatedAt"] = date.today().isoformat()
+    old_version = str(catalog.get("version", "6.3.27"))
+    match = re.search(r"(\d+)\.(\d+)\.(\d+)", old_version)
+    if match:
+        catalog["version"] = f"{match.group(1)}.{match.group(2)}.{int(match.group(3)) + 1}"
+    catalog["description"] = f"FANZA API連携による自動更新。掲載作品{len(works)}件、出演者{len(performers)}名。API情報を基礎に自動精査し、保留対象を除外して掲載。"
+    CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    index_path = ROOT / "index.html"
+    index_html = index_path.read_text(encoding="utf-8")
+    index_html = re.sub(r'(<strong id="statWorks">)\d+(</strong>)', rf'\g<1>{len(works)}\2', index_html)
+    index_html = re.sub(r'(<strong id="statActors">)\d+(</strong>)', rf'\g<1>{len(performers)}\2', index_html)
+    index_html = index_html.replace("公式情報を確認した作品", "掲載作品")
+    index_html = index_html.replace("40作品を中心に、公式出演者一覧・発売日一覧で確認した2作品は確認範囲を分けて掲載。", "FANZA/DMM商品情報APIを基礎データとして、掲載基準に基づく自動精査を通過した作品を掲載。")
+    index_html = index_html.replace("掲載作品42件", f"掲載作品{len(works)}件")
+    index_path.write_text(index_html, encoding="utf-8")
+
+    policy_path = ROOT / "editorial-policy.html"
+    policy = policy_path.read_text(encoding="utf-8")
+    policy = re.sub(r"現行カタログでは\d+件中\d+件がメーカー公式個別商品ページ確認、\d+件が公式一覧・発売日照合です。", f"現行カタログは{len(works)}件です。FANZA/DMM商品情報API由来の作品はAPI情報に基づく掲載と明示し、メーカー公式個別ページ確認済みとは区別します。", policy)
+    policy = policy.replace("原則として、メーカー公式の個別商品ページ上で作品名、出演者、品番、発売日を照合できる記録を公開します。", "FANZA/DMM商品情報APIを基本データとして利用し、作品名・出演者・品番・発売日・画像・販売URLの完全性、重複、発売状況、掲載基準を自動確認します。API情報由来の作品はその旨を明示し、メーカー公式確認済みとは表示しません。")
+    policy = policy.replace("公式個別商品ページの本文まで確認できた記録と、公式出演者一覧に掲載された個別商品リンクおよび公式発売日一覧を照合した記録は、作品ページ上で確認区分を分けています。", "公式個別商品ページ確認済みの記録、公式一覧照合の記録、FANZA/DMM商品情報API由来の記録は、作品ページ上で確認区分を分けています。")
+    policy_path.write_text(policy, encoding="utf-8")
+
+    sitemap_path = ROOT / "sitemap.html"
+    sitemap = sitemap_path.read_text(encoding="utf-8")
+    sitemap = re.sub(r"掲載作品\d+件", f"掲載作品{len(works)}件", sitemap)
+    sitemap = re.sub(r"出演者情報\d+名", f"出演者情報{len(performers)}名", sitemap)
+    sitemap = re.sub(r"個別作品ページ（\d+件）", f"個別作品ページ（{len(works)}件）", sitemap)
+    sitemap = re.sub(r"出演者プロフィール（\d+名）", f"出演者プロフィール（{len(performers)}名）", sitemap)
+    extra = ['<section class="notice"><strong>新規追加ページ</strong><div class="sitemap-grid">']
+    for w in added:
+        extra.append(f'<a class="sitemap-item" href="{esc(w["id"])}.html"><strong>{esc(w["displayTitle"])}</strong><span>{esc(w["productCode"])} ・ {esc(w["releaseDate"])} ・ FANZA API情報</span></a>')
+    new_performers = [p for p in performers if p.get("id", "").startswith("fanza-") and p.get("checkedAt") == date.today().isoformat()]
+    for p in new_performers:
+        extra.append(f'<a class="sitemap-item" href="performer-{esc(p["id"])}.html"><strong>{esc(p["name"])}</strong><span>出演者情報 ・ FANZA API情報</span></a>')
+    extra.append("</div></section>")
+    sitemap = sitemap.replace("</main>", "\n" + "".join(extra) + "\n</main>")
+    sitemap_path.write_text(sitemap, encoding="utf-8")
+
+    xml_path = ROOT / "sitemap.xml"
+    tree = ET.parse(xml_path)
+    root = tree.getroot()
+    ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
+    for w in added:
+        node = ET.SubElement(root, f"{{{ns}}}url")
+        ET.SubElement(node, f"{{{ns}}}loc").text = BASE + w["id"] + ".html"
+        ET.SubElement(node, f"{{{ns}}}lastmod").text = date.today().isoformat()
+    for p in new_performers:
+        node = ET.SubElement(root, f"{{{ns}}}url")
+        ET.SubElement(node, f"{{{ns}}}loc").text = BASE + "performer-" + p["id"] + ".html"
+        ET.SubElement(node, f"{{{ns}}}lastmod").text = date.today().isoformat()
+    ET.register_namespace("", ns)
+    tree.write(xml_path, encoding="utf-8", xml_declaration=True)
+
+    print(f"Published {len(added)} API records; catalog now has {len(works)} works and {len(performers)} performers.")
+    print("Hold counts (not published): " + json.dumps(holds, ensure_ascii=False))
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())
