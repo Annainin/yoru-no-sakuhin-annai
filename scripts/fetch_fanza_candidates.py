@@ -3,8 +3,8 @@
 import json, os, time, urllib.parse, urllib.request
 from pathlib import Path
 
-API_ID = os.environ["DMM_API_ID"]
-AFFILIATE_ID = os.environ["DMM_AFFILIATE_ID"]
+API_ID = os.environ.get("DMM_API_ID", "")
+AFFILIATE_ID = os.environ.get("DMM_AFFILIATE_ID", "")
 API_URL = "https://api.dmm.com/affiliate/v3/ItemList"
 OUT = Path("data/fanza_candidates.json")
 HITS_PER_REQUEST = 100
@@ -21,6 +21,29 @@ def fetch(offset):
     with urllib.request.urlopen(req, timeout=40) as res:
         return json.load(res)
 
+def code_keys(value):
+    """Return compact and zero-padding-insensitive product-code aliases."""
+    compact = "".join(ch for ch in str(value or "").lower() if ch.isalnum())
+    if not compact:
+        return set()
+    keys = {compact}
+    import re
+    match = re.fullmatch(r"([a-z]+)0*(\d+)", compact)
+    if match:
+        keys.add(match.group(1) + str(int(match.group(2))))
+    return keys
+
+
+def collect_catalog_codes(catalog):
+    """Collect every known product/content/image code from catalog works."""
+    found = set()
+    for work in catalog.get("works", []):
+        for field in ("productCode", "contentId", "imageContentId",
+                      "manufacturerProductCode", "apiProductCode", "officialProductCode"):
+            found.update(code_keys(work.get(field)))
+    return found
+
+
 def first_name(items):
     if isinstance(items, dict):
         items = [items]
@@ -30,7 +53,7 @@ def first_name(items):
 
 def main():
     catalog = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
-    existing = {str(w.get("productCode", "")).replace("-", "").lower() for w in catalog.get("works", [])}
+    existing = collect_catalog_codes(catalog)
     all_items, api_total = [], None
     for offset in range(1, SCAN_LIMIT + 1, HITS_PER_REQUEST):
         payload = fetch(offset)
@@ -44,14 +67,16 @@ def main():
         info = item.get("iteminfo") or {}
         code = str(item.get("product_code") or "").strip()
         cid = str(item.get("content_id") or "").strip()
-        key = (code or cid).replace("-", "").lower()
+        item_keys = code_keys(code) | code_keys(cid)
         title = str(item.get("title") or "").strip()
         image = (item.get("imageURL") or {}).get("large") or (item.get("imageURL") or {}).get("list")
         affiliate = item.get("affiliateURL") or ""
-        if not key or key in existing or key in seen or not title or not image or not affiliate:
+        if not item_keys or item_keys.intersection(existing) or item_keys.intersection(seen) or not title or not image or not affiliate:
             skipped += 1
             continue
-        seen.add(key)
+        # Track both aliases so a later API row cannot reintroduce the same work
+        # under a different product_code/content_id representation.
+        seen.update(item_keys)
         actresses = info.get("actress") or []
         if isinstance(actresses, dict):
             actresses = [actresses]
