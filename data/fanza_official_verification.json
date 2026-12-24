@@ -273,6 +273,36 @@
       "publicationHoldReason": "MOODYZ公式紹介文に「クラスメイト」との設定があるが、登場人物の年齢・学校設定を公式ページから確認できないため、サイトの年齢・学校表現に関する保守的な編集基準により公開保留。出演女優が18歳以上との共通注記だけでは登場人物の設定年齢を確定できない。",
       "formatNote": "メーカー公式ページはDVD品番MIMK285・収録120分・DVD発売日2026-08-04を表示。API配信候補日2026-07-31とは異なるため、公式DVD発売日を記録。FANZA購入欄にはダウンロード＋ストリーミングとDVDの両方を表示するが、公開時はAPIアフィリエイトURLの形式照合が別途必要。",
       "publishable": false
+    },
+    {
+      "productCode": "mida00740",
+      "apiProductCode": "mida00740",
+      "manufacturerProductCode": "MIDA740",
+      "maker": "ムーディーズ",
+      "officialTitle": "禁欲一番気持ち良い中出し３本番！！",
+      "performer": "ゆうき希",
+      "releaseDate": "2026-08-04",
+      "duration": "120分",
+      "label": "MOODYZ DIVA",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://moodyz.com/works/detail/MIDA740",
+      "performerUrl": "https://moodyz.com/actress/detail/870942",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "公式出演者プロフィール",
+        "18歳以上の共通注記",
+        "FANZAダウンロード＋ストリーミング購入導線"
+      ],
+      "remainingChecks": [],
+      "formatNote": "MOODYZ公式個別商品ページでDVD品番MIDA740・発売日2026-08-04・収録120分・レーベルMOODYZ DIVAを確認。公式ページにはFANZAの「動画を購入 ダウンロード+ストリーミング」導線があり、API候補のvideoa商品と形式が一致。API候補日2026-07-31とは異なるため公式DVD発売日を採用。作品紹介文に年齢・学校の曖昧さ、非同意・犯罪を示す記述は確認されず、公式共通注記で出演女優18歳以上を確認。",
+      "publicationStatus": "verified_pending_draft",
+      "publishable": true
     }
   ]
 }
