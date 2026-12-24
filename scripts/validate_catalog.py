@@ -15,12 +15,20 @@ def is_safe_https_url(value):
     """Accept only absolute HTTPS URLs with a hostname and no embedded credentials."""
     if not isinstance(value, str) or not value.strip():
         return False
-    parsed = urlparse(value.strip())
+    try:
+        parsed = urlparse(value.strip())
+        hostname = parsed.hostname
+        # Accessing .port also detects malformed or out-of-range port values.
+        port = parsed.port
+    except ValueError:
+        return False
     return (
         parsed.scheme == "https"
-        and bool(parsed.hostname)
+        and bool(hostname)
+        and not any(char.isspace() for char in hostname)
         and not parsed.username
         and not parsed.password
+        and (port is None or 1 <= port <= 65535)
     )
 
 def error(message):
