@@ -207,6 +207,42 @@ def main():
     except Exception as exc:
         print(f"Actress discovery unavailable ({type(exc).__name__}); continuing with primary scan.")
 
+    # Expand discovery through bounded maker, series, and genre routes.
+    # These metadata endpoints are independently audited; failures here never block the primary scan.
+    dimension_counts = {"maker": {"profiles": 0, "rows": 0}, "series": {"profiles": 0, "rows": 0}, "genre": {"profiles": 0, "rows": 0}}
+    dimension_specs = [
+        ("maker", "MakerSearch", "maker", {"floor_id": 43}),
+        ("series", "SeriesSearch", "series", {"floor_id": 43}),
+        ("genre", "GenreSearch", "genre", {"floor_id": 43}),
+    ]
+    for dimension, endpoint, collection, base_params in dimension_specs:
+        try:
+            time.sleep(0.75)
+            query = {"api_id": API_ID, "affiliate_id": AFFILIATE_ID, "hits": 100, "offset": 1, "output": "json"}
+            query.update(base_params)
+            url = f"https://api.dmm.com/affiliate/v3/{endpoint}?" + urllib.parse.urlencode(query)
+            req = urllib.request.Request(url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
+            with urllib.request.urlopen(req, timeout=40) as response:
+                payload = json.load(response)
+            rows = payload.get("result", {}).get(collection, [])
+            if isinstance(rows, dict):
+                rows = [rows]
+            # A small deterministic pilot per dimension; expand only after its yield is measured.
+            for entity in rows[:8]:
+                entity_id = str(entity.get("id") or "").strip()
+                if not entity_id:
+                    continue
+                time.sleep(0.75)
+                item_payload = fetch(1, {"article": dimension, "article_id": entity_id})
+                products = item_payload.get("result", {}).get("items", [])
+                if products:
+                    all_items.extend(products)
+                    dimension_counts[dimension]["rows"] += len(products)
+                    dimension_counts[dimension]["profiles"] += 1
+            print(f"{dimension.title()} discovery: {dimension_counts[dimension]['profiles']} profiles queried with results; {dimension_counts[dimension]['rows']} product rows fetched.")
+        except Exception as exc:
+            print(f"{dimension.title()} discovery unavailable ({type(exc).__name__}); continuing with other routes.")
+
     candidates, skipped, seen = [], 0, set()
     for item in all_items:
         info = item.get("iteminfo") or {}
@@ -283,7 +319,7 @@ def main():
         "skippedExistingOrIncomplete": skipped,
         "candidates": candidates
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Primary scan: {base_scan_fetched} of {api_total}; actress discovery added {actress_discovery_fetched} rows across {actress_discovery_profiles} profiles; combined {len(all_items)} rows reviewed; {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
+    print(f"Primary scan: {base_scan_fetched} of {api_total}; actress discovery {actress_discovery_fetched} rows; maker {dimension_counts['maker']['rows']}; series {dimension_counts['series']['rows']}; genre {dimension_counts['genre']['rows']}; combined {len(all_items)} rows reviewed; {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
     print(f"Candidate release-date range: {release_dates[0] if release_dates else 'n/a'} to {release_dates[-1] if release_dates else 'n/a'}.")
     print("Saved review-only candidates to data/fanza_candidates.json. Live catalog was NOT changed.")
 
