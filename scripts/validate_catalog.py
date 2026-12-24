@@ -3,6 +3,7 @@
 import json
 import re
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
@@ -41,6 +42,31 @@ def normalized_product_code_keys(value):
     if match:
         keys.add(match.group(1) + str(int(match.group(2))))
     return keys
+
+
+
+class _CanonicalLinkParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "link":
+            return
+        attributes = {key.lower(): value for key, value in attrs}
+        if str(attributes.get("rel", "")).lower() == "canonical":
+            self.hrefs.append(attributes.get("href", ""))
+
+
+def has_expected_canonical(html, expected_url):
+    """Return whether an HTML page declares the exact expected canonical URL."""
+    parser = _CanonicalLinkParser()
+    try:
+        parser.feed(str(html or ""))
+        parser.close()
+    except Exception:
+        return False
+    return expected_url in parser.hrefs
 
 
 def error(message):
@@ -110,6 +136,10 @@ def main():
         page = ROOT / f"performer-{pid}.html"
         if not page.is_file():
             error(f"missing performer page: {page.name}")
+        else:
+            expected_url = "https://annainin.github.io/yoru-no-sakuhin-annai/" + page.name
+            if not has_expected_canonical(page.read_text(encoding="utf-8"), expected_url):
+                error(f"{page.name}: canonical URL does not match its page path")
 
     for w in works:
         wid = str(w.get("id", "")).strip()
@@ -149,8 +179,13 @@ def main():
                 if ref not in performer_set:
                     error(f"{wid or code}: unknown performer id {ref}")
         page_name = wid + ".html"
-        if not (ROOT / page_name).is_file():
+        page_path = ROOT / page_name
+        if not page_path.is_file():
             error(f"missing work page: {page_name}")
+        else:
+            expected_url = "https://annainin.github.io/yoru-no-sakuhin-annai/" + page_name
+            if not has_expected_canonical(page_path.read_text(encoding="utf-8"), expected_url):
+                error(f"{page_name}: canonical URL does not match its page path")
 
     # Verify the HTML sitemap points to all catalog detail pages exactly once.
     sitemap_path = ROOT / "sitemap.html"
