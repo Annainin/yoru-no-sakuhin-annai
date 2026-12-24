@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-24T14:21:25.995042+00:00",
+  "updatedAt": "2026-12-24T14:23:30.616784+00:00",
   "run": {
-    "id": "51603207012",
-    "number": "77",
-    "startedAt": "2026-12-24T14:19:33Z",
-    "commit": "1216730decb16cff1c41030807bacb0120b25c07",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51603207012"
+    "id": "51603520152",
+    "number": "78",
+    "startedAt": "2026-12-24T14:21:39Z",
+    "commit": "9e01a083e79c773a05031e5a5bc95395c8bf24a8",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51603520152"
   },
   "catalog": {
-    "version": "6.3.51",
+    "version": "6.3.52",
     "updatedAt": "2026-12-24",
-    "works": 407,
-    "performers": 315
+    "works": 432,
+    "performers": 333
   },
   "scan": {
     "apiTotalCount": 5000,
@@ -33,9 +33,9 @@
     "genreDiscoveryAttempted": 20,
     "genreDiscoveryErrors": 0,
     "combinedRowsReviewed": 6761,
-    "newCandidates": 5638,
-    "vrCandidates": 385,
-    "skippedExistingOrIncomplete": 1123
+    "newCandidates": 5613,
+    "vrCandidates": 382,
+    "skippedExistingOrIncomplete": 1148
   },
   "review": {
     "priorityBatch": {
@@ -43,10 +43,10 @@
       "vr": 15,
       "total": 35
     },
-    "candidatePoolAfterConservativeScreen": 893
+    "candidatePoolAfterConservativeScreen": 868
   },
   "publication": {
-    "eligibleAfterStrictChecks": 588,
+    "eligibleAfterStrictChecks": 563,
     "publicationCapApplied": 25,
     "publishedThisRun": 25,
     "newPerformersThisRun": 18
