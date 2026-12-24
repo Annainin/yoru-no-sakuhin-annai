@@ -2,6 +2,7 @@ import unittest
 import os
 
 from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible
+from scripts.triage_fanza_candidates import find_verified_record, collect_reviewed_codes
 
 # Importing the format checker for pure matching tests must not need live API credentials.
 os.environ.setdefault("DMM_API_ID", "test")
@@ -20,6 +21,20 @@ class PublicationDraftTests(unittest.TestCase):
     def test_zero_padded_api_code_matches_official_code(self):
         self.assertIn("pred890", code_keys("pred00890"))
         self.assertIn("pred890", code_keys("PRED890"))
+
+    def test_triage_preserves_verification_across_zero_padding(self):
+        candidate = {"productCode": "mngs00079", "contentId": "mngs00079"}
+        verified = [{
+            "productCode": "MNGS079", "manufacturerProductCode": "MNGS079",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+        }]
+        self.assertEqual(find_verified_record(candidate, verified), verified[0])
+
+    def test_reviewed_code_collection_includes_content_id(self):
+        found = set()
+        collect_reviewed_codes({"contentId": "mngs00079"}, found)
+        self.assertIn("mngs79", found)
+
 
     def test_published_catalog_item_is_not_drafted(self):
         verified = {
