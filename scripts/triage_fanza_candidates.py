@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 INPUT = Path("data/fanza_candidates.json")
 OUTPUT = Path("data/fanza_priority_review.json")
 VERIFICATION_LOG = Path("data/fanza_official_verification.json")
+REVIEW_QUEUE = Path("data/fanza_review_queue.json")
 
 RULES = {
     "age_or_school_ambiguity": r"女子校生|女子高生|高校|中学|小学生|未成年|少女|児童|幼女|ＪＫ|JK|J○|Ｊ○|J●|制服|学生|勉強|成績|教育ママ|保母|保育|部員|ブルマ|体操服|家庭教師|保健室|ランドセル|幼なじみ|幼馴染|思春期|学生寮|学園|生徒|教室|スクール|女子大生",
@@ -23,6 +24,29 @@ def is_vr(item):
     return any("VR" in str(g.get("name", "")).upper() for g in genres) or bool(
         re.search(r"【VR】|VR", item.get("title", ""), re.I)
     )
+
+
+def code_keys(value):
+    compact = re.sub(r"[^a-z0-9]", "", str(value or "").lower())
+    if not compact:
+        return set()
+    keys = {compact}
+    match = re.fullmatch(r"([a-z]+)0*(\\d+)", compact)
+    if match:
+        keys.add(match.group(1) + str(int(match.group(2))))
+    return keys
+
+
+def collect_reviewed_codes(value, found):
+    if isinstance(value, dict):
+        for key in ("productCode", "manufacturerProductCode", "apiProductCode"):
+            if value.get(key):
+                found.update(code_keys(value.get(key)))
+        for child in value.values():
+            collect_reviewed_codes(child, found)
+    elif isinstance(value, list):
+        for child in value:
+            collect_reviewed_codes(child, found)
 
 
 def hold_reasons(item):
@@ -71,8 +95,18 @@ def main():
     items = data.get("candidates", [])
     pool = []
     hold_counts = {}
+    reviewed_codes = set()
+    if REVIEW_QUEUE.exists():
+        collect_reviewed_codes(json.loads(REVIEW_QUEUE.read_text(encoding="utf-8")), reviewed_codes)
+    if VERIFICATION_LOG.exists():
+        collect_reviewed_codes(json.loads(VERIFICATION_LOG.read_text(encoding="utf-8")), reviewed_codes)
+    already_reviewed = 0
 
     for item in items:
+        item_keys = code_keys(item.get("productCode")) | code_keys(item.get("contentId"))
+        if item_keys & reviewed_codes:
+            already_reviewed += 1
+            continue
         item_reasons = hold_reasons(item)
         for reason in item_reasons:
             hold_counts[reason] = hold_counts.get(reason, 0) + 1
@@ -123,6 +157,8 @@ def main():
         "source": "FANZA digital/videoa API candidate batch",
         "scanned": len(items),
         "candidatePoolAfterConservativeScreen": len(pool),
+        "alreadyReviewedExcluded": already_reviewed,
+        "reviewedCodeKeyCount": len(reviewed_codes),
         "priorityBatch": {
             "standard": len(standard),
             "vr": len(vr),
@@ -135,6 +171,7 @@ def main():
             "ジャンル情報に「単体作品」がある",
             "作品名・メーカー・発売日・画像・アフィリエイトリンクがそろっている",
             "年齢・学校設定、非同意・犯罪・暴力、近親関係、総集編等を示す語句が見つかった候補は自動で保留",
+            "過去の審査キュー・公式確認ログに記録済みの品番は、公開済み・保留中・確認中を問わず次回候補から除外",
             "通常作品は発売日の新しい順に最大20件、VR作品は最大15件を選定",
         ],
         "importantLimitations": [
