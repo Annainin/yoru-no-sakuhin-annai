@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Safely publish a small batch of eligible FANZA API records into the static catalog."""
+"""Safely publish a small batch of eligible FANZA API records into the static catalog.
+The scheduled workflow runs this after a fresh API scan and commits only after validation."""
 import json
 import re
 import html
