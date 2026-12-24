@@ -150,6 +150,18 @@ def main():
         eligible.append((release, compact(code), item, keys))
     eligible.sort(key=lambda row: (row[0], row[1]), reverse=True)
 
+    # Deduplicate within this candidate batch as well as against the existing catalog.
+    # Keep the newest eligible record when API routes return the same product more than once.
+    deduplicated_eligible = []
+    seen_eligible_keys = set()
+    for row in eligible:
+        row_keys = row[3]
+        if row_keys & seen_eligible_keys:
+            continue
+        seen_eligible_keys.update(row_keys)
+        deduplicated_eligible.append(row)
+    eligible = deduplicated_eligible
+
     # Scale publication gradually with the number of strictly eligible records.
     # Keep a conservative floor of 20 and a hard safety ceiling of 30 per run.
     configured_cap = os.environ.get("FANZA_MAX_PER_RUN", "")
