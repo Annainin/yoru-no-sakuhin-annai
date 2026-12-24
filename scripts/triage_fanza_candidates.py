@@ -90,8 +90,8 @@ def main():
     pool.sort(key=lambda x: str(x.get("productCode", "")))
     pool.sort(key=lambda x: str(x.get("releaseDate", "")), reverse=True)
 
-    standard = [item for item in pool if not is_vr(item)][:10]
-    vr = [item for item in pool if is_vr(item)][:10]
+    standard = [item for item in pool if not is_vr(item)][:20]
+    vr = [item for item in pool if is_vr(item)][:15]
     selected = [make_record(item, i + 1, "standard") for i, item in enumerate(standard)]
     selected.extend(make_record(item, i + 1, "vr") for i, item in enumerate(vr))
 
@@ -135,7 +135,7 @@ def main():
             "ジャンル情報に「単体作品」がある",
             "作品名・メーカー・発売日・画像・アフィリエイトリンクがそろっている",
             "年齢・学校設定、非同意・犯罪・暴力、近親関係、総集編等を示す語句が見つかった候補は自動で保留",
-            "通常作品とVR作品を分け、発売日の新しい順に各最大10件を選定",
+            "通常作品は発売日の新しい順に最大20件、VR作品は最大15件を選定",
         ],
         "importantLimitations": [
             "この自動判定は候補を優先順位付けするための一次スクリーニングであり、安全性や公式情報を証明するものではない。",
