@@ -1,23 +1,29 @@
 {
-  "createdAt": "2026-12-24T13:14:00+09:00",
+  "createdAt": "2026-12-24T04:28:32.629579+00:00",
   "sourceFile": "data/fanza_candidates.json",
   "source": "FANZA digital/videoa API candidate batch",
   "scanned": 500,
   "candidatePoolAfterConservativeScreen": 95,
   "alreadyReviewedExcluded": 32,
-  "reviewedCodeKeyCount": 32,
+  "reviewedCodeKeyCount": 64,
   "priorityBatch": {
     "standard": 20,
     "vr": 6,
     "total": 26
   },
   "notSelectedFromCandidatePool": 69,
-  "holdReasonCountsOverlap": {},
+  "holdReasonCountsOverlap": {
+    "age_or_school_ambiguity": 180,
+    "coercion_or_criminal_theme": 161,
+    "compilation_or_collection": 50,
+    "scatological_or_excretion_theme": 30,
+    "family_relationship_ambiguity": 31
+  },
   "selectionRules": [
     "出演者情報が1名だけ取得できている",
     "ジャンル情報に「単体作品」がある",
     "作品名・メーカー・発売日・画像・アフィリエイトリンクがそろっている",
-    "年齢・学校設定、非同意・犯罪・暴力、近親関係、総集編、排泄・スカトロ系テーマを示す語句が見つかった候補は自動で保留",
+    "年齢・学校設定、非同意・犯罪・暴力、近親関係、総集編等を示す語句が見つかった候補は自動で保留",
     "過去の審査キュー・公式確認ログに記録済みの品番は、公開済み・保留中・確認中を問わず次回候補から除外",
     "通常作品は発売日の新しい順に最大20件、VR作品は最大15件を選定"
   ],
