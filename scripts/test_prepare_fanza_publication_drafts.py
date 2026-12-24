@@ -182,6 +182,24 @@ class PublicationDraftTests(unittest.TestCase):
         drafts = build_drafts(queue, verification, {"works": []})
         self.assertEqual(len(drafts), 1)
 
+    def test_duplicate_verification_rows_produce_only_one_draft(self):
+        queue = {"records": [{
+            "productCode": "new00123", "manufacturerProductCode": "NEW123",
+            "imageUrl": "https://example.com/image.jpg",
+            "affiliateUrl": "https://example.com/affiliate",
+        }]}
+        base = {
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "officialTitle": "Title", "performer": "Name",
+            "releaseDate": "2026-12-01", "officialUrl": "https://maker.example/NEW123",
+        }
+        verification = {"records": [
+            dict(base, productCode="new00123"),
+            dict(base, manufacturerProductCode="NEW-123"),
+        ]}
+        drafts = build_drafts(queue, verification, {"works": []})
+        self.assertEqual(len(drafts), 1)
+
     def test_catalog_duplicate_is_excluded_by_image_content_id_alias(self):
         queue = {"records": [{
             "contentId": "new00042", "manufacturerProductCode": "NEW042",
