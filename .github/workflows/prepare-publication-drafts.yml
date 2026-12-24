@@ -2,6 +2,17 @@ name: Prepare FANZA publication drafts
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/prepare_fanza_publication_drafts.py"
+      - "scripts/test_prepare_fanza_publication_drafts.py"
+      - "scripts/validate_catalog.py"
+      - "data/fanza_review_queue.json"
+      - "data/fanza_official_verification.json"
+      - "catalog.json"
+      - ".github/workflows/prepare-publication-drafts.yml"
 
 permissions:
   contents: read
