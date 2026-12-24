@@ -4,10 +4,24 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 ERRORS = []
 WARNINGS = []
+
+
+def is_safe_https_url(value):
+    """Accept only absolute HTTPS URLs with a hostname and no embedded credentials."""
+    if not isinstance(value, str) or not value.strip():
+        return False
+    parsed = urlparse(value.strip())
+    return (
+        parsed.scheme == "https"
+        and bool(parsed.hostname)
+        and not parsed.username
+        and not parsed.password
+    )
 
 def error(message):
     ERRORS.append(message)
@@ -51,6 +65,9 @@ def main():
         if not pid or not name:
             error(f"performer missing id/name: {p}")
             continue
+        source_url = p.get("sourceUrl")
+        if not is_safe_https_url(source_url):
+            error(f"performer {pid}: sourceUrl must be a valid HTTPS URL without credentials")
         page = ROOT / f"performer-{pid}.html"
         if not page.is_file():
             error(f"missing performer page: {page.name}")
@@ -66,8 +83,13 @@ def main():
             error(f"{wid or code}: displayTitle missing")
         if not str(w.get("releaseDate", "")).strip():
             error(f"{wid or code}: releaseDate missing")
-        if not str(w.get("sourceUrl", "")).startswith("https://"):
-            error(f"{wid or code}: sourceUrl must be https")
+        if not is_safe_https_url(w.get("sourceUrl")):
+            error(f"{wid or code}: sourceUrl must be a valid HTTPS URL without credentials")
+        if not is_safe_https_url(w.get("imageUrl")):
+            error(f"{wid or code}: imageUrl must be a valid HTTPS URL without credentials")
+        affiliate_url = w.get("affiliateUrl")
+        if affiliate_url and not is_safe_https_url(affiliate_url):
+            error(f"{wid or code}: affiliateUrl must be a valid HTTPS URL without credentials when present")
         if not str(w.get("verificationStatus", "")).startswith("official_"):
             error(f"{wid or code}: not marked as official-source verified")
         refs = w.get("performerIds")
