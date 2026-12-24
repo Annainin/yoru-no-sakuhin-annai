@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 from datetime import datetime, timezone
+from urllib.parse import urlparse
 
 QUEUE = Path("data/fanza_review_queue.json")
 VERIFICATION = Path("data/fanza_official_verification.json")
@@ -33,6 +34,19 @@ def record_code_keys(record):
     return keys
 
 
+def is_secure_official_url(value):
+    """Require a well-formed HTTPS URL before accepting an official-source record."""
+    if not isinstance(value, str) or not value.strip():
+        return False
+    parsed = urlparse(value.strip())
+    return (
+        parsed.scheme == "https"
+        and bool(parsed.hostname)
+        and not parsed.username
+        and not parsed.password
+    )
+
+
 def is_eligible(verified):
     # Accept only explicit manufacturer-official product-page verification states.
     # A loose substring check could accidentally admit unrelated statuses containing
@@ -44,7 +58,7 @@ def is_eligible(verified):
     }
     return (
         status in official_statuses
-        and bool(verified.get("officialUrl"))
+        and is_secure_official_url(verified.get("officialUrl"))
         and verified.get("publishable") is True
         and not verified.get("remainingChecks")
         and not verified.get("publicationHoldReason")
