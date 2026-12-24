@@ -709,6 +709,38 @@
           }
         ],
         "lastResearchedAt": "2026-12-24"
+      },
+      {
+        "productCode": "mimk00285",
+        "title": "中身は純情乙女なギャルの発情乳首が限界！ 両片想いが実らないギャルさんはイラムラチクニーが止まらない！ シリーズ累計11万部突破純愛×乳首（!?）ラブコメディ！",
+        "performer": "椿りか",
+        "maker": "ムーディーズ",
+        "releaseDate": "2026-07-31",
+        "workType": "standard",
+        "imageUrl": "https://pics.dmm.co.jp/digital/video/mimk00285/mimk00285pl.jpg",
+        "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmimk00285&af_id=shu1129-990&ch=api",
+        "productUrl": "https://video.dmm.co.jp/av/content/?id=mimk00285",
+        "genres": [
+          "単体作品",
+          "原作コラボ",
+          "巨乳",
+          "ギャル"
+        ],
+        "verificationStatus": "manufacturer_official_product_page_verified",
+        "reviewStatus": "editorial_hold",
+        "officialSource": "https://moodyz.com/works/detail/MIMK285",
+        "performerSource": "https://moodyz.com/actress/detail/713578",
+        "officialReleaseDate": "2026-08-04",
+        "verifiedFields": {
+          "officialTitle": "中身は純情乙女なギャルの発情乳首が限界！ 両片想いが実らないギャルさんはイラムラチクニーが止まらない！ シリーズ累計11万部突破純愛×乳首（!?）ラブコメディ！",
+          "performer": "椿りか",
+          "releaseDate": "2026-08-04",
+          "manufacturerProductCode": "MIMK285",
+          "runtimeMinutes": 120,
+          "label": "まんきつ"
+        },
+        "reviewNote": "MOODYZ公式個別商品ページで正式タイトル、椿りか、DVD品番MIMK285、DVD発売日2026年8月4日、収録120分、レーベル「まんきつ」を確認。公式出演者プロフィールでも本作を確認。公式紹介文に「クラスメイト」との設定がある一方、登場人物の年齢・学校設定が明示されないため、保守的な編集基準で公開保留。出演女優18歳以上の共通注記は確認したが、登場人物の設定年齢を証明するものではない。配信リンクの形式照合も未完了。",
+        "publishable": false
       }
     ],
     "vr": [
@@ -1222,6 +1254,12 @@
       "scope": "second-pass research: 8 VR + 3 standard pending candidates",
       "outcome": "No new manufacturer-official product pages or performer profiles confirmed. Third-party listings for 13DSVR02041 and CRVR00416 remain secondary references only. No candidates approved for publication.",
       "policy": "Do not publish based on API or third-party metadata alone."
+    },
+    {
+      "date": "2026-12-24",
+      "scope": "priority candidate MIMK00285 / 椿りか",
+      "outcome": "MOODYZ公式個別商品ページと公式出演者プロフィールを確認。正式タイトル、出演者、DVD品番MIMK285、DVD発売日2026-08-04、収録120分、レーベル「まんきつ」を確認。公式紹介文のクラスメイト設定に対し年齢・学校設定が明確でないため公開保留。配信形式とアフィリエイトリンクの照合も未完了。",
+      "policy": "公式ページの確認と公開可否は別判定。年齢・学校設定が明確になるまで公開しない。"
     }
   ],
   "priorityRefreshRequestedAt": "2026-12-24",
