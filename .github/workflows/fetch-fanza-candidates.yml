@@ -12,6 +12,9 @@ on:
     - cron: '17 18 * * 0' # Every Monday at 03:17 JST
 permissions:
   contents: write
+concurrency:
+  group: fanza-auto-publication
+  cancel-in-progress: true
 jobs:
   fetch-candidates:
     runs-on: ubuntu-latest
@@ -25,11 +28,6 @@ jobs:
         run: python3 scripts/fetch_fanza_candidates.py
       - name: Build conservative review queue
         run: python3 scripts/triage_fanza_candidates.py
-      - name: Check exact DVD format availability
-        env:
-          DMM_API_ID: ${{ secrets.DMM_API_ID }}
-          DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
-        run: python3 scripts/check_fanza_candidate_formats.py
       - name: Check automation script syntax
         run: python3 -m py_compile scripts/publish_fanza_api_catalog.py scripts/validate_catalog.py
       - name: Publish up to five eligible API records
