@@ -60,6 +60,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A catalog.json sitemap.html sitemap.xml index.html editorial-policy.html app.js work-*.html performer-*.html data/fanza_candidates.json data/fanza_priority_review.json data/fanza_candidate_formats.json
+          git add -A
           git commit -m "Update FANZA catalog and generated pages" || echo "No changes to commit"
           git push
