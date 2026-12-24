@@ -17,6 +17,7 @@ on:
       - 'scripts/test_affiliate_disclosure.py'
       - 'scripts/test_work_image_rendering.py'
       - 'scripts/test_validate_catalog_images.py'
+      - 'scripts/test_dynamic_detail_page_structure.py'
       - 'scripts/fetch_fanza_candidates.py'
       - 'scripts/check_fanza_candidate_formats.py'
       - 'scripts/triage_fanza_candidates.py'
@@ -46,5 +47,7 @@ jobs:
         run: python3 -m unittest scripts/test_work_image_rendering.py -v
       - name: Test catalog image-to-product association
         run: python3 -m unittest scripts/test_validate_catalog_images.py -v
+      - name: Test dynamic work and performer detail page structure
+        run: python3 -m unittest scripts/test_dynamic_detail_page_structure.py -v
       - name: Validate catalog, detail pages and sitemaps
         run: python3 scripts/validate_catalog.py
