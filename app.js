@@ -34,13 +34,16 @@ if($('detailTitle')){const workFile=decodeURIComponent(location.pathname.split('
 const extras=$('detailExtras');
 if(extras){
 const price=w.prices&&typeof w.prices==='object'?w.prices:{};
-const priceText=price.price||price.list_price||price.deliveries?.delivery?.[0]?.price||'';
+const deliveryRaw=price.deliveries?.delivery||price.deliveries||[];
+const deliveryRows=Array.isArray(deliveryRaw)?deliveryRaw:(deliveryRaw&&typeof deliveryRaw==='object'?[deliveryRaw]:[]);
+const priceText=price.price||price.list_price||deliveryRows[0]?.price||'';
+const deliveryText=deliveryRows.map(d=>[d.type||d.name||d.delivery_type,d.price?String(d.price)+'円':''].filter(Boolean).join('：')).filter(Boolean);
 const campaignRows=Array.isArray(w.campaigns)?w.campaigns:(w.campaigns&&typeof w.campaigns==='object'?[w.campaigns]:[]);
-const campaignText=campaignRows.map(c=>typeof c==='string'?c:(c.title||c.name||'')).filter(Boolean);
+const campaignText=campaignRows.map(c=>typeof c==='string'?c:[c.title||c.name||'',c.start_date||'',c.end_date?('〜'+c.end_date):''].filter(Boolean).join(' ')).filter(Boolean);
 const sampleImages=Array.isArray(w.sampleImages)?w.sampleImages.filter(u=>safeUrl(u)!=='#'):[];
 const sampleMovie=safeUrl(w.sampleMovieUrl||'');
 let extraHtml='';
-if(priceText)extraHtml+=`<div class="extra-price"><strong>API取得価格情報</strong><span>${esc(priceText)}円</span><small>取得時点の参考情報です。最新価格・対象プランはFANZAでご確認ください。</small></div>`;
+if(priceText||deliveryText.length)extraHtml+=`<div class="extra-price"><strong>API取得価格・販売形式情報</strong>${priceText?`<span>${esc(priceText)}円</span>`:''}${deliveryText.length?`<p>${deliveryText.map(esc).join('・')}</p>`:''}<small>取得時点の参考情報です。最新価格・対象プラン・配信状況はFANZAでご確認ください。</small></div>`;
 if(campaignText.length)extraHtml+=`<div class="extra-campaign"><strong>キャンペーン情報</strong><p>${campaignText.map(esc).join('・')}</p></div>`;
 if(sampleImages.length)extraHtml+=`<div class="extra-samples"><strong>サンプル画像</strong><div class="sample-image-grid">${sampleImages.slice(0,12).map((u,i)=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer"><img src="${esc(safeUrl(u))}" alt="サンプル画像 ${i+1}" loading="lazy"></a>`).join('')}</div></div>`;
 if(sampleMovie!=='#')extraHtml+=`<div class="extra-video"><a class="purchase-button" href="${esc(sampleMovie)}" target="_blank" rel="noopener noreferrer">サンプル動画を確認 ↗</a></div>`;
