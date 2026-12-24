@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch a review-only batch of FANZA video candidates. Never edits the live catalog."""
+"""Fetch the newest review-only FANZA video candidates. Never edits the live catalog."""
 import json, os, time, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -14,7 +14,7 @@ def fetch(offset):
     params = {
         "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
         "site": "FANZA", "service": "digital", "floor": "videoa",
-        "hits": HITS_PER_REQUEST, "offset": offset, "sort": "rank", "output": "json"
+        "hits": HITS_PER_REQUEST, "offset": offset, "sort": "date", "output": "json"
     }
     url = API_URL + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
