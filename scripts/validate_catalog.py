@@ -43,6 +43,25 @@ def normalized_product_code_keys(value):
         keys.add(match.group(1) + str(int(match.group(2))))
     return keys
 
+def image_url_matches_product(image_url, product_code, content_id=None):
+    """Check that an image path identifies the work by product code/content ID."""
+    if not is_safe_https_url(image_url):
+        return False
+    expected = normalized_product_code_keys(product_code) | normalized_product_code_keys(content_id)
+    if not expected:
+        return False
+    path_segments = urlparse(image_url).path.split("/")
+    for segment in path_segments:
+        token = segment.rsplit(".", 1)[0].lower()
+        for suffix in ("pl", "bod"):
+            if token.endswith(suffix):
+                token = token[:-len(suffix)]
+                break
+        for key in normalized_product_code_keys(token):
+            if key in expected or any(key.endswith(candidate) for candidate in expected):
+                return True
+    return False
+
 
 
 class _CanonicalLinkParser(HTMLParser):
@@ -156,6 +175,8 @@ def main():
             error(f"{wid or code}: sourceUrl must be a valid HTTPS URL without credentials")
         if not is_safe_https_url(w.get("imageUrl")):
             error(f"{wid or code}: imageUrl must be a valid HTTPS URL without credentials")
+        elif not image_url_matches_product(w.get("imageUrl"), code, w.get("contentId")):
+            error(f"{wid or code}: imageUrl path does not match productCode/contentId")
         affiliate_url = w.get("affiliateUrl")
         if affiliate_url and not is_safe_https_url(affiliate_url):
             error(f"{wid or code}: affiliateUrl must be a valid HTTPS URL without credentials when present")
