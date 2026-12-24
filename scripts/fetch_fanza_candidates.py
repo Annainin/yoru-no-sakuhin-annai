@@ -61,12 +61,29 @@ def collect_catalog_codes(catalog):
     return collect_known_codes(catalog)
 
 
-def first_name(items):
+def normalize_entities(items):
+    """Keep only public-facing names and stable API IDs from ItemInfo arrays."""
     if isinstance(items, dict):
         items = [items]
-    if not isinstance(items, list) or not items:
-        return ""
-    return str(items[0].get("name", "")) if isinstance(items[0], dict) else ""
+    if not isinstance(items, list):
+        return []
+    normalized = []
+    seen = set()
+    for row in items:
+        if not isinstance(row, dict):
+            continue
+        name = str(row.get("name") or "").strip()
+        entity_id = str(row.get("id") or "").strip()
+        key = (name, entity_id)
+        if name and key not in seen:
+            normalized.append({"name": name, "id": entity_id})
+            seen.add(key)
+    return normalized
+
+
+def first_name(items):
+    rows = normalize_entities(items)
+    return rows[0]["name"] if rows else ""
 
 def main():
     catalog = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
@@ -121,9 +138,13 @@ def main():
         actresses = info.get("actress") or []
         if isinstance(actresses, dict):
             actresses = [actresses]
-        makers = info.get("maker") or []
-        labels = info.get("label") or []
-        genres = info.get("genre") or []
+        makers = normalize_entities(info.get("maker") or [])
+        labels = normalize_entities(info.get("label") or [])
+        genres = normalize_entities(info.get("genre") or [])
+        series = normalize_entities(info.get("series") or [])
+        authors = normalize_entities(info.get("author") or [])
+        directors = normalize_entities(info.get("director") or [])
+        normalized_actresses = normalize_entities(actresses)
         candidates.append({
             "productCode": code or cid,
             "contentId": cid,
@@ -133,10 +154,15 @@ def main():
             "productUrl": item.get("URL", ""),
             "releaseDate": item.get("date", ""),
             "duration": item.get("volume", ""),
-            "maker": first_name(makers),
-            "label": first_name(labels),
-            "actresses": [{"name": x.get("name", ""), "id": x.get("id", "")} for x in actresses if isinstance(x, dict)],
-            "genres": [{"name": x.get("name", ""), "id": x.get("id", "")} for x in genres if isinstance(x, dict)],
+            "maker": makers[0]["name"] if makers else "",
+            "makerId": makers[0]["id"] if makers else "",
+            "label": labels[0]["name"] if labels else "",
+            "labelId": labels[0]["id"] if labels else "",
+            "actresses": normalized_actresses,
+            "genres": genres,
+            "series": series,
+            "authors": authors,
+            "directors": directors,
             "source": "DMM Webサービス 商品情報API",
             "reviewStatus": "needs_verification"
         })
