@@ -50,6 +50,18 @@ class TriageRulesTest(unittest.TestCase):
     def test_compilation_is_held(self):
         self.assertIn("compilation_or_collection", triage.hold_reasons(candidate(title="完全版")))
 
+    def test_scatological_or_bodily_waste_themes_are_held(self):
+        for word in ("うんこのこ", "飲尿", "放尿", "お漏らし", "肉便器", "ゲロ"):
+            with self.subTest(word=word):
+                self.assertIn(
+                    "scatological_or_excretion_theme",
+                    triage.hold_reasons(candidate(title=word)),
+                )
+        self.assertIn(
+            "scatological_or_excretion_theme",
+            triage.hold_reasons(candidate(genres=[{"name": "放尿・お漏らし"}])),
+        )
+
     def test_vr_is_classified_separately(self):
         self.assertTrue(triage.is_vr(candidate(title="VR作品")))
         self.assertTrue(triage.is_vr(candidate(genres=[{"name": "VR専用"}])))
