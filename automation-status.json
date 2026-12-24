@@ -1,35 +1,35 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-24T11:20:09.324565+00:00",
+  "updatedAt": "2026-12-24T11:31:36.248222+00:00",
   "run": {
-    "id": "51573701296",
-    "number": "60",
+    "id": "51575552449",
+    "number": "61",
     "startedAt": "",
-    "commit": "87a32bff980bce75bf60c4f4d18b53c5ae654f73",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51573701296"
+    "commit": "2ab10080363b83ba84eced0d05d13b2351a091ce",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51575552449"
   },
   "catalog": {
-    "version": "6.3.41",
+    "version": "6.3.42",
     "updatedAt": "2026-12-24",
-    "works": 157,
-    "performers": 125
+    "works": 177,
+    "performers": 141
   },
   "scan": {
     "apiTotalCount": 5000,
     "fetched": 5000,
     "actressDiscoveryFetched": 3,
     "actressDiscoveryProfiles": 3,
-    "makerDiscoveryFetched": 0,
-    "makerDiscoveryProfiles": 0,
-    "seriesDiscoveryFetched": 0,
-    "seriesDiscoveryProfiles": 0,
-    "genreDiscoveryFetched": 0,
-    "genreDiscoveryProfiles": 0,
-    "combinedRowsReviewed": 5003,
-    "newCandidates": 4902,
-    "vrCandidates": 365,
-    "skippedExistingOrIncomplete": 101
+    "makerDiscoveryFetched": 222,
+    "makerDiscoveryProfiles": 8,
+    "seriesDiscoveryFetched": 24,
+    "seriesDiscoveryProfiles": 8,
+    "genreDiscoveryFetched": 600,
+    "genreDiscoveryProfiles": 6,
+    "combinedRowsReviewed": 5849,
+    "newCandidates": 5403,
+    "vrCandidates": 377,
+    "skippedExistingOrIncomplete": 446
   },
   "review": {
     "priorityBatch": {
@@ -37,12 +37,12 @@
       "vr": 15,
       "total": 35
     },
-    "candidatePoolAfterConservativeScreen": 892
+    "candidatePoolAfterConservativeScreen": 982
   },
   "publication": {
-    "eligibleAfterStrictChecks": 590,
+    "eligibleAfterStrictChecks": 680,
     "publishedThisRun": 20,
-    "newPerformersThisRun": 18
+    "newPerformersThisRun": 16
   },
   "note": "この表示は正常終了した最新の自動処理記録です。候補数は公開数ではなく、公開は厳格な条件を通過した作品に限られます。"
 }
