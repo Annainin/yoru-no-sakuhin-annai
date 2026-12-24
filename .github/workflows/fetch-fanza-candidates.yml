@@ -9,7 +9,7 @@ on:
       - "scripts/validate_catalog.py"
       - ".github/workflows/fetch-fanza-candidates.yml"
   schedule:
-    - cron: '17 18 * * 0' # Every Monday at 03:17 JST
+    - cron: '17 18 * * *' # Daily at 03:17 JST
 permissions:
   contents: write
 concurrency:
