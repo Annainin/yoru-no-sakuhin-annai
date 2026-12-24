@@ -269,31 +269,15 @@ def main():
         except Exception as exc:
             error(f"sitemap.xml is invalid: {exc}")
 
-    # Public counters and editorial disclosure must stay aligned with catalog totals.
-    index_path = ROOT / "index.html"
-    if index_path.is_file():
-        index_html = index_path.read_text(encoding="utf-8")
-        for element_id, expected_count, label in (
-            ("statWorks", len(works), "work"),
-            ("statActors", len(performers), "performer"),
-        ):
-            match = re.search(r'<strong id="' + element_id + r'">\s*(\d+)\s*</strong>', index_html)
-            if not match:
-                error(f"index.html missing numeric counter {element_id}")
-            elif int(match.group(1)) != expected_count:
-                error(f"index.html {label} counter is {match.group(1)}; catalog has {expected_count}")
-
-    # Catalog description and homepage notice must reflect the same live totals.
+    # Catalog description stays aligned with live totals. The homepage is a
+    # navigation-only hub, so catalog counters intentionally do not appear there.
+    description = str(catalog.get("description", ""))
     expected_work_label = f"掲載作品{len(works)}件"
     expected_performer_label = f"出演者{len(performers)}名"
-    description = str(catalog.get("description", ""))
     if expected_work_label not in description:
         error(f"catalog.description does not disclose {expected_work_label}")
     if expected_performer_label not in description:
         error(f"catalog.description does not disclose {expected_performer_label}")
-    if index_path.is_file() and expected_work_label not in index_html:
-        error(f"index.html does not disclose {expected_work_label}")
-
     # The public dashboard is generated after catalog validation in the workflow.
     status_path = ROOT / "automation-status.json"
     if status_path.is_file():
