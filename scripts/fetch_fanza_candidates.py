@@ -75,19 +75,28 @@ def main():
             "reviewStatus": "needs_verification"
         })
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    release_dates = sorted(
+        str(x.get("releaseDate", ""))[:10]
+        for x in candidates if str(x.get("releaseDate", ""))[:10]
+    )
+    vr_count = sum(1 for x in candidates if any("VR" in str(g.get("name", "")).upper() for g in x["genres"]))
     OUT.write_text(json.dumps({
         "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "source": "FANZA digital/videoa",
+        "sortOrder": "date",
         "scanLimit": SCAN_LIMIT,
         "requestedPerPage": HITS_PER_REQUEST,
         "apiTotalCount": api_total,
         "fetched": len(all_items),
         "newCandidates": len(candidates),
+        "vrCandidates": vr_count,
+        "latestCandidateReleaseDate": release_dates[-1] if release_dates else None,
+        "oldestCandidateReleaseDate": release_dates[0] if release_dates else None,
         "skippedExistingOrIncomplete": skipped,
         "candidates": candidates
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    vr_count = sum(1 for x in candidates if any("VR" in str(g.get("name", "")).upper() for g in x["genres"]))
     print(f"Scanned {len(all_items)} API items; {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
+    print(f"Candidate release-date range: {release_dates[0] if release_dates else 'n/a'} to {release_dates[-1] if release_dates else 'n/a'}.")
     print("Saved review-only candidates to data/fanza_candidates.json. Live catalog was NOT changed.")
 
 if __name__ == "__main__":
