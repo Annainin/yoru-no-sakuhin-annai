@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Regression tests for conservative FANZA candidate screening."""
 import sys
+import json
+import tempfile
 import unittest
+from unittest.mock import patch
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -71,6 +76,32 @@ class TriageRulesTest(unittest.TestCase):
         self.assertIn("ipzz982", found)
         self.assertIn("mngs079", found)
         self.assertIn("mngs79", found)
+
+
+    def test_main_excludes_previously_reviewed_items_from_priority_batch(self):
+        reviewed = candidate()
+        reviewed["productCode"] = "test00001"
+        fresh = candidate()
+        fresh["productCode"] = "test00002"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            input_path = root / "candidates.json"
+            output_path = root / "priority.json"
+            queue_path = root / "queue.json"
+            verification_path = root / "verification.json"
+            input_path.write_text(json.dumps({"candidates": [reviewed, fresh]}), encoding="utf-8")
+            queue_path.write_text(json.dumps({"items": [{"productCode": "TEST00001"}]}), encoding="utf-8")
+            verification_path.write_text(json.dumps({"records": []}), encoding="utf-8")
+            with patch.object(triage, "INPUT", input_path), \\
+                 patch.object(triage, "OUTPUT", output_path), \\
+                 patch.object(triage, "REVIEW_QUEUE", queue_path), \\
+                 patch.object(triage, "VERIFICATION_LOG", verification_path), \\
+                 redirect_stdout(StringIO()):
+                triage.main()
+            result = json.loads(output_path.read_text(encoding="utf-8"))
+            self.assertEqual(1, result["alreadyReviewedExcluded"])
+            self.assertEqual(1, result["candidatePoolAfterConservativeScreen"])
+            self.assertEqual(["test00002"], [row["productCode"] for row in result["candidates"]])
 
 
 if __name__ == "__main__":
