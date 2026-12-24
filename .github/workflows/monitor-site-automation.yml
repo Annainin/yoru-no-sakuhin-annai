@@ -10,8 +10,6 @@ on:
       - Fetch FANZA candidate batch
     types:
       - completed
-      - requested
-      - in_progress
     branches:
       - main
 
