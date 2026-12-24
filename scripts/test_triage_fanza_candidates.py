@@ -83,6 +83,7 @@ class TriageRulesTest(unittest.TestCase):
         reviewed["productCode"] = "test00001"
         fresh = candidate()
         fresh["productCode"] = "test00002"
+        fresh["contentId"] = "test00002"
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             input_path = root / "candidates.json"
