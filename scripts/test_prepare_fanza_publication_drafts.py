@@ -152,6 +152,21 @@ class PublicationDraftTests(unittest.TestCase):
             with self.subTest(field=field):
                 self.assertEqual(build_drafts(queue, verification, {"works": []}), [])
 
+    def test_insecure_optional_performer_source_is_not_drafted(self):
+        queue = {"records": [{
+            "productCode": "new00123", "maker": "Maker",
+            "imageUrl": "https://example.com/image.jpg",
+            "affiliateUrl": "https://example.com/affiliate",
+        }]}
+        verification = {"records": [{
+            "productCode": "new00123", "verificationStatus": "official_maker_product_page",
+            "publishable": True, "remainingChecks": [], "officialTitle": "Title",
+            "performer": "Name", "releaseDate": "2026-12-01",
+            "officialUrl": "https://maker.example/works/NEW123",
+            "performerUrl": "http://maker.example/actress/123",
+        }]}
+        self.assertEqual(build_drafts(queue, verification, {"works": []}), [])
+
     def test_grouped_review_queue_batches_are_supported(self):
         queue = {"firstBatch": {"standard": [{
             "productCode": "new00123", "manufacturerProductCode": "NEW123",
