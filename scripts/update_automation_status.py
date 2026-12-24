@@ -2,6 +2,7 @@
 """Write a safe, aggregate-only public snapshot after a successful catalog validation."""
 import json
 import os
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -30,7 +31,7 @@ def main():
             "id": run_id,
             "number": os.environ.get("GITHUB_RUN_NUMBER", ""),
             "startedAt": os.environ.get("GITHUB_RUN_STARTED_AT", ""),
-            "commit": os.environ.get("GITHUB_SHA", ""),
+            "commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
             "url": f"{server}/{repo}/actions/runs/{run_id}" if repo and run_id else "",
         },
         "catalog": {
