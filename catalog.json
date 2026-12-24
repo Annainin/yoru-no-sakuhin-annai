@@ -1,7 +1,7 @@
 {
-  "version": "6.3.42",
+  "version": "6.3.43",
   "updatedAt": "2026-12-24",
-  "description": "FANZA API連携による自動更新。掲載作品177件、出演者141名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
+  "description": "FANZA API連携による自動更新。掲載作品197件、出演者159名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -1873,6 +1873,240 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1jimmy00016"
+      ]
+    },
+    {
+      "id": "fanza-1083586",
+      "name": "絵麗奈",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1globl00001",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1globl00001"
+      ]
+    },
+    {
+      "id": "fanza-1064154",
+      "name": "月野かすみ",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fthtd00247",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1fthtd00247"
+      ]
+    },
+    {
+      "id": "fanza-1079605",
+      "name": "宮城りえ",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fthtd00233",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1fthtd00233"
+      ]
+    },
+    {
+      "id": "fanza-1072395",
+      "name": "つばさ舞",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fns00277",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1fns00277"
+      ]
+    },
+    {
+      "id": "fanza-1094541",
+      "name": "美咲そのか",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fns00259",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1fns00259"
+      ]
+    },
+    {
+      "id": "fanza-1090262",
+      "name": "藍瀬ミナ",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=vrkm01970",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=vrkm01970"
+      ]
+    },
+    {
+      "id": "fanza-28271",
+      "name": "水井真希",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=5433ktg00002",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=5433ktg00002"
+      ]
+    },
+    {
+      "id": "fanza-1104678",
+      "name": "春乃るる",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1ienfe47402",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1ienfe47402"
+      ]
+    },
+    {
+      "id": "fanza-1088058",
+      "name": "音羽美鈴",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1akdl00376",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1akdl00376"
+      ]
+    },
+    {
+      "id": "fanza-1077136",
+      "name": "目黒ひな実",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00067",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00067"
+      ]
+    },
+    {
+      "id": "fanza-1073338",
+      "name": "上坂めい",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00066",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00066"
+      ]
+    },
+    {
+      "id": "fanza-1070843",
+      "name": "深月めい",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00065",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00065"
+      ]
+    },
+    {
+      "id": "fanza-1079121",
+      "name": "美澄玲衣",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00064",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00064"
+      ]
+    },
+    {
+      "id": "fanza-1063728",
+      "name": "岬さくら",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00063",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00063"
+      ]
+    },
+    {
+      "id": "fanza-1062051",
+      "name": "前乃菜々",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00060",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00060"
+      ]
+    },
+    {
+      "id": "fanza-1088706",
+      "name": "美咲音",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00050",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00050"
+      ]
+    },
+    {
+      "id": "fanza-1090689",
+      "name": "天美めあ",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00046",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173spsc00046"
+      ]
+    },
+    {
+      "id": "fanza-1073267",
+      "name": "三田サクラ",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173gigp00052",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_173gigp00052"
       ]
     }
   ],
@@ -16197,6 +16431,1832 @@
         "フェラ",
         "顔射",
         "ドラマ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1globl00001",
+      "displayTitle": "芸能人 in台湾 絵麗奈",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1083586"
+      ],
+      "releaseDate": "2026-12-17",
+      "duration": "151分",
+      "productCode": "1globl00001",
+      "contentId": "1globl00001",
+      "maker": "FALENO GLOBAL",
+      "makerId": "314462",
+      "label": "FALENO GLOBAL",
+      "labelId": "2068648",
+      "series": [
+        {
+          "name": "FALENO GLOBAL",
+          "id": "4605839"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "太宰珍歩",
+          "id": "117550"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1globl00001/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "3980",
+              "list_price": "3980"
+            },
+            {
+              "type": "hd",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1globl00001",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "絵麗奈出演。FALENO GLOBALの2026-12-17発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1globl00001/1globl00001pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1globl00001",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1globl00001&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "単体作品",
+        "ハイビジョン",
+        "オナニー",
+        "ローション・オイル",
+        "巨乳",
+        "3P・4P",
+        "アジア女優"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1fthtd00247",
+      "displayTitle": "ドS痴女月野●生の成績アップレッスン♪ 月野かすみ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1064154"
+      ],
+      "releaseDate": "2026-12-17",
+      "duration": "139分",
+      "productCode": "1fthtd00247",
+      "contentId": "1fthtd00247",
+      "maker": "FALENO TUBE",
+      "makerId": "301239",
+      "label": "FALENO TUBE",
+      "labelId": "2062419",
+      "series": [
+        {
+          "name": "ドS痴女月野●生の成績アップレッスン♪",
+          "id": "4604958"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1fthtd00247/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fthtd00247",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "月野かすみ出演。FALENO TUBEの2026-12-17発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1fthtd00247/1fthtd00247pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1fthtd00247",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1fthtd00247&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "単体作品",
+        "パイズリ",
+        "3P・4P",
+        "中出し",
+        "巨乳",
+        "痴女"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1fthtd00233",
+      "displayTitle": "過疎化を救う移住計画に参加した役場職員の私は村の存続のためにプロジェクトの一環として片っ端からタネを仕込まれる収穫着床セックスをしています 宮城りえ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1079605"
+      ],
+      "releaseDate": "2026-12-17",
+      "duration": "182分",
+      "productCode": "1fthtd00233",
+      "contentId": "1fthtd00233",
+      "maker": "FALENO TUBE",
+      "makerId": "301239",
+      "label": "Underground",
+      "labelId": "2066998",
+      "series": [
+        {
+          "name": "ザ・密着ノンフィクション",
+          "id": "4594367"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "ヴェルベット長田",
+          "id": "120541"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1fthtd00233/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fthtd00233",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "宮城りえ出演。FALENO TUBEの2026-12-17発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1fthtd00233/1fthtd00233pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1fthtd00233",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1fthtd00233&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "単体作品",
+        "中出し",
+        "美乳",
+        "職業色々",
+        "痴女",
+        "お姉さん"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1fns00278",
+      "displayTitle": "お隣のダウナー系お姉さんに蒸れパンストでチ○ポ擦られた話 明里つむぎ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1037663"
+      ],
+      "releaseDate": "2026-12-17",
+      "duration": "126分",
+      "productCode": "1fns00278",
+      "contentId": "1fns00278",
+      "maker": "FALENO",
+      "makerId": "40488",
+      "label": "FALENO star",
+      "labelId": "9214",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "U吉",
+          "id": "110599"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1fns00278/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "3980",
+              "list_price": "3980"
+            },
+            {
+              "type": "hd",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fns00278",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "明里つむぎ出演。FALENOの2026-12-17発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1fns00278/1fns00278pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1fns00278",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1fns00278&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "ハイビジョン",
+        "単体作品",
+        "痴女",
+        "美乳",
+        "パンスト・タイツ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1fns00277",
+      "displayTitle": "「どうしたん？チンチンみてほしいん？」キツめ関西弁巨乳ギャルと、リアル同棲性活。 つばさ舞",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1072395"
+      ],
+      "releaseDate": "2026-12-17",
+      "duration": "120分",
+      "productCode": "1fns00277",
+      "contentId": "1fns00277",
+      "maker": "FALENO",
+      "makerId": "40488",
+      "label": "FALENO star",
+      "labelId": "9214",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "主観チャンネル",
+          "id": "121657"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1fns00277/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "3980",
+              "list_price": "3980"
+            },
+            {
+              "type": "hd",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fns00277",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "つばさ舞出演。FALENOの2026-12-17発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1fns00277/1fns00277pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1fns00277",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1fns00277&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "単体作品",
+        "ハイビジョン",
+        "アクメ・オーガズム",
+        "痴女",
+        "ギャル",
+        "巨乳",
+        "主観"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1fns00259",
+      "displayTitle": "使い捨てないタイプのオナホ 美咲そのか",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1094541"
+      ],
+      "releaseDate": "2026-12-17",
+      "duration": "170分",
+      "productCode": "1fns00259",
+      "contentId": "1fns00259",
+      "maker": "FALENO",
+      "makerId": "40488",
+      "label": "FALENO star",
+      "labelId": "9214",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "ストロベリー豆蔵",
+          "id": "118611"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259jp-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259jp-2.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1fns00259/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "2980",
+              "list_price": "2980"
+            },
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1fns00259",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "美咲そのか出演。FALENOの2026-12-17発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1fns00259/1fns00259pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1fns00259",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1fns00259&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "単体作品",
+        "M女",
+        "パイズリ",
+        "中出し",
+        "巨乳"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-vrkm01970",
+      "displayTitle": "【VR】天井特化アングルVR ～終電がなくなったバイトの同僚と僕の部屋で1泊→流れックス～ 藍瀬ミナ～",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1090262"
+      ],
+      "releaseDate": "2026-12-16",
+      "duration": "91分",
+      "productCode": "vrkm01970",
+      "contentId": "vrkm01970",
+      "maker": "ケイ・エム・プロデュース",
+      "makerId": "40071",
+      "label": "KMPVR",
+      "labelId": "25637",
+      "series": [
+        {
+          "name": "天井特化アングル",
+          "id": "233244"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "宮迫メンバー",
+          "id": "116932"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970-12.jpg"
+      ],
+      "sampleMovieUrl": "",
+      "prices": {
+        "price": "998~",
+        "list_price": "998~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "8k",
+              "price": "1780",
+              "list_price": "1780"
+            },
+            {
+              "type": "hd",
+              "price": "1304",
+              "list_price": "1304"
+            },
+            {
+              "type": "download",
+              "price": "998",
+              "list_price": "998"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "vr",
+      "format": "VR動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=vrkm01970",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "藍瀬ミナ出演。ケイ・エム・プロデュースの2026-12-16発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/vrkm01970/vrkm01970pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "vrkm01970",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dvrkm01970&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイクオリティVR",
+        "8KVR",
+        "単体作品",
+        "VR専用",
+        "独占配信",
+        "中出し",
+        "騎乗位",
+        "美乳",
+        "主観"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-5433ktg00002",
+      "displayTitle": "キラメキTeen’s Girl 水井真希～TーBack～",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-28271"
+      ],
+      "releaseDate": "2026-12-16",
+      "duration": "151分",
+      "productCode": "5433ktg00002",
+      "contentId": "5433ktg00002",
+      "maker": "スパークビジョン",
+      "makerId": "60263",
+      "label": "キラメキTG",
+      "labelId": "2068608",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=5433ktg00002/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2480~",
+        "list_price": "2480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "iosdl",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "androiddl",
+              "price": "2480",
+              "list_price": "2480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=5433ktg00002",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "水井真希出演。スパークビジョンの2026-12-16発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/5433ktg00002/5433ktg00002pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "5433ktg00002",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D5433ktg00002&af_id=shu1129-990&ch=api",
+      "genres": [
+        "イメージビデオ",
+        "単体作品",
+        "着エロ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1ienfe47402",
+      "displayTitle": "新人エステティシャンの裏オプション マンツーマンによる丁寧ケアー 春乃るる【極めて薄毛】",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1104678"
+      ],
+      "releaseDate": "2026-12-16",
+      "duration": "46分",
+      "productCode": "1ienfe47402",
+      "contentId": "1ienfe47402",
+      "maker": "アイエナエステ",
+      "makerId": "313180",
+      "label": "IENFE",
+      "labelId": "2067558",
+      "series": [],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1ienfe47402/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "490~",
+        "list_price": "490~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "hd",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "download",
+              "price": "1280",
+              "list_price": "1280"
+            },
+            {
+              "type": "stream",
+              "price": "490",
+              "list_price": "490"
+            },
+            {
+              "type": "iosdl",
+              "price": "1280",
+              "list_price": "1280"
+            },
+            {
+              "type": "androiddl",
+              "price": "1280",
+              "list_price": "1280"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "5.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1ienfe47402",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "春乃るる出演。アイエナエステの2026-12-16発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1ienfe47402/1ienfe47402pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1ienfe47402",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1ienfe47402&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "単体作品",
+        "ハイビジョン",
+        "中出し",
+        "キャバ嬢・風俗嬢",
+        "エステ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1ienfe47401",
+      "displayTitle": "常に乳首いじりメンズエステ 逢沢みゆ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1088602"
+      ],
+      "releaseDate": "2026-12-16",
+      "duration": "50分",
+      "productCode": "1ienfe47401",
+      "contentId": "1ienfe47401",
+      "maker": "アイエナエステ",
+      "makerId": "313180",
+      "label": "IENFE",
+      "labelId": "2067558",
+      "series": [
+        {
+          "name": "メンズエステ（アイエナエステ）",
+          "id": "4606141"
+        }
+      ],
+      "authors": [],
+      "directors": [],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1ienfe47401/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "490~",
+        "list_price": "490~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "hd",
+              "price": "1480",
+              "list_price": "1480"
+            },
+            {
+              "type": "download",
+              "price": "1280",
+              "list_price": "1280"
+            },
+            {
+              "type": "stream",
+              "price": "490",
+              "list_price": "490"
+            },
+            {
+              "type": "iosdl",
+              "price": "1280",
+              "list_price": "1280"
+            },
+            {
+              "type": "androiddl",
+              "price": "1280",
+              "list_price": "1280"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1ienfe47401",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "逢沢みゆ出演。アイエナエステの2026-12-16発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1ienfe47401/1ienfe47401pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1ienfe47401",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1ienfe47401&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "単体作品",
+        "ハイビジョン",
+        "中出し",
+        "キャバ嬢・風俗嬢",
+        "エステ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1akdl00376",
+      "displayTitle": "literary travel 日本の文豪を知る 精子好きのわたしとワキフェチの彼と接吻旅行 音羽美鈴",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1088058"
+      ],
+      "releaseDate": "2026-12-16",
+      "duration": "122分",
+      "productCode": "1akdl00376",
+      "contentId": "1akdl00376",
+      "maker": "アキノリ",
+      "makerId": "45289",
+      "label": "AKNR",
+      "labelId": "5229",
+      "series": [
+        {
+          "name": "ごっくん旅行",
+          "id": "4606142"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "ワキノリ",
+          "id": "121702"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1akdl00376/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "2180~",
+        "list_price": "2180~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "4k",
+              "price": "3480",
+              "list_price": "3480"
+            },
+            {
+              "type": "hd",
+              "price": "2700",
+              "list_price": "2700"
+            },
+            {
+              "type": "download",
+              "price": "2180",
+              "list_price": "2180"
+            },
+            {
+              "type": "iosdl",
+              "price": "2180",
+              "list_price": "2180"
+            },
+            {
+              "type": "androiddl",
+              "price": "2180",
+              "list_price": "2180"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1akdl00376",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "音羽美鈴出演。アキノリの2026-12-16発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1akdl00376/1akdl00376pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1akdl00376",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1akdl00376&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "単体作品",
+        "ハイビジョン",
+        "その他フェチ",
+        "キス・接吻",
+        "ごっくん"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00067",
+      "displayTitle": "美しき勇者もーれつ仮面 種付けコロシアム 目黒ひな実",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1077136"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "97分",
+      "productCode": "h_173spsc00067",
+      "contentId": "h_173spsc00067",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [
+        {
+          "name": "美しき勇者 もーれつ仮面",
+          "id": "215077"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "坂田徹",
+          "id": "109404"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc67/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "1.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00067",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "目黒ひな実出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00067/h_173spsc00067pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00067",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00067&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00066",
+      "displayTitle": "ヒロイン陥落 アクセルガール 上坂めい",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1073338"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "109分",
+      "productCode": "h_173spsc00066",
+      "contentId": "h_173spsc00066",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [
+        {
+          "name": "ヒロイン陵●",
+          "id": "8372"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "坂田徹",
+          "id": "109404"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc66/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 1,
+        "average": "1.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00066",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "上坂めい出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00066/h_173spsc00066pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00066",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00066&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00065",
+      "displayTitle": "タイツクライシス2 ～素晴らしき哉、タイツ！～ 深月めい",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1070843"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "109分",
+      "productCode": "h_173spsc00065",
+      "contentId": "h_173spsc00065",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [
+        {
+          "name": "タイツクライシス",
+          "id": "4587657"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "壬生乃",
+          "id": "118394"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc65/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 2,
+        "average": "2.50"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00065",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "深月めい出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00065/h_173spsc00065pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00065",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00065&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00064",
+      "displayTitle": "ニューインスペクター エピソード1 美澄玲衣",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1079121"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "97分",
+      "productCode": "h_173spsc00064",
+      "contentId": "h_173spsc00064",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [
+        {
+          "name": "ニューインスペクター",
+          "id": "4588859"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "特異点心",
+          "id": "118868"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc64/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 2,
+        "average": "3.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00064",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "美澄玲衣出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00064/h_173spsc00064pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00064",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00064&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00063",
+      "displayTitle": "レディーウェンリス 令嬢ヒロイン快楽堕ち 岬さくら",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1063728"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "83分",
+      "productCode": "h_173spsc00063",
+      "contentId": "h_173spsc00063",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "もなか",
+          "id": "120740"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc63/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 3,
+        "average": "3.67"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00063",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "岬さくら出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00063/h_173spsc00063pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00063",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00063&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00060",
+      "displayTitle": "スーパーレディー 狙われたS 軟体種付け地獄 前乃菜々",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1062051"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "114分",
+      "productCode": "h_173spsc00060",
+      "contentId": "h_173spsc00060",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [
+        {
+          "name": "スーパーレディー",
+          "id": "210022"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "羹灼",
+          "id": "101897"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc60/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {},
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00060",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "前乃菜々出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00060/h_173spsc00060pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00060",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00060&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00050",
+      "displayTitle": "戦隊ピンク変身解除 鮮光戦隊サイリュウジャー サイリュウピンク 美咲音",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1088706"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "95分",
+      "productCode": "h_173spsc00050",
+      "contentId": "h_173spsc00050",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "宇那月、",
+          "id": "103099"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc50/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 2,
+        "average": "3.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00050",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "美咲音出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00050/h_173spsc00050pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00050",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00050&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173spsc00046",
+      "displayTitle": "美処女仮面オーロランヌ 天美めあ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1090689"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "111分",
+      "productCode": "h_173spsc00046",
+      "contentId": "h_173spsc00046",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "宇那月、",
+          "id": "103099"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173spsc46/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 2,
+        "average": "3.00"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173spsc00046",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "天美めあ出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173spsc00046/h_173spsc00046pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173spsc00046",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173spsc00046&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h173gigp00052",
+      "displayTitle": "【G1】SP SUNANGEL ～策略された弱体化！淫蕩する肉体と正義の心～ 三田サクラ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1073267"
+      ],
+      "releaseDate": "2026-12-15",
+      "duration": "111分",
+      "productCode": "h_173gigp00052",
+      "contentId": "h_173gigp00052",
+      "maker": "GIGA",
+      "makerId": "45338",
+      "label": "----",
+      "labelId": "99999",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "陣寺甚多",
+          "id": "109406"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_173gigp52/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "3300~",
+        "list_price": "3300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "download",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "iosdl",
+              "price": "3300",
+              "list_price": "3300"
+            },
+            {
+              "type": "androiddl",
+              "price": "3300",
+              "list_price": "3300"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 2,
+        "average": "1.50"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_173gigp00052",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "三田サクラ出演。GIGAの2026-12-15発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_173gigp00052/h_173gigp00052pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_173gigp00052",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_173gigp00052&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "女戦士"
       ],
       "dataSource": "DMM Webサービス 商品情報API"
     }

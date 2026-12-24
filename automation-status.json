@@ -1,35 +1,41 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-24T11:31:36.248222+00:00",
+  "updatedAt": "2026-12-24T11:37:17.012903+00:00",
   "run": {
-    "id": "51575552449",
-    "number": "61",
+    "id": "51576400398",
+    "number": "62",
     "startedAt": "",
-    "commit": "2ab10080363b83ba84eced0d05d13b2351a091ce",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51575552449"
+    "commit": "a289375a4541f2e0b4c16f1bd6ec7b2602ad00b4",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51576400398"
   },
   "catalog": {
-    "version": "6.3.42",
+    "version": "6.3.43",
     "updatedAt": "2026-12-24",
-    "works": 177,
-    "performers": 141
+    "works": 197,
+    "performers": 159
   },
   "scan": {
     "apiTotalCount": 5000,
     "fetched": 5000,
     "actressDiscoveryFetched": 3,
     "actressDiscoveryProfiles": 3,
-    "makerDiscoveryFetched": 222,
-    "makerDiscoveryProfiles": 8,
-    "seriesDiscoveryFetched": 24,
-    "seriesDiscoveryProfiles": 8,
-    "genreDiscoveryFetched": 600,
-    "genreDiscoveryProfiles": 6,
-    "combinedRowsReviewed": 5849,
-    "newCandidates": 5403,
-    "vrCandidates": 377,
-    "skippedExistingOrIncomplete": 446
+    "makerDiscoveryFetched": 242,
+    "makerDiscoveryProfiles": 20,
+    "makerDiscoveryAttempted": 20,
+    "makerDiscoveryErrors": 0,
+    "seriesDiscoveryFetched": 109,
+    "seriesDiscoveryProfiles": 20,
+    "seriesDiscoveryAttempted": 20,
+    "seriesDiscoveryErrors": 0,
+    "genreDiscoveryFetched": 1407,
+    "genreDiscoveryProfiles": 16,
+    "genreDiscoveryAttempted": 20,
+    "genreDiscoveryErrors": 0,
+    "combinedRowsReviewed": 6761,
+    "newCandidates": 5843,
+    "vrCandidates": 403,
+    "skippedExistingOrIncomplete": 918
   },
   "review": {
     "priorityBatch": {
@@ -37,12 +43,12 @@
       "vr": 15,
       "total": 35
     },
-    "candidatePoolAfterConservativeScreen": 982
+    "candidatePoolAfterConservativeScreen": 1096
   },
   "publication": {
-    "eligibleAfterStrictChecks": 680,
+    "eligibleAfterStrictChecks": 793,
     "publishedThisRun": 20,
-    "newPerformersThisRun": 16
+    "newPerformersThisRun": 18
   },
   "note": "この表示は正常終了した最新の自動処理記録です。候補数は公開数ではなく、公開は厳格な条件を通過した作品に限られます。"
 }
