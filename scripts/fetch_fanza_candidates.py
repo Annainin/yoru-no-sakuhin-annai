@@ -230,7 +230,7 @@ def main():
             if rows:
                 print(f"{dimension.title()} search sample fields: {','.join(sorted(rows[0].keys()))}")
             # Use indexed array syntax for article/article_id filters.
-            for entity in rows[:8]:
+            for entity in rows[:20]:
                 entity_id = str(entity.get("id") or entity.get(dimension + "_id") or "").strip()
                 if not entity_id:
                     continue
