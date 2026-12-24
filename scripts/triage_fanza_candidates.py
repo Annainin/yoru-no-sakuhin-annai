@@ -39,7 +39,7 @@ def code_keys(value):
 
 def collect_reviewed_codes(value, found):
     if isinstance(value, dict):
-        for key in ("productCode", "manufacturerProductCode", "apiProductCode", "contentId"):
+        for key in ("productCode", "manufacturerProductCode", "apiProductCode", "contentId", "imageContentId", "officialProductCode"):
             if value.get(key):
                 found.update(code_keys(value.get(key)))
         for child in value.values():
