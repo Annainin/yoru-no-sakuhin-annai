@@ -1,7 +1,7 @@
 {
-  "version": "6.3.26",
+  "version": "6.3.27",
   "updatedAt": "2026-12-24",
-  "description": "Ver.6.3.26。OPPAI公式個別商品ページで確認した通常作品PPPE436を追加。掲載作品41件、出演者22名。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
+  "description": "Ver.6.3.27。MOODYZ公式個別商品ページで確認したMNGS079（彩月七緒）を追加。掲載作品42件、出演者23名。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -325,6 +325,20 @@
       "verificationSources": [
         "https://oppai-av.com/actress/detail/848271",
         "https://oppai-av.com/works/detail/PPPE436"
+      ]
+    },
+    {
+      "id": "satsuki-nao",
+      "name": "彩月七緒",
+      "sourceUrl": "https://moodyz.com/actress/detail/867863",
+      "sourceLabel": "MOODYZ公式出演者ページ",
+      "sourceType": "manufacturer_profile",
+      "catalogStatus": "has_verified_works",
+      "note": "MOODYZ公式出演者プロフィールとMNGS079の公式個別商品ページで氏名を確認。掲載作品はメーカー公式個別商品ページで主要項目を照合済みです。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://moodyz.com/actress/detail/867863",
+        "https://moodyz.com/works/detail/MNGS079"
       ]
     }
   ],
@@ -1566,6 +1580,38 @@
       "imageContentId": "pppe00436",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dpppe00436&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-mngs00079",
+      "displayTitle": "撮影会を舞台にした彩月七緒出演作品",
+      "officialTitle": "メモリアルヌードモデルの代役になったボクのビンビンに膨らんでいるチ●ポに目をつけて 愛液ダラダラ滴っている巨乳お姉さんが5分休憩の度に何度も何度もヌキ鎮めてきます…",
+      "titleKind": "editorial_short_title",
+      "performerIds": [
+        "satsuki-nao"
+      ],
+      "releaseDate": "2026-11-03",
+      "duration": "160分",
+      "durationMinutes": 160,
+      "productCode": "MNGS079",
+      "maker": "MOODYZ",
+      "label": "MOODYZ ニュージーニアス",
+      "workType": "standard",
+      "format": "ダウンロード＋ストリーミング",
+      "sourceUrl": "https://moodyz.com/works/detail/MNGS079",
+      "sourceLabel": "MOODYZ公式個別商品ページ",
+      "verificationStatus": "official_maker_product_page",
+      "verificationNote": "MOODYZ公式個別商品ページで正式タイトル、出演者、発売日、DVD品番、収録時間、レーベルを照合。公式出演者プロフィールの作品一覧にも掲載を確認し、18歳以上の共通注記を確認。紹介文は撮影会を題材にした誘惑・不倫のフィクションとして記載され、性的強制を示す明示的な記述は確認されなかったため、編集方針に照らして掲載対象と判断。FANZA APIのアフィリエイトURLは動画配信商品に対応するため、形式はダウンロード＋ストリーミングのみ。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "彩月七緒出演のMOODYZ作品。撮影会を舞台にしたフィクション作品で、メーカー公式ページにて発売日・品番・収録時間・レーベルを確認しています。",
+      "verificationSources": [
+        "https://moodyz.com/works/detail/MNGS079",
+        "https://moodyz.com/actress/detail/867863"
+      ],
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/mngs00079/mngs00079pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "mngs00079",
+      "imageSize": "large",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmngs00079&af_id=shu1129-990&ch=api"
     }
   ]
 }
