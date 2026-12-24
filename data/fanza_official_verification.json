@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-24T05:14:55.948Z",
   "description": "Manufacturer-page checks for FANZA API review candidates. Records here do not by themselves authorize public publication; media-format and final editorial checks remain separate.",
   "records": [
     {
@@ -303,6 +303,30 @@
       "formatNote": "MOODYZ公式個別商品ページでDVD品番MIDA740・発売日2026-08-04・収録120分・レーベルMOODYZ DIVAを確認。公式ページにはFANZAの「動画を購入 ダウンロード+ストリーミング」導線があり、API候補のvideoa商品と形式が一致。API候補日2026-07-31とは異なるため公式DVD発売日を採用。作品紹介文に年齢・学校の曖昧さ、非同意・犯罪を示す記述は確認されず、公式共通注記で出演女優18歳以上を確認。",
       "publicationStatus": "verified_pending_draft",
       "publishable": true
+    },
+    {
+      "productCode": "1silk02011",
+      "apiProductCode": "1silk02011",
+      "maker": "SILK LABO",
+      "officialTitle": "スキンシップ・レッスン",
+      "performer": "東雲怜弥（SILK LABO公式出演者ページ）",
+      "apiPerformer": "豊岡さつき",
+      "verificationStatus": "official_source_conflict",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://www.silklabo.com/product_list/",
+      "performerUrl": "https://www.silklabo.com/product_actor/actor_6784/",
+      "verifiedFields": [
+        "公式商品一覧に作品名掲載",
+        "公式出演者ページに東雲怜弥の出演作品として掲載"
+      ],
+      "remainingChecks": [
+        "公式個別商品ページ",
+        "メーカー品番とAPI productCodeの対応",
+        "API出演者情報との不一致解消",
+        "発売日・収録時間・配信形式の照合"
+      ],
+      "publicationHoldReason": "DMM API候補では出演者が「豊岡さつき」と記録されているが、SILK LABO公式の商品一覧は「スキンシップ・レッスン」を掲載し、公式出演者ページは東雲怜弥の出演作品として掲載。出演者情報が一致しないため、API候補と公式作品の同一性・品番対応を確認できない。公式個別商品ページと正確な品番も未確認。第三者サイトの情報は採用せず公開保留。",
+      "publishable": false
     }
   ]
 }
