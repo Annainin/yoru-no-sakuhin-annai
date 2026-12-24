@@ -1,9 +1,21 @@
 import unittest
+import os
 
 from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible
 
+# Importing the format checker for pure matching tests must not need live API credentials.
+os.environ.setdefault("DMM_API_ID", "test")
+os.environ.setdefault("DMM_AFFILIATE_ID", "test")
+from scripts.check_fanza_candidate_formats import code_keys as format_code_keys
+
 
 class PublicationDraftTests(unittest.TestCase):
+    def test_format_lookup_matches_zero_padded_manufacturer_code(self):
+        candidate_keys = format_code_keys("mngs00079") | format_code_keys("MNGS079")
+        dvd_keys = format_code_keys("MNGS079") | format_code_keys("mngs00079")
+        self.assertTrue(candidate_keys.intersection(dvd_keys))
+        self.assertIn("mngs79", candidate_keys)
+
     def test_zero_padded_api_code_matches_official_code(self):
         self.assertIn("pred890", code_keys("pred00890"))
         self.assertIn("pred890", code_keys("PRED890"))
