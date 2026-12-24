@@ -278,6 +278,16 @@ def main():
         error(f"catalog.description does not disclose {expected_work_label}")
     if expected_performer_label not in description:
         error(f"catalog.description does not disclose {expected_performer_label}")
+
+    # The homepage keeps the live published-work counter while remaining a navigation hub.
+    index_path = ROOT / "index.html"
+    if index_path.is_file():
+        index_html = index_path.read_text(encoding="utf-8")
+        match = re.search(r'<strong id="statWorks">\s*(\d+)\s*</strong>', index_html)
+        if not match:
+            error("index.html missing numeric counter statWorks")
+        elif int(match.group(1)) != len(works):
+            error(f"index.html work counter is {match.group(1)}; catalog has {len(works)}")
     # The public dashboard is generated after catalog validation in the workflow.
     status_path = ROOT / "automation-status.json"
     if status_path.is_file():
