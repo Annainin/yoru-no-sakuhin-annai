@@ -8,9 +8,23 @@ from scripts.triage_fanza_candidates import find_verified_record, collect_review
 os.environ.setdefault("DMM_API_ID", "test")
 os.environ.setdefault("DMM_AFFILIATE_ID", "test")
 from scripts.check_fanza_candidate_formats import code_keys as format_code_keys
+from scripts.fetch_fanza_candidates import code_keys as candidate_code_keys, collect_catalog_codes
 
 
 class PublicationDraftTests(unittest.TestCase):
+    def test_candidate_code_normalization_handles_zero_padding_and_hyphens(self):
+        self.assertIn("mngs79", candidate_code_keys("MNGS-00079"))
+        self.assertIn("mngs79", candidate_code_keys("mngs00079"))
+
+    def test_catalog_exclusion_uses_product_content_and_image_codes(self):
+        catalog = {"works": [{
+            "productCode": "MNGS079",
+            "imageContentId": "mngs00079",
+        }]}
+        existing = collect_catalog_codes(catalog)
+        self.assertTrue(candidate_code_keys("mngs00079").intersection(existing))
+        self.assertTrue(candidate_code_keys("MNGS079").intersection(existing))
+
     def test_format_lookup_matches_zero_padded_manufacturer_code(self):
         candidate_keys = format_code_keys("mngs00079")
         dvd_keys = format_code_keys("MNGS079")
