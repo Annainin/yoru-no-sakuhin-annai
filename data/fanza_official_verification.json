@@ -381,6 +381,37 @@
       "formatNote": "IDEAPOCKET公式個別商品ページで正式タイトル、出演者・長浜みつり、DVD品番IPZZ810、公式発売日2026-05-12、収録時間120分、単体作品、FANZAダウンロード＋ストリーミング購入導線を確認。公式出演者プロフィールでも長浜みつりを確認。作品紹介は大学生設定だが、未成年を示す記述はなく、公式共通注記で出演女優18歳以上を確認。API候補コードipzz00810は公式品番IPZZ810とゼロ埋め差を除いて一致。API候補の発売日2026-05-08は採用せず、公式DVD発売日を採用。公開対象形式はアフィリエイトリンクと一致するダウンロード＋ストリーミングのみとし、DVDリンクは別導線のため掲載しない。",
       "publicationStatus": "verified_pending_draft",
       "publishable": true
+    },
+    {
+      "productCode": "ipzz00871",
+      "apiProductCode": "ipzz00871",
+      "manufacturerProductCode": "IPZZ871",
+      "maker": "アイデアポケット",
+      "officialTitle": "老舗旅館の再建の鍵としてセックスレスのカップル客に女将自ら生ハメ性奉仕する1日1組限定ピンクプランが大当たりで手腕発揮！",
+      "performer": "桜空もも",
+      "releaseDate": "2026-08-11",
+      "duration": "120分",
+      "label": "ティッシュ",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://ideapocket.com/works/detail/IPZZ871",
+      "performerUrl": "https://ideapocket.com/actress/detail/72858",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "公式出演者プロフィール",
+        "発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "単体作品区分",
+        "18歳以上の共通注記",
+        "FANZA動画購入導線"
+      ],
+      "remainingChecks": [],
+      "formatNote": "IDEAPOCKET公式個別商品ページで正式タイトル、出演者・桜空もも、DVD品番IPZZ871、公式発売日2026-08-11、収録時間120分、レーベル「ティッシュ」、単体作品区分、FANZA動画購入導線を確認。公式出演者プロフィールも確認。公式共通注記で出演女優18歳以上を確認。API候補ipzz00871とメーカー品番IPZZ871はゼロ埋め差を除き一致。API候補発売日2026-08-07ではなく公式発売日を採用。FANZAアフィリエイトURLは配信作品ページへの導線で、DVDリンクとは分離して扱う。公開形式はダウンロード＋ストリーミングのみを対象とし、DVD形式を誤って同一リンクで表示しない。",
+      "publicationStatus": "verified_pending_draft",
+      "publishable": true
     }
   ]
 }
