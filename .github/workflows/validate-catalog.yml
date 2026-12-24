@@ -11,6 +11,8 @@ on:
       - 'performer-*.html'
       - 'work-*.html'
       - 'scripts/validate_catalog.py'
+      - 'scripts/fetch_fanza_candidates.py'
+      - 'scripts/check_fanza_candidate_formats.py'
       - 'scripts/triage_fanza_candidates.py'
       - 'scripts/test_triage_fanza_candidates.py'
       - 'scripts/prepare_fanza_publication_drafts.py'
@@ -24,6 +26,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Compile candidate automation scripts
+        run: python3 -m py_compile scripts/fetch_fanza_candidates.py scripts/triage_fanza_candidates.py scripts/check_fanza_candidate_formats.py scripts/prepare_fanza_publication_drafts.py
       - name: Test conservative candidate screening rules
         run: python3 -m unittest scripts/test_triage_fanza_candidates.py -v
       - name: Test safe publication draft preparation
