@@ -8,6 +8,7 @@ on:
       - 'data/fanza_review_queue.json'
       - 'data/fanza_official_verification.json'
       - 'scripts/triage_fanza_candidates.py'
+      - 'scripts/test_triage_fanza_candidates.py'
       - '.github/workflows/refresh-fanza-review-queue.yml'
 permissions:
   contents: write
@@ -17,13 +18,29 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Build latest review-only priority queue
-        run: python3 scripts/triage_fanza_candidates.py
-      - name: Commit refreshed priority queue
+      - name: Synchronize with latest main
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/fanza_priority_review.json
-          git diff --cached --quiet && echo "Priority queue is already current" && exit 0
-          git commit -m "Refresh FANZA review priorities after editorial checks"
-          git push
+          git fetch origin main
+          git reset --hard origin/main
+      - name: Test conservative candidate screening
+        run: python3 -m unittest scripts/test_triage_fanza_candidates.py -v
+      - name: Build and safely commit latest review-only priority queue
+        run: |
+          set -e
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/triage_fanza_candidates.py
+            git add data/fanza_priority_review.json
+            if git diff --cached --quiet; then
+              echo "Priority queue is already current"
+              exit 0
+            fi
+            git commit -m "Refresh FANZA review priorities after editorial checks"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced with another update; retrying from latest main ($attempt/3)"
+          done
+          echo "Could not push refreshed priority queue after 3 attempts"
+          exit 1
