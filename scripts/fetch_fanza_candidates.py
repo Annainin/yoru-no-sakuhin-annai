@@ -8,7 +8,10 @@ AFFILIATE_ID = os.environ.get("DMM_AFFILIATE_ID", "")
 API_URL = "https://api.dmm.com/affiliate/v3/ItemList"
 OUT = Path("data/fanza_candidates.json")
 HITS_PER_REQUEST = 100
-SCAN_LIMIT = 1000
+# DMM/FANZA ItemList API exposes up to offset 50,000 per query.
+# Fetch the full available range reported by total_count instead of an arbitrary 1,000-item cap.
+API_MAX_OFFSET = 50000
+REQUEST_DELAY_SECONDS = 0.25
 
 def fetch(offset):
     params = {
@@ -74,12 +77,31 @@ def main():
     # Do not repeatedly fetch works already published, held, or awaiting manual review.
     existing = collect_known_codes(catalog, review_queue, verification)
     all_items, api_total = [], None
-    for offset in range(1, SCAN_LIMIT + 1, HITS_PER_REQUEST):
+    # Fetch the first page to learn the API's available result count.
+    first_payload = fetch(1)
+    first_result = first_payload.get("result", {})
+    api_total = first_result.get("total_count")
+    try:
+        available_count = max(0, int(api_total))
+    except (TypeError, ValueError):
+        available_count = API_MAX_OFFSET
+    scan_target = min(available_count, API_MAX_OFFSET)
+    first_items = first_result.get("items", [])
+    all_items.extend(first_items)
+
+    # Continue through every page exposed by the API (up to its documented
+    # 50,000-offset ceiling). Stop early if the API returns an empty page.
+    offset = 1 + len(first_items)
+    while offset <= scan_target and first_items:
+        time.sleep(REQUEST_DELAY_SECONDS)
         payload = fetch(offset)
         result = payload.get("result", {})
-        api_total = result.get("total_count", api_total)
-        all_items.extend(result.get("items", []))
-        time.sleep(0.25)
+        page_items = result.get("items", [])
+        if not page_items:
+            break
+        all_items.extend(page_items)
+        first_items = page_items
+        offset += len(page_items)
 
     candidates, skipped, seen = [], 0, set()
     for item in all_items:
@@ -128,7 +150,8 @@ def main():
         "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "source": "FANZA digital/videoa",
         "sortOrder": "date",
-        "scanLimit": SCAN_LIMIT,
+        "scanLimit": scan_target,
+        "apiMaxOffset": API_MAX_OFFSET,
         "requestedPerPage": HITS_PER_REQUEST,
         "apiTotalCount": api_total,
         "fetched": len(all_items),
@@ -139,7 +162,7 @@ def main():
         "skippedExistingOrIncomplete": skipped,
         "candidates": candidates
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Scanned {len(all_items)} API items; {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
+    print(f"Scanned {len(all_items)} of {api_total} API items (available range capped only by API offset ceiling {API_MAX_OFFSET}); {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
     print(f"Candidate release-date range: {release_dates[0] if release_dates else 'n/a'} to {release_dates[-1] if release_dates else 'n/a'}.")
     print("Saved review-only candidates to data/fanza_candidates.json. Live catalog was NOT changed.")
 
