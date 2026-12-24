@@ -5,6 +5,7 @@ on:
     branches:
       - main
     paths:
+      - "scripts/fetch_fanza_candidates.py"
       - "scripts/publish_fanza_api_catalog.py"
       - "scripts/validate_catalog.py"
       - ".github/workflows/fetch-fanza-candidates.yml"
@@ -21,7 +22,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Fetch up to 1,000 FANZA video candidates
+      - name: Fetch all available FANZA video candidates (API range up to 50,000)
         env:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
