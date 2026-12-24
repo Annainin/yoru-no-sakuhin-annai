@@ -7,6 +7,8 @@ on:
       - main
     paths:
       - "scripts/prepare_fanza_publication_drafts.py"
+      - "scripts/prepare_fanza_api_drafts.py"
+      - "data/fanza_candidates.json"
       - "scripts/test_prepare_fanza_publication_drafts.py"
       - "scripts/validate_catalog.py"
       - "data/fanza_review_queue.json"
@@ -37,10 +39,13 @@ jobs:
       - name: Prepare review-only publication drafts
         run: python3 scripts/prepare_fanza_publication_drafts.py
 
+      - name: Prepare API-first drafts without manufacturer-page gate
+        run: python3 scripts/prepare_fanza_api_drafts.py
+
       - name: Upload draft file for human review
         uses: actions/upload-artifact@v4
         with:
           name: fanza-publication-drafts
-          path: data/fanza_publication_drafts.json
+          path: |\n            data/fanza_publication_drafts.json\n            data/fanza_api_publication_drafts.json
           if-no-files-found: error
           retention-days: 14
