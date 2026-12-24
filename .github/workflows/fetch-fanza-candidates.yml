@@ -23,10 +23,14 @@ jobs:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: python3 scripts/check_fanza_candidate_formats.py
-      - name: Commit review files
+      - name: Publish up to five eligible API records
+        run: python3 scripts/publish_fanza_api_catalog.py
+      - name: Validate generated catalog and pages
+        run: python3 scripts/validate_catalog.py
+      - name: Commit review files and generated catalog pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/fanza_candidates.json data/fanza_priority_review.json data/fanza_official_verification.json data/fanza_candidate_formats.json
+          git add data/fanza_candidates.json data/fanza_priority_review.json data/fanza_official_verification.json data/fanza_candidate_formats.json catalog.json sitemap.html sitemap.xml index.html editorial-policy.html work-*.html performer-*.html
           git commit -m "Fetch FANZA candidate batch for review" || echo "No changes to commit"
           git push
