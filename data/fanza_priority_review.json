@@ -1,9 +1,9 @@
 {
-  "createdAt": "2026-12-24T07:35:44.675269+00:00",
+  "createdAt": "2026-12-24T07:45:00.011963+00:00",
   "sourceFile": "data/fanza_candidates.json",
   "source": "FANZA digital/videoa API candidate batch",
-  "scanned": 1000,
-  "candidatePoolAfterConservativeScreen": 209,
+  "scanned": 4997,
+  "candidatePoolAfterConservativeScreen": 987,
   "alreadyReviewedExcluded": 0,
   "reviewedCodeKeyCount": 76,
   "priorityBatch": {
@@ -11,13 +11,13 @@
     "vr": 15,
     "total": 35
   },
-  "notSelectedFromCandidatePool": 174,
+  "notSelectedFromCandidatePool": 952,
   "holdReasonCountsOverlap": {
-    "coercion_or_criminal_theme": 336,
-    "compilation_or_collection": 155,
-    "age_or_school_ambiguity": 269,
-    "family_relationship_ambiguity": 90,
-    "scatological_or_excretion_theme": 55
+    "coercion_or_criminal_theme": 1667,
+    "compilation_or_collection": 585,
+    "age_or_school_ambiguity": 1482,
+    "family_relationship_ambiguity": 377,
+    "scatological_or_excretion_theme": 216
   },
   "selectionRules": [
     "出演者情報が1名だけ取得できている",

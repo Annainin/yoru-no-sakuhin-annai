@@ -1,7 +1,7 @@
 {
-  "version": "6.3.27",
+  "version": "6.3.28",
   "updatedAt": "2026-12-24",
-  "description": "Ver.6.3.27。MOODYZ公式個別商品ページで確認したMNGS079（彩月七緒）を追加。掲載作品42件、出演者23名。通常作品・VR作品を区分し、掲載基準に適合した作品のみ公開。",
+  "description": "FANZA API連携による自動更新。掲載作品47件、出演者28名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -339,6 +339,71 @@
       "verificationSources": [
         "https://moodyz.com/actress/detail/867863",
         "https://moodyz.com/works/detail/MNGS079"
+      ]
+    },
+    {
+      "id": "fanza-1082938",
+      "name": "ルナ・コラソン",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1588plby00070",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1588plby00070"
+      ]
+    },
+    {
+      "id": "fanza-1071601",
+      "name": "佐々木咲和",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1534grmo00376",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1534grmo00376"
+      ]
+    },
+    {
+      "id": "fanza-1030492",
+      "name": "上島美都子",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1489j99p00141",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=h_1489j99p00141"
+      ]
+    },
+    {
+      "id": "fanza-1088602",
+      "name": "逢沢みゆ",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1dnps00011",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1dnps00011"
+      ]
+    },
+    {
+      "id": "fanza-1096544",
+      "name": "釈アリス",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1cpz6900017",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+      "checkedAt": "2026-12-24",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=1cpz6900017"
       ]
     }
   ],
@@ -1612,6 +1677,195 @@
       "imageContentId": "mngs00079",
       "imageSize": "large",
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmngs00079&af_id=shu1129-990&ch=api"
+    },
+    {
+      "id": "work-h1588plby00070",
+      "displayTitle": "PLAYBOY 私にかまって～ストーリー編～ No.03",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1082938"
+      ],
+      "releaseDate": "2026-12-24",
+      "duration": "26分",
+      "productCode": "h_1588plby00070",
+      "contentId": "h_1588plby00070",
+      "maker": "PM Entertainment",
+      "label": "PLAYBOY（PM Entertainment）",
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1588plby00070",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "ルナ・コラソン出演。PM Entertainmentの2026-12-24発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1588plby00070/h_1588plby00070pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1588plby00070",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1588plby00070&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "複数話",
+        "モデル",
+        "白人女優",
+        "洋ピン・海外輸入"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1534grmo00376",
+      "displayTitle": "素人男子のリアルSEX 55 反下了さん31歳",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1071601"
+      ],
+      "releaseDate": "2026-12-24",
+      "duration": "45分",
+      "productCode": "h_1534grmo00376",
+      "contentId": "h_1534grmo00376",
+      "maker": "ムラっch",
+      "label": "ムラっch",
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1534grmo00376",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "佐々木咲和出演。ムラっchの2026-12-24発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1534grmo00376/h_1534grmo00376pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1534grmo00376",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1534grmo00376&af_id=shu1129-990&ch=api",
+      "genres": [
+        "単体作品",
+        "ハイビジョン",
+        "巨尻",
+        "ドキュメンタリー",
+        "素人",
+        "巨乳",
+        "女性向け"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-h1489j99p00141",
+      "displayTitle": "【熟女パックvol.21】上島美都子",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1030492"
+      ],
+      "releaseDate": "2026-12-24",
+      "duration": "78分",
+      "productCode": "h_1489j99p00141",
+      "contentId": "h_1489j99p00141",
+      "maker": "JUKUJO99",
+      "label": "熟女パック",
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=h_1489j99p00141",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "上島美都子出演。JUKUJO99の2026-12-24発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/h_1489j99p00141/h_1489j99p00141pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "h_1489j99p00141",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1489j99p00141&af_id=shu1129-990&ch=api",
+      "genres": [
+        "セット商品",
+        "単体作品",
+        "ハイビジョン",
+        "独占配信",
+        "中出し",
+        "騎乗位",
+        "バック",
+        "アナル",
+        "巨乳",
+        "お母さん",
+        "熟女"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1dnps00011",
+      "displayTitle": "24時間いつでも使える ぼく専用おなほ。 ～後輩編～【逢沢みゆ】",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1088602"
+      ],
+      "releaseDate": "2026-12-24",
+      "duration": "118分",
+      "productCode": "1dnps00011",
+      "contentId": "1dnps00011",
+      "maker": "どキュュュン",
+      "label": "どキュュュンPLUS",
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1dnps00011",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "逢沢みゆ出演。どキュュュンの2026-12-24発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1dnps00011/1dnps00011pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1dnps00011",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1dnps00011&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "単体作品",
+        "ハイビジョン",
+        "中出し",
+        "チアガール",
+        "美乳",
+        "スレンダー",
+        "コスプレ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-1cpz6900017",
+      "displayTitle": "異世界風俗クチコミ投稿者 釈アリス",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1096544"
+      ],
+      "releaseDate": "2026-12-24",
+      "duration": "127分",
+      "productCode": "1cpz6900017",
+      "contentId": "1cpz6900017",
+      "maker": "コスプレ坂69",
+      "label": "コスプレ坂69",
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=1cpz6900017",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+      "checkedAt": "2026-12-24",
+      "editorialSummary": "釈アリス出演。コスプレ坂69の2026-12-24発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/1cpz6900017/1cpz6900017pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "1cpz6900017",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1cpz6900017&af_id=shu1129-990&ch=api",
+      "genres": [
+        "4K",
+        "単体作品",
+        "ハイビジョン",
+        "ドラマ",
+        "キャバ嬢・風俗嬢",
+        "顔射",
+        "中出し",
+        "美乳",
+        "スレンダー",
+        "フェラ",
+        "パイパン",
+        "コスプレ"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
     }
   ]
 }
