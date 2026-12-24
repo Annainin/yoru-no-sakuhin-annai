@@ -87,6 +87,17 @@ def has_expected_canonical(html, expected_url):
         return False
     return expected_url in parser.hrefs
 
+def page_structure_errors(html, required_ids):
+    """Return missing dynamic-page hooks and whether the shared app script is absent."""
+    source = str(html or "")
+    present_ids = set(re.findall(r'\bid=["']([^"']+)["']', source))
+    errors = [f"missing required element id: {element_id}"
+              for element_id in required_ids if element_id not in present_ids]
+    if not re.search(r'<script\b[^>]*\bsrc=["'][^"']*app\.js(?:\?[^"']*)?["']',
+                     source, re.IGNORECASE):
+        errors.append("shared app.js script is missing")
+    return errors
+
 
 def error(message):
     ERRORS.append(message)
@@ -157,8 +168,13 @@ def main():
             error(f"missing performer page: {page.name}")
         else:
             expected_url = "https://annainin.github.io/yoru-no-sakuhin-annai/" + page.name
-            if not has_expected_canonical(page.read_text(encoding="utf-8"), expected_url):
+            page_html = page.read_text(encoding="utf-8")
+            if not has_expected_canonical(page_html, expected_url):
                 error(f"{page.name}: canonical URL does not match its page path")
+            for issue in page_structure_errors(
+                page_html, ("actorName", "actorSource", "actorStatus", "actorWorkCount", "actorWorks")
+            ):
+                error(f"{page.name}: {issue}")
 
     for w in works:
         wid = str(w.get("id", "")).strip()
@@ -205,8 +221,13 @@ def main():
             error(f"missing work page: {page_name}")
         else:
             expected_url = "https://annainin.github.io/yoru-no-sakuhin-annai/" + page_name
-            if not has_expected_canonical(page_path.read_text(encoding="utf-8"), expected_url):
+            page_html = page_path.read_text(encoding="utf-8")
+            if not has_expected_canonical(page_html, expected_url):
                 error(f"{page_name}: canonical URL does not match its page path")
+            for issue in page_structure_errors(
+                page_html, ("detailTitle", "detailPerformers", "detailSpecs", "detailSource", "relatedGrid")
+            ):
+                error(f"{page_name}: {issue}")
 
     # Verify the HTML sitemap points to all catalog detail pages exactly once.
     sitemap_path = ROOT / "sitemap.html"
