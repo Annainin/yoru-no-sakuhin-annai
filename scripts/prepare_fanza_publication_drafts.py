@@ -115,7 +115,12 @@ def build_drafts(queue_data, verification_data, catalog_data):
         if not all(required):
             continue
         # Never place insecure or malformed external links into a draft.
-        if not is_secure_https_url(affiliate_url) or not is_secure_https_url(image_url):
+        performer_url = verified.get("performerUrl")
+        if (
+            not is_secure_https_url(affiliate_url)
+            or not is_secure_https_url(image_url)
+            or (performer_url and not is_secure_https_url(performer_url))
+        ):
             continue
 
         drafts.append({
@@ -131,7 +136,7 @@ def build_drafts(queue_data, verification_data, catalog_data):
             "workType": verified.get("workType") or match.get("workType", "standard"),
             "format": match.get("formatCandidate", "配信"),
             "officialSourceUrl": official_url,
-            "performerSourceUrl": verified.get("performerUrl"),
+            "performerSourceUrl": performer_url,
             "imageUrl": image_url,
             "affiliateUrl": affiliate_url,
             "verifiedFields": verified.get("verifiedFields", []),
