@@ -1,7 +1,7 @@
 import unittest
 import os
 
-from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible
+from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible, is_secure_official_url
 from scripts.triage_fanza_candidates import find_verified_record, collect_reviewed_codes
 
 # Importing the format checker for pure matching tests must not need live API credentials.
@@ -98,6 +98,12 @@ class PublicationDraftTests(unittest.TestCase):
             "publishable": True, "remainingChecks": [],
         }
         self.assertFalse(is_eligible(verified))
+
+    def test_official_source_url_must_use_https(self):
+        self.assertTrue(is_secure_official_url("https://maker.example/works/123"))
+        self.assertFalse(is_secure_official_url("http://maker.example/works/123"))
+        self.assertFalse(is_secure_official_url("javascript:alert(1)"))
+        self.assertFalse(is_secure_official_url("https://user:pass@maker.example/works/123"))
 
     def test_cleared_unpublished_candidate_becomes_draft_only(self):
         queue = {"records": [{
