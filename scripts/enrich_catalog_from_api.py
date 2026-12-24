@@ -6,6 +6,7 @@ code or content_id matches are accepted; API misses are skipped without guesses.
 """
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -36,12 +37,19 @@ def api_item(work):
         payload = json.load(response)
     result = payload.get("result") or {}
     rows = result.get("items") or []
-    wanted = str(work.get("productCode") or "").replace("-", "").lower()
+    def aliases(value):
+        compact = re.sub(r"[^a-z0-9]", "", str(value or "").lower())
+        found = {compact} if compact else set()
+        match = re.fullmatch(r"([a-z]+)0*(\\d+)", compact)
+        if match:
+            found.add(match.group(1) + str(int(match.group(2))))
+        return found
+    wanted = aliases(work.get("productCode"))
     wanted_cid = str(work.get("contentId") or "").lower()
     for row in rows:
-        code = str(row.get("product_code") or "").replace("-", "").lower()
+        code = row.get("product_code") or ""
         cid = str(row.get("content_id") or "").lower()
-        if (wanted and code == wanted) or (wanted_cid and cid == wanted_cid):
+        if (wanted and wanted.intersection(aliases(code))) or (wanted_cid and cid == wanted_cid):
             return row
     return None
 
