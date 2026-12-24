@@ -14,6 +14,7 @@ on:
       - 'work-*.html'
       - 'scripts/validate_catalog.py'
       - 'scripts/test_validate_catalog_urls.py'
+      - 'scripts/test_affiliate_disclosure.py'
       - 'scripts/fetch_fanza_candidates.py'
       - 'scripts/check_fanza_candidate_formats.py'
       - 'scripts/triage_fanza_candidates.py'
@@ -37,5 +38,7 @@ jobs:
         run: python3 -m unittest scripts/test_prepare_fanza_publication_drafts.py -v
       - name: Test catalog URL validation
         run: python3 -m unittest scripts/test_validate_catalog_urls.py -v
+      - name: Test affiliate disclosure and purchase link safety
+        run: python3 -m unittest scripts/test_affiliate_disclosure.py -v
       - name: Validate catalog, detail pages and sitemaps
         run: python3 scripts/validate_catalog.py
