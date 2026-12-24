@@ -31,6 +31,18 @@ def is_safe_https_url(value):
         and (port is None or 1 <= port <= 65535)
     )
 
+def normalized_product_code_keys(value):
+    """Return exact and zero-padding-insensitive keys for a product code."""
+    compact = re.sub(r"[^a-z0-9]", "", str(value or "").lower())
+    if not compact:
+        return set()
+    keys = {compact}
+    match = re.fullmatch(r"([a-z]+)0*(\\d+)", compact)
+    if match:
+        keys.add(match.group(1) + str(int(match.group(2))))
+    return keys
+
+
 def error(message):
     ERRORS.append(message)
 
@@ -58,6 +70,17 @@ def main():
     performer_ids = [str(p.get("id", "")).strip() for p in performers]
     work_ids = [str(w.get("id", "")).strip() for w in works]
     product_codes = [str(w.get("productCode", "")).replace("-", "").strip().lower() for w in works]
+    normalized_codes = {}
+    for code in product_codes:
+        for key in normalized_product_code_keys(code):
+            normalized_codes.setdefault(key, set()).add(code)
+    normalized_duplicates = sorted(
+        ", ".join(sorted(values))
+        for values in normalized_codes.values()
+        if len(values) > 1
+    )
+    if normalized_duplicates:
+        error("product codes collide after zero-padding normalization: " + "; ".join(normalized_duplicates))
     # Trusted affiliate IDs are sourced only from manually/officially verified records.
     trusted_affiliate_ids = {
         affiliate_id
