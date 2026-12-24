@@ -50,9 +50,13 @@ class PublicationDraftTests(unittest.TestCase):
         }]
         self.assertEqual(find_verified_record(candidate, verified), verified[0])
 
-    def test_reviewed_code_collection_includes_content_id(self):
+    def test_reviewed_code_collection_includes_content_id_and_image_aliases(self):
         found = set()
-        collect_reviewed_codes({"contentId": "mngs00079"}, found)
+        collect_reviewed_codes({
+            "contentId": "mngs00079",
+            "imageContentId": "MNGS-079",
+            "officialProductCode": "MNGS079",
+        }, found)
         self.assertIn("mngs79", found)
 
 
