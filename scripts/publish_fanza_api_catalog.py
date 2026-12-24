@@ -130,6 +130,7 @@ def main():
     eligible.sort(key=lambda row: (row[0], row[1]), reverse=True)
 
     added = []
+    added_performers = []
     for release, normalized, item, keys in eligible:
         if len(added) >= MAX_PER_RUN:
             break
@@ -162,6 +163,7 @@ def main():
                 "verificationSources": [item["productUrl"]],
             }
             performers.append(performer)
+            added_performers.append(performer)
             performer_by_name[name] = performer
             (ROOT / ("performer-" + performer_id + ".html")).write_text(
                 make_performer_page(performer_template, performer_id, name), encoding="utf-8"
@@ -243,7 +245,7 @@ def main():
     extra = ['<section class="notice"><strong>新規追加ページ</strong><div class="sitemap-grid">']
     for w in added:
         extra.append(f'<a class="sitemap-item" href="{esc(w["id"])}.html"><strong>{esc(w["displayTitle"])}</strong><span>{esc(w["productCode"])} ・ {esc(w["releaseDate"])} ・ FANZA API情報</span></a>')
-    new_performers = [p for p in performers if p.get("id", "").startswith("fanza-") and p.get("checkedAt") == date.today().isoformat()]
+    new_performers = added_performers
     for p in new_performers:
         extra.append(f'<a class="sitemap-item" href="performer-{esc(p["id"])}.html"><strong>{esc(p["name"])}</strong><span>出演者情報 ・ FANZA API情報</span></a>')
     extra.append("</div></section>")
