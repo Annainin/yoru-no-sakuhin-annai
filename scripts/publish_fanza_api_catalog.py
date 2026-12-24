@@ -5,6 +5,7 @@ import json
 import re
 import html
 import sys
+import os
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
@@ -149,10 +150,18 @@ def main():
         eligible.append((release, compact(code), item, keys))
     eligible.sort(key=lambda row: (row[0], row[1]), reverse=True)
 
+    # Scale publication gradually with the number of strictly eligible records.
+    # Keep a conservative floor of 20 and a hard safety ceiling of 30 per run.
+    configured_cap = os.environ.get("FANZA_MAX_PER_RUN", "")
+    if configured_cap.isdigit():
+        publication_cap = max(1, min(30, int(configured_cap)))
+    else:
+        publication_cap = min(30, 20 + len(eligible) // 100)
+
     added = []
     added_performers = []
     for release, normalized, item, keys in eligible:
-        if len(added) >= MAX_PER_RUN:
+        if len(added) >= publication_cap:
             break
         code = str(item.get("productCode") or item.get("contentId"))
         slug = compact(code)
@@ -241,6 +250,7 @@ def main():
     summary = {
         "createdAt": datetime.now(timezone.utc).isoformat(),
         "eligibleAfterStrictChecks": len(eligible),
+        "publicationCapApplied": publication_cap,
         "publishedThisRun": len(added),
         "newPerformersThisRun": len(added_performers),
         "works": len(works),
