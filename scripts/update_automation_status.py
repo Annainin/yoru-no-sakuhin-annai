@@ -67,6 +67,7 @@ def main():
         },
         "publication": {
             "eligibleAfterStrictChecks": publish.get("eligibleAfterStrictChecks", 0),
+            "publicationCapApplied": publish.get("publicationCapApplied", 20),
             "publishedThisRun": publish.get("publishedThisRun", 0),
             "newPerformersThisRun": publish.get("newPerformersThisRun", 0),
         },
