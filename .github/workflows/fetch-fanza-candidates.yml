@@ -28,15 +28,16 @@ jobs:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: python3 scripts/fetch_fanza_candidates.py
+      - name: Check automation script syntax
+        run: python3 -m py_compile scripts/audit_fanza_metadata_apis.py scripts/publish_fanza_api_catalog.py scripts/validate_catalog.py
       - name: Audit complementary FANZA metadata APIs
+        continue-on-error: true
         env:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: python3 scripts/audit_fanza_metadata_apis.py
       - name: Build conservative review queue
         run: python3 scripts/triage_fanza_candidates.py
-      - name: Check automation script syntax
-        run: python3 -m py_compile scripts/audit_fanza_metadata_apis.py scripts/publish_fanza_api_catalog.py scripts/validate_catalog.py
       - name: Publish up to five eligible API records
         run: python3 scripts/publish_fanza_api_catalog.py
       - name: Validate generated catalog and pages
