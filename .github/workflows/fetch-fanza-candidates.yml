@@ -56,6 +56,7 @@ jobs:
       - name: Remove temporary API candidate exports
         run: |
           rm -f data/fanza_candidates.json data/fanza_priority_review.json data/fanza_candidate_formats.json
+          rm -rf scripts/__pycache__
       - name: Commit generated catalog pages
         run: |
           git config user.name "github-actions[bot]"
