@@ -1,7 +1,7 @@
 import unittest
 import os
 
-from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible, is_secure_official_url
+from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible, is_secure_official_url, is_secure_https_url
 from scripts.triage_fanza_candidates import find_verified_record, collect_reviewed_codes
 
 # Importing the format checker for pure matching tests must not need live API credentials.
@@ -105,6 +105,12 @@ class PublicationDraftTests(unittest.TestCase):
         self.assertFalse(is_secure_official_url("javascript:alert(1)"))
         self.assertFalse(is_secure_official_url("https://user:pass@maker.example/works/123"))
 
+    def test_image_and_affiliate_resources_must_use_https(self):
+        self.assertTrue(is_secure_https_url("https://example.com/resource"))
+        self.assertFalse(is_secure_https_url("http://example.com/resource"))
+        self.assertFalse(is_secure_https_url("//example.com/resource"))
+        self.assertFalse(is_secure_https_url("data:text/html,unsafe"))
+
     def test_cleared_unpublished_candidate_becomes_draft_only(self):
         queue = {"records": [{
             "productCode": "new00123", "apiProductCode": "new00123",
@@ -127,6 +133,24 @@ class PublicationDraftTests(unittest.TestCase):
         self.assertEqual(drafts[0]["draftStatus"], "awaiting_human_review")
         self.assertIn("自動公開は禁止", drafts[0]["publicationGate"])
 
+
+    def test_insecure_candidate_image_or_affiliate_link_is_not_drafted(self):
+        verification = {"records": [{
+            "productCode": "new00123", "manufacturerProductCode": "NEW123",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "officialTitle": "Official title",
+            "performer": "Performer", "releaseDate": "2026-12-01",
+            "officialUrl": "https://maker.example/works/NEW123",
+        }]}
+        for field in ("imageUrl", "affiliateUrl"):
+            queue = {"records": [{
+                "productCode": "new00123", "maker": "Maker",
+                "imageUrl": "https://example.com/image.jpg",
+                "affiliateUrl": "https://example.com/affiliate",
+            }]}
+            queue["records"][0][field] = "http://example.com/insecure"
+            with self.subTest(field=field):
+                self.assertEqual(build_drafts(queue, verification, {"works": []}), [])
 
     def test_grouped_review_queue_batches_are_supported(self):
         queue = {"firstBatch": {"standard": [{
