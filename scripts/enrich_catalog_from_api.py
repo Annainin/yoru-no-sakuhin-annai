@@ -40,7 +40,7 @@ def api_item(work):
     def aliases(value):
         compact = re.sub(r"[^a-z0-9]", "", str(value or "").lower())
         found = {compact} if compact else set()
-        match = re.fullmatch(r"([a-z]+)0*(\\d+)", compact)
+        match = re.fullmatch(r"([a-z]+)0*(\d+)", compact)
         if match:
             found.add(match.group(1) + str(int(match.group(2))))
         return found
