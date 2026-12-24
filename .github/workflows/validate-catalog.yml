@@ -8,6 +8,8 @@ on:
       - 'catalog.json'
       - 'sitemap.html'
       - 'sitemap.xml'
+      - 'index.html'
+      - 'editorial-policy.html'
       - 'performer-*.html'
       - 'work-*.html'
       - 'scripts/validate_catalog.py'
