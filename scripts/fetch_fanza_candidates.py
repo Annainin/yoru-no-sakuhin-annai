@@ -209,7 +209,7 @@ def main():
 
     # Expand discovery through bounded maker, series, and genre routes.
     # These metadata endpoints are independently audited; failures here never block the primary scan.
-    dimension_counts = {"maker": {"profiles": 0, "rows": 0}, "series": {"profiles": 0, "rows": 0}, "genre": {"profiles": 0, "rows": 0}}
+    dimension_counts = {"maker": {"profiles": 0, "rows": 0, "attempted": 0, "errors": 0}, "series": {"profiles": 0, "rows": 0, "attempted": 0, "errors": 0}, "genre": {"profiles": 0, "rows": 0, "attempted": 0, "errors": 0}}
     dimension_specs = [
         ("maker", "MakerSearch", "maker", {"floor_id": 43}),
         ("series", "SeriesSearch", "series", {"floor_id": 43}),
@@ -227,20 +227,28 @@ def main():
             rows = payload.get("result", {}).get(collection, [])
             if isinstance(rows, dict):
                 rows = [rows]
-            # A small deterministic pilot per dimension; expand only after its yield is measured.
+            if rows:
+                print(f"{dimension.title()} search sample fields: {','.join(sorted(rows[0].keys()))}")
+            # Use indexed array syntax for article/article_id filters.
             for entity in rows[:8]:
-                entity_id = str(entity.get("id") or "").strip()
+                entity_id = str(entity.get("id") or entity.get(dimension + "_id") or "").strip()
                 if not entity_id:
                     continue
+                dimension_counts[dimension]["attempted"] += 1
                 time.sleep(0.75)
-                item_payload = fetch(1, {"article": dimension, "article_id": entity_id})
-                products = item_payload.get("result", {}).get("items", [])
-                if products:
-                    all_items.extend(products)
-                    dimension_counts[dimension]["rows"] += len(products)
-                    dimension_counts[dimension]["profiles"] += 1
-            print(f"{dimension.title()} discovery: {dimension_counts[dimension]['profiles']} profiles queried with results; {dimension_counts[dimension]['rows']} product rows fetched.")
+                try:
+                    item_payload = fetch(1, {"article[0]": dimension, "article_id[0]": entity_id})
+                    products = item_payload.get("result", {}).get("items", [])
+                    if products:
+                        all_items.extend(products)
+                        dimension_counts[dimension]["rows"] += len(products)
+                        dimension_counts[dimension]["profiles"] += 1
+                except Exception as route_exc:
+                    dimension_counts[dimension]["errors"] += 1
+                    print(f"{dimension.title()} item route failed for one profile ({type(route_exc).__name__}).")
+            print(f"{dimension.title()} discovery: {dimension_counts[dimension]['profiles']} profiles with results / {dimension_counts[dimension]['attempted']} attempted; {dimension_counts[dimension]['rows']} rows; {dimension_counts[dimension]['errors']} errors.")
         except Exception as exc:
+            dimension_counts[dimension]["errors"] += 1
             print(f"{dimension.title()} discovery unavailable ({type(exc).__name__}); continuing with other routes.")
 
     candidates, skipped, seen = [], 0, set()
@@ -311,6 +319,18 @@ def main():
         "fetched": base_scan_fetched,
         "actressDiscoveryFetched": actress_discovery_fetched,
         "actressDiscoveryProfiles": actress_discovery_profiles,
+        "makerDiscoveryFetched": dimension_counts["maker"]["rows"],
+        "makerDiscoveryProfiles": dimension_counts["maker"]["profiles"],
+        "makerDiscoveryAttempted": dimension_counts["maker"]["attempted"],
+        "makerDiscoveryErrors": dimension_counts["maker"]["errors"],
+        "seriesDiscoveryFetched": dimension_counts["series"]["rows"],
+        "seriesDiscoveryProfiles": dimension_counts["series"]["profiles"],
+        "seriesDiscoveryAttempted": dimension_counts["series"]["attempted"],
+        "seriesDiscoveryErrors": dimension_counts["series"]["errors"],
+        "genreDiscoveryFetched": dimension_counts["genre"]["rows"],
+        "genreDiscoveryProfiles": dimension_counts["genre"]["profiles"],
+        "genreDiscoveryAttempted": dimension_counts["genre"]["attempted"],
+        "genreDiscoveryErrors": dimension_counts["genre"]["errors"],
         "combinedRowsReviewed": len(all_items),
         "newCandidates": len(candidates),
         "vrCandidates": vr_count,
