@@ -11,6 +11,8 @@ on:
       - "scripts/validate_catalog.py"
       - "app.js"
       - "genre.html"
+      - "style.css"
+      - "work-mngs00079.html"
       - ".github/workflows/fetch-fanza-candidates.yml"
   schedule:
     - cron: '17 18 * * *' # Daily at 03:17 JST
@@ -18,7 +20,7 @@ permissions:
   contents: write
 concurrency:
   group: fanza-auto-publication
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   fetch-candidates:
     runs-on: ubuntu-latest
