@@ -42,6 +42,9 @@ def main():
         "scan": {
             "apiTotalCount": scan.get("apiTotalCount"),
             "fetched": scan.get("fetched", 0),
+            "actressDiscoveryFetched": scan.get("actressDiscoveryFetched", 0),
+            "actressDiscoveryProfiles": scan.get("actressDiscoveryProfiles", 0),
+            "combinedRowsReviewed": scan.get("combinedRowsReviewed", scan.get("fetched", 0)),
             "newCandidates": scan.get("newCandidates", 0),
             "vrCandidates": scan.get("vrCandidates", 0),
             "skippedExistingOrIncomplete": scan.get("skippedExistingOrIncomplete", 0),

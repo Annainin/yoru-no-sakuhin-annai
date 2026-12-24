@@ -13,12 +13,13 @@ HITS_PER_REQUEST = 100
 API_MAX_OFFSET = 50000
 REQUEST_DELAY_SECONDS = 0.25
 
-def fetch(offset):
+def fetch(offset, extra_params=None):
     params = {
         "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
         "site": "FANZA", "service": "digital", "floor": "videoa",
         "hits": HITS_PER_REQUEST, "offset": offset, "sort": "date", "output": "json"
     }
+    params.update(extra_params or {})
     url = API_URL + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
     # Transient API/network failures should not immediately abort the daily run.
@@ -173,6 +174,39 @@ def main():
         first_items = page_items
         offset += len(page_items)
 
+    base_scan_fetched = len(all_items)
+
+    # Add a bounded actress-specific discovery route beyond the global ItemList window.
+    actress_discovery_fetched = 0
+    actress_discovery_profiles = 0
+    try:
+        time.sleep(1.0)
+        actress_params = {
+            "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
+            "hits": 100, "offset": 1, "sort": "-id", "output": "json"
+        }
+        actress_url = "https://api.dmm.com/affiliate/v3/ActressSearch?" + urllib.parse.urlencode(actress_params)
+        actress_req = urllib.request.Request(actress_url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
+        with urllib.request.urlopen(actress_req, timeout=40) as response:
+            actress_payload = json.load(response)
+        actress_rows = actress_payload.get("result", {}).get("actress", [])
+        if isinstance(actress_rows, dict):
+            actress_rows = [actress_rows]
+        for actress in actress_rows[:30]:
+            actress_id = str(actress.get("id") or "").strip()
+            if not actress_id:
+                continue
+            time.sleep(1.0)
+            payload = fetch(1, {"article": "actress", "article_id": actress_id})
+            rows = payload.get("result", {}).get("items", [])
+            if rows:
+                all_items.extend(rows)
+                actress_discovery_fetched += len(rows)
+                actress_discovery_profiles += 1
+        print(f"Actress discovery: {actress_discovery_profiles} profiles queried; {actress_discovery_fetched} additional product rows fetched.")
+    except Exception as exc:
+        print(f"Actress discovery unavailable ({type(exc).__name__}); continuing with primary scan.")
+
     candidates, skipped, seen = [], 0, set()
     for item in all_items:
         info = item.get("iteminfo") or {}
@@ -238,7 +272,10 @@ def main():
         "apiMaxOffset": API_MAX_OFFSET,
         "requestedPerPage": HITS_PER_REQUEST,
         "apiTotalCount": api_total,
-        "fetched": len(all_items),
+        "fetched": base_scan_fetched,
+        "actressDiscoveryFetched": actress_discovery_fetched,
+        "actressDiscoveryProfiles": actress_discovery_profiles,
+        "combinedRowsReviewed": len(all_items),
         "newCandidates": len(candidates),
         "vrCandidates": vr_count,
         "latestCandidateReleaseDate": release_dates[-1] if release_dates else None,
@@ -246,7 +283,7 @@ def main():
         "skippedExistingOrIncomplete": skipped,
         "candidates": candidates
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Scanned {len(all_items)} of {api_total} API items (available range capped only by API offset ceiling {API_MAX_OFFSET}); {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
+    print(f"Primary scan: {base_scan_fetched} of {api_total}; actress discovery added {actress_discovery_fetched} rows across {actress_discovery_profiles} profiles; combined {len(all_items)} rows reviewed; {len(candidates)} new candidates; {vr_count} VR candidates; {skipped} skipped.")
     print(f"Candidate release-date range: {release_dates[0] if release_dates else 'n/a'} to {release_dates[-1] if release_dates else 'n/a'}.")
     print("Saved review-only candidates to data/fanza_candidates.json. Live catalog was NOT changed.")
 
