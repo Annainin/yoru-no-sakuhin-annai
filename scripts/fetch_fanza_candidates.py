@@ -85,6 +85,38 @@ def first_name(items):
     rows = normalize_entities(items)
     return rows[0]["name"] if rows else ""
 
+
+def sample_image_urls(value):
+    """Extract only image URLs from the documented sampleImageURL structure."""
+    found = []
+    def walk(node, key=""):
+        if isinstance(node, dict):
+            for child_key, child in node.items():
+                walk(child, str(child_key).lower())
+        elif isinstance(node, list):
+            for child in node:
+                walk(child, key)
+        elif isinstance(node, str) and key in ("image", "url"):
+            if node.startswith("https://") and node not in found:
+                found.append(node)
+    walk(value)
+    return found
+
+
+def sample_movie_url(value):
+    """Select one HTTPS sample player URL without guessing unsupported formats."""
+    if not isinstance(value, dict):
+        return ""
+    preferred = ("size_560_360", "size_476_306", "size_720_480", "size_644_414")
+    for key in preferred:
+        url = value.get(key)
+        if isinstance(url, str) and url.startswith("https://"):
+            return url
+    for url in value.values():
+        if isinstance(url, str) and url.startswith("https://"):
+            return url
+    return ""
+
 def main():
     catalog = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
     review_queue_path = Path("data/fanza_review_queue.json")
@@ -163,6 +195,11 @@ def main():
             "series": series,
             "authors": authors,
             "directors": directors,
+            "sampleImages": sample_image_urls(item.get("sampleImageURL") or {}),
+            "sampleMovieUrl": sample_movie_url(item.get("sampleMovieURL") or {}),
+            "prices": item.get("prices") or {},
+            "campaigns": item.get("campaign") or [],
+            "review": item.get("review") or {},
             "source": "DMM Webサービス 商品情報API",
             "reviewStatus": "needs_verification"
         })
