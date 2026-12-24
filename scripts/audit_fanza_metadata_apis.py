@@ -37,7 +37,7 @@ def call(endpoint, params=None):
 def find_video_floor(value):
     if isinstance(value, dict):
         code = str(value.get("floor_code", value.get("floorCode", ""))).lower()
-        floor_id = value.get("floor_id", value.get("floorId"))
+        floor_id = value.get("floor_id", value.get("floorId", value.get("id")) )
         if code == "videoa" and floor_id not in (None, ""):
             return str(floor_id)
         for child in value.values():
