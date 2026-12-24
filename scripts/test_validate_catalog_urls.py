@@ -1,6 +1,10 @@
 import unittest
 
-from scripts.validate_catalog import is_safe_https_url, normalized_product_code_keys
+from scripts.validate_catalog import (
+    has_expected_canonical,
+    is_safe_https_url,
+    normalized_product_code_keys,
+)
 
 
 class SafeHttpsUrlTests(unittest.TestCase):
@@ -33,6 +37,24 @@ class SafeHttpsUrlTests(unittest.TestCase):
         self.assertEqual({"mngs079", "mngs79"}, normalized_product_code_keys("MNGS079"))
         self.assertEqual({"ipzz00982", "ipzz982"}, normalized_product_code_keys("IPZZ00982"))
         self.assertEqual({"abc123"}, normalized_product_code_keys("ABC123"))
+
+    def test_canonical_link_matches_expected_page_url(self):
+        html = '<link rel="canonical" href="https://example.com/work-a.html">'
+        self.assertTrue(has_expected_canonical(html, "https://example.com/work-a.html"))
+
+    def test_canonical_link_rejects_wrong_or_missing_url(self):
+        self.assertFalse(has_expected_canonical(
+            '<link rel="canonical" href="https://example.com/other.html">',
+            "https://example.com/work-a.html",
+        ))
+        self.assertFalse(has_expected_canonical(
+            '<title>Missing canonical</title>',
+            "https://example.com/work-a.html",
+        ))
+
+    def test_canonical_link_attribute_order_does_not_matter(self):
+        html = '<link href="https://example.com/work-a.html" rel="canonical">'
+        self.assertTrue(has_expected_canonical(html, "https://example.com/work-a.html"))
 
 
 if __name__ == "__main__":
