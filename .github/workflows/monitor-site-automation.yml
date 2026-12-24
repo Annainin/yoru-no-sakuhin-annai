@@ -61,8 +61,8 @@ jobs:
             } else if (fanza.status === 'in_progress') {
               const started = Date.parse(fanza.run_started_at || fanza.created_at);
               const elapsedMinutes = (Date.now() - started) / 60000;
-              if (elapsedMinutes > 40) {
-                failures.push(`FANZA batch #${fanza.run_number} has been running for ${Math.round(elapsedMinutes)} minutes (threshold: 40). ${fanza.html_url}`);
+              if (elapsedMinutes > 25) {
+                failures.push(`FANZA batch #${fanza.run_number} has been running for ${Math.round(elapsedMinutes)} minutes (alert threshold: 25; job timeout: 30). ${fanza.html_url}`);
               }
             }
             if (pages && pages.status === 'completed' && pages.conclusion !== 'success') {
