@@ -46,6 +46,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fanza-publication-drafts
-          path: |\n            data/fanza_publication_drafts.json\n            data/fanza_api_publication_drafts.json
+          path: |
+            data/fanza_publication_drafts.json
+            data/fanza_api_publication_drafts.json
           if-no-files-found: error
           retention-days: 14
