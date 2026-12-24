@@ -122,6 +122,36 @@ class PublicationDraftTests(unittest.TestCase):
         }]}
         self.assertEqual(len(build_drafts(queue, verification, {"works": []})), 1)
 
+    def test_draft_matching_uses_content_and_image_code_aliases(self):
+        queue = {"records": [{
+            "imageContentId": "new00042",
+            "maker": "Maker", "imageUrl": "https://example.com/image.jpg",
+            "affiliateUrl": "https://example.com/affiliate",
+        }]}
+        verification = {"records": [{
+            "contentId": "NEW-042", "manufacturerProductCode": "NEW042",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "officialTitle": "Title", "performer": "Name",
+            "releaseDate": "2026-12-01", "officialUrl": "https://maker.example",
+        }]}
+        drafts = build_drafts(queue, verification, {"works": []})
+        self.assertEqual(len(drafts), 1)
+
+    def test_catalog_duplicate_is_excluded_by_image_content_id_alias(self):
+        queue = {"records": [{
+            "contentId": "new00042", "manufacturerProductCode": "NEW042",
+            "imageUrl": "https://example.com/image.jpg",
+            "affiliateUrl": "https://example.com/affiliate",
+        }]}
+        verification = {"records": [{
+            "productCode": "new00042", "manufacturerProductCode": "NEW042",
+            "verificationStatus": "official_maker_product_page", "publishable": True,
+            "remainingChecks": [], "officialTitle": "Title", "performer": "Name",
+            "releaseDate": "2026-12-01", "officialUrl": "https://maker.example",
+        }]}
+        catalog = {"works": [{"imageContentId": "NEW-042"}]}
+        self.assertEqual(build_drafts(queue, verification, catalog), [])
+
     def test_catalog_duplicate_is_excluded_by_manufacturer_code(self):
         queue = {"records": [{
             "productCode": "pred00890", "manufacturerProductCode": "PRED890",
