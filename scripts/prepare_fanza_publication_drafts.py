@@ -86,11 +86,14 @@ def build_drafts(queue_data, verification_data, catalog_data):
                 if isinstance(group, list):
                     queue_records.extend(group)
     drafts = []
+    drafted_keys = set()
     for verified in verification_data.get("records", []):
         if not is_eligible(verified):
             continue
         verified_keys = record_code_keys(verified)
-        if not verified_keys or verified_keys & catalog_keys:
+        # Different verification rows can refer to the same work under different
+        # API/manufacturer/image-code aliases. Emit at most one draft per work.
+        if not verified_keys or verified_keys & catalog_keys or verified_keys & drafted_keys:
             continue
 
         match = None
@@ -135,6 +138,7 @@ def build_drafts(queue_data, verification_data, catalog_data):
             "checkedAt": verified.get("checkedAt"),
             "publicationGate": "人による最終編集確認と掲載承認が必要。自動公開は禁止。",
         })
+        drafted_keys.update(verified_keys)
 
     drafts.sort(key=lambda item: (str(item.get("releaseDate", "")), str(item.get("productCode", ""))), reverse=True)
     return drafts
