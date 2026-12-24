@@ -9,6 +9,7 @@ on:
       - "scripts/audit_fanza_metadata_apis.py"
       - "scripts/publish_fanza_api_catalog.py"
       - "scripts/validate_catalog.py"
+      - "app.js"
       - ".github/workflows/fetch-fanza-candidates.yml"
   schedule:
     - cron: '17 18 * * *' # Daily at 03:17 JST
@@ -42,10 +43,13 @@ jobs:
         run: python3 scripts/publish_fanza_api_catalog.py
       - name: Validate generated catalog and pages
         run: python3 scripts/validate_catalog.py
-      - name: Commit review files and generated catalog pages
+      - name: Remove temporary API candidate exports
+        run: |
+          rm -f data/fanza_candidates.json data/fanza_priority_review.json data/fanza_candidate_formats.json
+      - name: Commit generated catalog pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/fanza_candidates.json data/fanza_priority_review.json data/fanza_official_verification.json data/fanza_candidate_formats.json catalog.json sitemap.html sitemap.xml index.html editorial-policy.html work-*.html performer-*.html
-          git commit -m "Fetch FANZA candidate batch for review" || echo "No changes to commit"
+          git add -A catalog.json sitemap.html sitemap.xml index.html editorial-policy.html app.js work-*.html performer-*.html data/fanza_candidates.json data/fanza_priority_review.json data/fanza_candidate_formats.json
+          git commit -m "Update FANZA catalog and generated pages" || echo "No changes to commit"
           git push
