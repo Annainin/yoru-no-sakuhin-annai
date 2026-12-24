@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:14:55.948Z",
+  "updatedAt": "2026-12-24",
   "description": "Manufacturer-page checks for FANZA API review candidates. Records here do not by themselves authorize public publication; media-format and final editorial checks remain separate.",
   "records": [
     {
@@ -326,6 +326,30 @@
         "発売日・収録時間・配信形式の照合"
       ],
       "publicationHoldReason": "DMM API候補では出演者が「豊岡さつき」と記録されているが、SILK LABO公式の商品一覧は「スキンシップ・レッスン」を掲載し、公式出演者ページは東雲怜弥の出演作品として掲載。出演者情報が一致しないため、API候補と公式作品の同一性・品番対応を確認できない。公式個別商品ページと正確な品番も未確認。第三者サイトの情報は採用せず公開保留。",
+      "publishable": false
+    },
+    {
+      "productCode": "h_346rebd01051",
+      "apiProductCode": "h_346rebd01051",
+      "maker": "REbecca",
+      "officialTitle": "Nene キミと過ごす夏",
+      "performer": "三澄寧々",
+      "verificationStatus": "official_listing_verified_code_unconfirmed",
+      "checkedAt": "2026-12-24",
+      "officialUrl": "https://www.rebecca-web.com/search.php?type_id=79",
+      "performerUrl": "https://www.rebecca-web.com/search.php?type_id=79",
+      "verifiedFields": [
+        "REbecca公式作品一覧に作品名掲載",
+        "公式一覧上で三澄寧々の出演名を確認"
+      ],
+      "remainingChecks": [
+        "公式個別商品ページ",
+        "メーカー品番REBD-1051とAPI productCodeの対応",
+        "公式発売日",
+        "公式収録時間",
+        "FANZA配信形式・アフィリエイトリンクの照合"
+      ],
+      "publicationHoldReason": "REbecca公式サイトの検索一覧・作品一覧で「Nene キミと過ごす夏・三澄寧々」の作品名と出演者・三澄寧々を確認。ただし公式ページ上でAPI候補の品番REBD-1051（h_346rebd01051）との対応、個別商品ページ、発売日・収録時間を確定できていない。第三者サイトに掲載された品番・発売日等は公式確認として採用せず、同一作品・品番の対応が確定するまで公開保留。",
       "publishable": false
     }
   ]
