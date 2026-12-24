@@ -741,6 +741,39 @@
         },
         "reviewNote": "MOODYZ公式個別商品ページで正式タイトル、椿りか、DVD品番MIMK285、DVD発売日2026年8月4日、収録120分、レーベル「まんきつ」を確認。公式出演者プロフィールでも本作を確認。公式紹介文に「クラスメイト」との設定がある一方、登場人物の年齢・学校設定が明示されないため、保守的な編集基準で公開保留。出演女優18歳以上の共通注記は確認したが、登場人物の設定年齢を証明するものではない。配信リンクの形式照合も未完了。",
         "publishable": false
+      },
+      {
+        "productCode": "mida00740",
+        "title": "禁欲一番気持ち良い中出し３本番！！",
+        "performer": "ゆうき希",
+        "maker": "ムーディーズ",
+        "releaseDate": "2026-07-31",
+        "workType": "standard",
+        "imageUrl": "https://pics.dmm.co.jp/digital/video/mida00740/mida00740pl.jpg",
+        "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00740&af_id=shu1129-990&ch=api",
+        "productUrl": "https://video.dmm.co.jp/av/content/?id=mida00740",
+        "genres": [
+          "単体作品",
+          "アクメ・オーガズム",
+          "即ハメ",
+          "顔射",
+          "フェラ",
+          "中出し"
+        ],
+        "verificationStatus": "manufacturer_official_product_page_verified",
+        "reviewStatus": "verified_pending_draft",
+        "officialSource": "https://moodyz.com/works/detail/MIDA740",
+        "performerSource": "https://moodyz.com/actress/detail/870942",
+        "officialReleaseDate": "2026-08-04",
+        "verifiedFields": {
+          "officialTitle": "禁欲一番気持ち良い中出し３本番！！",
+          "performer": "ゆうき希",
+          "releaseDate": "2026-08-04",
+          "manufacturerProductCode": "MIDA740",
+          "runtimeMinutes": 120,
+          "label": "MOODYZ DIVA"
+        },
+        "reviewNote": "MOODYZ公式個別商品ページと公式出演者プロフィールで正式タイトル、出演者、DVD品番、発売日、収録時間、レーベルを確認。公式ページのFANZA購入導線はダウンロード＋ストリーミングで、APIアフィリエイトURLの形式と一致。作品説明に年齢・学校設定の曖昧さ、非同意・犯罪テーマを示す記述は確認されず、出演女優18歳以上の共通注記も確認。公開前の自動下書き生成対象として登録。"
       }
     ],
     "vr": [
@@ -1260,6 +1293,12 @@
       "scope": "priority candidate MIMK00285 / 椿りか",
       "outcome": "MOODYZ公式個別商品ページと公式出演者プロフィールを確認。正式タイトル、出演者、DVD品番MIMK285、DVD発売日2026-08-04、収録120分、レーベル「まんきつ」を確認。公式紹介文のクラスメイト設定に対し年齢・学校設定が明確でないため公開保留。配信形式とアフィリエイトリンクの照合も未完了。",
       "policy": "公式ページの確認と公開可否は別判定。年齢・学校設定が明確になるまで公開しない。"
+    },
+    {
+      "date": "2026-12-24",
+      "scope": "priority candidate MIDA00740 / ゆうき希",
+      "outcome": "MOODYZ公式個別商品ページと公式出演者プロフィールを確認。DVD品番MIDA740、公式発売日2026-08-04、120分、MOODYZ DIVA、FANZAダウンロード＋ストリーミング導線を確認。編集基準上の保留要因なし。自動下書き生成対象として登録。",
+      "policy": "公式ページの発売日を採用し、公開は自動下書き・リンク整合性確認後に行う。"
     }
   ],
   "priorityRefreshRequestedAt": "2026-12-24",
