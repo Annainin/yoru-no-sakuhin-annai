@@ -115,7 +115,6 @@ def main():
             if not is_safe_https_url(affiliate_url):
                 error(f"{wid or code}: API-origin record requires a valid HTTPS affiliateUrl")
             else:
-                from urllib.parse import parse_qs
                 affiliate_ids = parse_qs(urlparse(affiliate_url).query).get("af_id", [])
                 if not affiliate_ids or not any(aid in trusted_affiliate_ids for aid in affiliate_ids):
                     error(f"{wid or code}: API-origin affiliate ID does not match trusted catalog IDs")
