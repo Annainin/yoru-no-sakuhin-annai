@@ -98,8 +98,11 @@ def main():
         affiliate_url = w.get("affiliateUrl")
         if affiliate_url and not is_safe_https_url(affiliate_url):
             error(f"{wid or code}: affiliateUrl must be a valid HTTPS URL without credentials when present")
-        if not str(w.get("verificationStatus", "")).startswith("official_"):
-            error(f"{wid or code}: not marked as official-source verified")
+        status = str(w.get("verificationStatus", ""))
+        if not (status.startswith("official_") or status == "fanza_api_item"):
+            error(f"{wid or code}: verificationStatus must be official_* or fanza_api_item")
+        if status == "fanza_api_item" and w.get("sourceLabel") != "FANZA/DMM Webサービス 商品情報API":
+            error(f"{wid or code}: API-origin record must disclose its source")
         refs = w.get("performerIds")
         if not isinstance(refs, list) or not refs:
             error(f"{wid or code}: performerIds missing")
@@ -166,7 +169,7 @@ def main():
     policy_path = ROOT / "editorial-policy.html"
     if policy_path.is_file():
         policy_html = policy_path.read_text(encoding="utf-8")
-        if f"{len(works)}件中" not in policy_html:
+        if f"現行カタログは{len(works)}件" not in policy_html and f"{len(works)}件中" not in policy_html:
             error(f"editorial-policy.html does not disclose current total of {len(works)} works")
 
     print(f"Catalog version: {catalog.get('version', '(missing)')}")
