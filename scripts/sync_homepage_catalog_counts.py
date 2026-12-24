@@ -13,7 +13,7 @@ catalog["description"] = (
     "API情報を基礎に自動精査し、保留対象を除外して掲載。"
 )
 (ROOT / "catalog.json").write_text(
-    json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+    json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
 )
 path = ROOT / "index.html"
 html = path.read_text(encoding="utf-8")
