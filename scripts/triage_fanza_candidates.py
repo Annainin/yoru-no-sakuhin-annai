@@ -39,7 +39,7 @@ def code_keys(value):
 
 def collect_reviewed_codes(value, found):
     if isinstance(value, dict):
-        for key in ("productCode", "manufacturerProductCode", "apiProductCode"):
+        for key in ("productCode", "manufacturerProductCode", "apiProductCode", "contentId"):
             if value.get(key):
                 found.update(code_keys(value.get(key)))
         for child in value.values():
@@ -47,6 +47,22 @@ def collect_reviewed_codes(value, found):
     elif isinstance(value, list):
         for child in value:
             collect_reviewed_codes(child, found)
+
+
+def find_verified_record(candidate, records):
+    """Match a candidate to a prior official check despite zero-padding or code-field differences."""
+    candidate_keys = set()
+    for field in ("productCode", "contentId", "manufacturerProductCode", "officialProductCode"):
+        candidate_keys.update(code_keys(candidate.get(field)))
+    if not candidate_keys:
+        return None
+    for row in records:
+        row_keys = set()
+        for field in ("productCode", "contentId", "manufacturerProductCode", "apiProductCode", "officialProductCode"):
+            row_keys.update(code_keys(row.get(field)))
+        if candidate_keys.intersection(row_keys):
+            return row
+    return None
 
 
 def hold_reasons(item):
@@ -132,13 +148,9 @@ def main():
     # Preserve manually checked manufacturer-page confirmations across future scans.
     if VERIFICATION_LOG.exists():
         verification_data = json.loads(VERIFICATION_LOG.read_text(encoding="utf-8"))
-        verified_by_code = {
-            re.sub(r"[^a-z0-9]", "", str(row.get("productCode", "")).lower()): row
-            for row in verification_data.get("records", [])
-        }
+        verification_records = verification_data.get("records", [])
         for record in selected:
-            key = re.sub(r"[^a-z0-9]", "", str(record.get("productCode", "")).lower())
-            verified = verified_by_code.get(key)
+            verified = find_verified_record(record, verification_records)
             if verified:
                 record.update({
                     "verificationStatus": verified.get("verificationStatus", "pending_official_maker_check"),
