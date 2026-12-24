@@ -4,7 +4,7 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 ERRORS = []
@@ -63,11 +63,7 @@ def main():
         affiliate_id
         for work in works
         if str(work.get("verificationStatus", "")) != "fanza_api_item"
-        for affiliate_id in __import__("urllib.parse", fromlist=["parse_qs"]).parse_qs(
-            __import__("urllib.parse", fromlist=["urlparse"]).urlparse(
-                work.get("affiliateUrl", "")
-            ).query
-        ).get("af_id", [])
+        for affiliate_id in parse_qs(urlparse(work.get("affiliateUrl", "")).query).get("af_id", [])
         if affiliate_id
     }
 
