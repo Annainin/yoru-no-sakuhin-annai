@@ -248,7 +248,7 @@ def main():
         "holdReasonCounts": holds,
     }
     (ROOT / "data/fanza_publish_summary.json").write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+        json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(f"Strictly eligible: {len(eligible)}; published: {len(added)}.")
 

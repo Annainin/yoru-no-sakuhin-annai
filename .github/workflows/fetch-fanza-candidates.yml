@@ -75,7 +75,7 @@ jobs:
         run: python3 scripts/update_automation_status.py
       - name: Remove temporary API candidate exports
         run: |
-          rm -f data/fanza_candidates.json data/fanza_priority_review.json data/fanza_candidate_formats.json
+          rm -f data/fanza_candidates.json data/fanza_priority_review.json data/fanza_candidate_formats.json data/fanza_publish_summary.json
           rm -rf scripts/__pycache__
       - name: Commit generated catalog pages
         run: |

@@ -58,7 +58,7 @@ def main():
         "note": "この表示は正常終了した最新の自動処理記録です。候補数は公開数ではなく、公開は厳格な条件を通過した作品に限られます。"
     }
     output = ROOT / "automation-status.json"
-    output.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    output.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Automation status saved: {len(works)} works, {len(performers)} performers; published this run: {status['publication']['publishedThisRun']}.")
 
 if __name__ == "__main__":
