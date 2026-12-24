@@ -59,6 +59,15 @@ class PublicationDraftTests(unittest.TestCase):
         }, found)
         self.assertIn("mngs79", found)
 
+    def test_triage_verification_match_uses_image_content_id_alias(self):
+        candidate = {"imageContentId": "mngs00079"}
+        verified = [{
+            "imageContentId": "MNGS-079",
+            "verificationStatus": "official_maker_product_page",
+            "publishable": True,
+        }]
+        self.assertIs(find_verified_record(candidate, verified), verified[0])
+
 
     def test_published_catalog_item_is_not_drafted(self):
         verified = {
