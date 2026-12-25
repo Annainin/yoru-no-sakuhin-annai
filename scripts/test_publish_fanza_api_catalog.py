@@ -36,7 +36,7 @@ class PublicationBatchTests(unittest.TestCase):
         )
         result = normalize_api_detail_page(source)
         self.assertIn("FANZA/DMM商品情報APIから取得した商品情報", result)
-        self.assertIn("メーカー公式個別ページの追加照合は未実施", result)
+        self.assertNotIn("メーカー公式個別ページの追加照合は未実施", result)
         self.assertIn("FANZA API PRODUCT INFORMATION", result)
         self.assertIn("FANZA/DMM商品情報APIのデータを確認", result)
         self.assertNotIn("VERIFIED WORK INFORMATION", result)
