@@ -1,7 +1,7 @@
 import unittest
 import os
 
-from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible, is_secure_official_url, is_secure_https_url
+from scripts.prepare_fanza_publication_drafts import build_drafts, code_keys, is_eligible, is_secure_official_url, is_secure_https_url, resolve_format_label
 from scripts.triage_fanza_candidates import find_verified_record, collect_reviewed_codes
 
 # Importing the format checker for pure matching tests must not need live API credentials.
@@ -110,6 +110,21 @@ class PublicationDraftTests(unittest.TestCase):
         self.assertFalse(is_secure_https_url("http://example.com/resource"))
         self.assertFalse(is_secure_https_url("//example.com/resource"))
         self.assertFalse(is_secure_https_url("data:text/html,unsafe"))
+
+    def test_official_format_note_fills_missing_queue_format_label(self):
+        queue_record = {}
+        verification_record = {
+            "formatNote": "公開対象形式はアフィリエイトリンクと一致するダウンロード＋ストリーミングのみ。"
+        }
+        self.assertEqual(
+            resolve_format_label(queue_record, verification_record),
+            "ダウンロード＋ストリーミング",
+        )
+
+    def test_format_label_stays_conservative_without_exact_official_format(self):
+        queue_record = {}
+        verification_record = {"formatNote": "公式ページでDVD発売日と収録時間を確認。"}
+        self.assertEqual(resolve_format_label(queue_record, verification_record), "配信")
 
     def test_cleared_unpublished_candidate_becomes_draft_only(self):
         queue = {"records": [{

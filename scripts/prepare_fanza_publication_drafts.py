@@ -71,6 +71,26 @@ def is_eligible(verified):
     )
 
 
+def resolve_format_label(queue_record, verification_record):
+    """Use an explicit queue label, or a narrowly evidenced official format note."""
+    explicit = queue_record.get("formatCandidate")
+    if explicit:
+        return explicit
+
+    note = str(verification_record.get("formatNote", ""))
+    has_download_streaming = re.search(r"ダウンロード\\s*[＋+]\\s*ストリーミング", note)
+    has_publication_context = any(
+        phrase in note
+        for phrase in ("公開形式", "公開対象形式", "FANZA動画購入導線", "購入導線")
+    )
+    if has_download_streaming and has_publication_context:
+        return "ダウンロード＋ストリーミング"
+
+    # Keep the conservative legacy label when official notes do not specify
+    # the exact format attached to the candidate affiliate URL.
+    return "配信"
+
+
 def build_drafts(queue_data, verification_data, catalog_data):
     catalog_keys = set()
     for work in catalog_data.get("works", []):
@@ -134,7 +154,7 @@ def build_drafts(queue_data, verification_data, catalog_data):
             "duration": verified.get("duration"),
             "label": verified.get("label") or match.get("label"),
             "workType": verified.get("workType") or match.get("workType", "standard"),
-            "format": match.get("formatCandidate", "配信"),
+            "format": resolve_format_label(match, verified),
             "officialSourceUrl": official_url,
             "performerSourceUrl": performer_url,
             "imageUrl": image_url,
