@@ -2,7 +2,10 @@
 """Fetch the newest review-only FANZA video candidates. Never edits the live catalog."""
 import json, os, time, urllib.parse, urllib.request
 from pathlib import Path
-from fanza_review_state import collect_blocked_codes
+try:
+    from .fanza_review_state import collect_blocked_codes
+except ImportError:
+    from fanza_review_state import collect_blocked_codes
 
 API_ID = os.environ.get("DMM_API_ID", "")
 AFFILIATE_ID = os.environ.get("DMM_AFFILIATE_ID", "")
