@@ -9,6 +9,7 @@ import os
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
+from fanza_review_state import collect_blocked_codes
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -89,10 +90,12 @@ def main():
     works = catalog.setdefault("works", [])
     performers = catalog.setdefault("performers", [])
     existing_keys = set()
-    reviewed_keys = set()
+    review_documents = []
     for review_file in (ROOT / "data/fanza_review_queue.json", ROOT / "data/fanza_official_verification.json"):
         if review_file.exists():
-            collect_reviewed(load_json(review_file), reviewed_keys)
+            review_documents.append(load_json(review_file))
+    blocked = collect_blocked_codes(*review_documents)
+    reviewed_keys = blocked["published"] | blocked["safety_hold"]
     for w in works:
         for field in ("productCode", "contentId", "imageContentId", "id"):
             existing_keys.update(code_keys(w.get(field)))
