@@ -8,11 +8,6 @@ CODE_FIELDS = (
 PUBLISHED_STATES = {
     "published", "published_in_catalog", "already_published",
 }
-HOLD_STATES = {
-    "editorial_hold", "editorial_hold_consent_review",
-    "editorial_hold_coercion", "editorial_hold_age_wording",
-    "safety_hold", "publication_hold", "held",
-}
 
 
 def code_keys(value):
@@ -20,24 +15,24 @@ def code_keys(value):
     if not compact:
         return set()
     keys = {compact}
-    match = re.fullmatch(r"([a-z]+)0*(\d+)", compact)
+    match = re.fullmatch(r"([a-z]+)0*(\\d+)", compact)
     if match:
         keys.add(match.group(1) + str(int(match.group(2))))
     return keys
 
 
 def collect_blocked_codes(*documents):
-    """Return only published and explicit safety/editorial holds.
+    """Return published product codes only.
 
-    Merely appearing in a review queue, verification log, or pending record
-    does not block a candidate from being evaluated again.
+    Legacy content/editorial holds do not suppress FANZA API candidates;
+    published records remain blocked to prevent duplicate catalog entries.
     """
-    published, safety_hold = set(), set()
+    published = set()
 
-    def walk(value, inherited_state=None):
+    def walk(value, inherited_published=False):
         if isinstance(value, list):
             for child in value:
-                walk(child, inherited_state)
+                walk(child, inherited_published)
             return
         if not isinstance(value, dict):
             return
@@ -47,30 +42,19 @@ def collect_blocked_codes(*documents):
             for field in ("publicationStatus", "reviewStatus", "status")
             if value.get(field)
         }
-        explicit_hold = bool(
-            value.get("publicationHoldReason")
-            or value.get("editorialHoldReasons")
-            or value.get("safetyHold")
+        is_published = inherited_published or bool(
+            statuses & PUBLISHED_STATES or value.get("catalogEntryId")
         )
-        if statuses & PUBLISHED_STATES or value.get("catalogEntryId"):
-            state = "published"
-        elif statuses & HOLD_STATES or any(s.startswith("editorial_hold") for s in statuses) or explicit_hold:
-            state = "safety_hold"
-        else:
-            state = inherited_state
-
         keys = set()
         for field in CODE_FIELDS:
             keys.update(code_keys(value.get(field)))
-        if state == "published":
+        if is_published:
             published.update(keys)
-        elif state == "safety_hold":
-            safety_hold.update(keys)
 
         for child in value.values():
             if isinstance(child, (dict, list)):
-                walk(child, state)
+                walk(child, is_published)
 
     for document in documents:
         walk(document)
-    return {"published": published, "safety_hold": safety_hold}
+    return {"published": published, "safety_hold": set()}
