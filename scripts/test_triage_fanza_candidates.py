@@ -135,27 +135,33 @@ class TriageRulesTest(unittest.TestCase):
             self.assertEqual(original, json.loads(output_path.read_text(encoding="utf-8")))
             self.assertIn("unchanged", captured.getvalue())
 
-    def test_main_excludes_previously_reviewed_items_from_priority_batch(self):
-        reviewed = candidate()
-        reviewed["productCode"] = "test00001"
-        fresh = candidate()
-        fresh["productCode"] = "test00002"
-        fresh["contentId"] = "test00002"
+    def test_pending_records_are_reconsidered_but_published_and_held_records_are_excluded(self):
+        pending = candidate()
+        pending["productCode"] = "test00001"
+        held = candidate()
+        held["productCode"] = "test00002"
+        published = candidate()
+        published["productCode"] = "test00003"
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             input_path = root / "candidates.json"
             output_path = root / "priority.json"
             queue_path = root / "queue.json"
             verification_path = root / "verification.json"
-            input_path.write_text(json.dumps({"candidates": [reviewed, fresh]}), encoding="utf-8")
-            queue_path.write_text(json.dumps({"items": [{"productCode": "TEST00001"}]}), encoding="utf-8")
+            input_path.write_text(json.dumps({"candidates": [pending, held, published]}), encoding="utf-8")
+            queue_path.write_text(json.dumps({"items": [
+                {"productCode": "TEST00001", "reviewStatus": "official_page_check_pending"},
+                {"productCode": "TEST00002", "reviewStatus": "editorial_hold_consent_review", "publicationHoldReason": "同意不明"},
+                {"productCode": "TEST00003", "reviewStatus": "published_in_catalog"},
+            ]}), encoding="utf-8")
             verification_path.write_text(json.dumps({"records": []}), encoding="utf-8")
             with patch.object(triage, "INPUT", input_path), patch.object(triage, "OUTPUT", output_path), patch.object(triage, "REVIEW_QUEUE", queue_path), patch.object(triage, "VERIFICATION_LOG", verification_path), redirect_stdout(StringIO()):
                 triage.main()
             result = json.loads(output_path.read_text(encoding="utf-8"))
-            self.assertEqual(1, result["alreadyReviewedExcluded"])
+            self.assertEqual(1, result["alreadyPublishedExcluded"])
+            self.assertEqual(1, result["safetyHeldExcluded"])
             self.assertEqual(1, result["candidatePoolAfterConservativeScreen"])
-            self.assertEqual(["test00002"], [row["productCode"] for row in result["candidates"]])
+            self.assertEqual(["test00001"], [row["productCode"] for row in result["candidates"]])
 
 
 if __name__ == "__main__":
