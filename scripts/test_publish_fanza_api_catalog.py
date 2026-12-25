@@ -6,6 +6,7 @@ from pathlib import Path
 from scripts.publish_fanza_api_catalog import (
     is_replaceable_orphan_page,
     normalize_api_detail_page,
+    normalize_legacy_site_copy,
     publication_batch,
     serialize_catalog,
 )
@@ -39,6 +40,20 @@ class PublicationBatchTests(unittest.TestCase):
         self.assertIn("FANZA API PRODUCT INFORMATION", result)
         self.assertIn("FANZA/DMM商品情報APIのデータを確認", result)
         self.assertNotIn("VERIFIED WORK INFORMATION", result)
+
+
+    def test_legacy_site_copy_removes_maker_verification_claims(self):
+        source = (
+            "メーカー公式確認済み"
+            "｜公式個別商品ページ確認済み"
+            "｜メーカー公式の個別商品情報を確認 ↗"
+            "｜メーカー公式の個別商品ページを優先し、作品名、出演者、品番、発売日、収録時間などを照合します。"
+        )
+        result = normalize_legacy_site_copy(source)
+        self.assertNotIn("メーカー公式確認済み", result)
+        self.assertNotIn("公式個別商品ページ確認済み", result)
+        self.assertNotIn("メーカー公式の個別商品情報を確認", result)
+        self.assertIn("FANZA/DMM商品情報API", result)
 
     def test_matching_empty_orphan_shell_can_be_regenerated(self):
         with tempfile.TemporaryDirectory() as directory:
