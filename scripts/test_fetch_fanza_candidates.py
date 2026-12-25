@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch_fanza_candidates import candidate_exclusion_codes
+from fetch_fanza_candidates import candidate_exclusion_codes, merge_actress_entities
 
 
 class CandidateExclusionTest(unittest.TestCase):
@@ -16,6 +16,27 @@ class CandidateExclusionTest(unittest.TestCase):
         self.assertIn("cat00001", codes)
         self.assertIn("pub00002", codes)
         self.assertIn("pub2", codes)
+
+
+    def test_actress_filtered_api_results_fill_missing_iteminfo_performers(self):
+        merged = merge_actress_entities(
+            [{"name": "既存出演者", "id": "100"}],
+            [{"name": "API検索で特定した出演者", "id": "200"}],
+        )
+        self.assertEqual(
+            merged,
+            [
+                {"name": "既存出演者", "id": "100"},
+                {"name": "API検索で特定した出演者", "id": "200"},
+            ],
+        )
+
+    def test_actress_merge_deduplicates_same_performer(self):
+        merged = merge_actress_entities(
+            [{"name": "出演者A", "id": "100"}],
+            [{"name": "出演者A", "id": "100"}],
+        )
+        self.assertEqual(len(merged), 1)
 
     def test_legacy_editorial_holds_do_not_suppress_candidates(self):
         codes = candidate_exclusion_codes(
