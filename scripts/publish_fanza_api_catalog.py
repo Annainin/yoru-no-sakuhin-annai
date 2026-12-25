@@ -81,7 +81,7 @@ def collect_reviewed(value, found):
 
 def normalize_api_detail_page(page):
     """Use API-specific labels so API data is not mistaken for maker-page verification."""
-    api_description = "作品名、出演者、品番、発売日など、FANZA/DMM商品情報APIから取得した商品情報を掲載。メーカー公式個別ページの追加照合は未実施です。"
+    api_description = "作品名・出演者・品番・発売日など、FANZA/DMM商品情報APIから取得した商品情報を掲載しています。"
     page = re.sub(
         r'(<meta name="description" content=")[^"]*(">)',
         lambda m: m.group(1) + api_description + m.group(2),
@@ -302,7 +302,7 @@ def main():
                 "sourceLabel": "FANZA商品情報API（出演者情報）",
                 "sourceType": "fanza_api_item",
                 "catalogStatus": "api_verified",
-                "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。メーカー公式プロフィールとの照合は未実施です。",
+                "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。",
                 "checkedAt": date.today().isoformat(),
                 "verificationSources": [item["productUrl"]],
             }
@@ -345,7 +345,7 @@ def main():
             "sourceUrl": item["productUrl"],
             "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
             "verificationStatus": "fanza_api_item",
-            "verificationNote": "FANZA/DMM商品情報APIの作品データを基礎に掲載。メーカー公式個別ページの追加照合は未実施。発売日・出演者・品番・販売ページはAPI取得値です。",
+            "verificationNote": "作品名・出演者・品番・発売日・販売ページはFANZA/DMM商品情報APIから取得しています。",
             "checkedAt": date.today().isoformat(),
             "editorialSummary": f"{name}出演。{item['maker']}の{release}発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
             "imageUrl": item["imageUrl"],
@@ -442,7 +442,7 @@ def main():
     index_html = re.sub(r'(<strong id="statActors">)\d+(</strong>)', rf'\g<1>{len(performers)}\2', index_html)
     index_html = index_html.replace("公式情報を確認した作品", "掲載作品")
     index_html = index_html.replace("40作品を中心に、公式出演者一覧・発売日一覧で確認した2作品は確認範囲を分けて掲載。", "FANZA/DMM商品情報APIを基礎データとして、掲載基準に基づく自動精査を通過した作品を掲載。")
-    index_html = re.sub(r"掲載作品\d+件のうち\d+件はメーカー公式.*?掲載しません。", f"掲載作品{len(works)}件。作品情報はFANZA/DMM商品情報APIを基礎に自動精査し、メーカー公式確認済み情報とAPI情報由来の記録を区別します。画像はAPIから取得した商品画像を使用します。", index_html)
+    index_html = re.sub(r"掲載作品\d+件のうち\d+件はメーカー公式.*?掲載しません。", f"掲載作品{len(works)}件。作品情報はFANZA/DMM商品情報APIを基礎に自動精査し、データ品質と技術的整合性を確認しています。画像はAPIから取得した商品画像を使用します。", index_html)
     index_html = re.sub(r"掲載作品\d+件", f"掲載作品{len(works)}件", index_html)
     index_path.write_text(index_html, encoding="utf-8")
     for page_path in ROOT.glob("*.html"):
@@ -452,10 +452,10 @@ def main():
 
     policy_path = ROOT / "editorial-policy.html"
     policy = policy_path.read_text(encoding="utf-8")
-    policy = re.sub(r"現行カタログは\d+件です。[^<]*区別します。", f"現行カタログは{len(works)}件です。FANZA/DMM商品情報API由来の作品はAPI情報に基づく掲載と明示し、メーカー公式個別ページ確認済みとは区別します。", policy)
+    policy = re.sub(r"現行カタログは\d+件です。[^<]*区別します。", f"現行カタログは{len(works)}件です。作品情報はFANZA/DMM商品情報APIから取得し、データ品質を自動チェックしています。", policy)
     policy = re.sub(r"現行カタログでは\d+件中\d+件がメーカー公式個別商品ページ確認、\d+件が公式一覧・発売日照合です。", f"現行カタログは{len(works)}件です。FANZA/DMM商品情報API由来の作品はAPI情報に基づく掲載と明示し、メーカー公式個別ページ確認済みとは区別します。", policy)
-    policy = policy.replace("原則として、メーカー公式の個別商品ページ上で作品名、出演者、品番、発売日を照合できる記録を公開します。", "FANZA/DMM商品情報APIを基本データとして利用し、作品名・出演者・品番・発売日・画像・販売URLの完全性、重複、発売状況、掲載基準を自動確認します。API情報由来の作品はその旨を明示し、メーカー公式確認済みとは表示しません。")
-    policy = policy.replace("公式個別商品ページの本文まで確認できた記録と、公式出演者一覧に掲載された個別商品リンクおよび公式発売日一覧を照合した記録は、作品ページ上で確認区分を分けています。", "公式個別商品ページ確認済みの記録、公式一覧照合の記録、FANZA/DMM商品情報API由来の記録は、作品ページ上で確認区分を分けています。")
+    policy = policy.replace("原則として、メーカー公式の個別商品ページ上で作品名、出演者、品番、発売日を照合できる記録を公開します。", "FANZA/DMM商品情報APIを基本データとして利用し、作品名・出演者・品番・発売日・画像・販売URLの完全性、重複、発売状況、掲載基準を自動確認します。人手によるメーカー公式ページとの照合作業は掲載条件としていません。")
+    policy = policy.replace("公式個別商品ページの本文まで確認できた記録と、公式出演者一覧に掲載された個別商品リンクおよび公式発売日一覧を照合した記録は、作品ページ上で確認区分を分けています。", "作品ページには、FANZA/DMM商品情報APIから取得した商品情報を表示します。")
     policy_path.write_text(policy, encoding="utf-8")
 
     sitemap_path = ROOT / "sitemap.html"
