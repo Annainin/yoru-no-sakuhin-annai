@@ -72,7 +72,10 @@
         "https://rebecca-web.com/detail.php?id=rebd_980",
         "https://rebecca-web.com/detail.php?id=rebd_876",
         "https://rebecca-web.com/detail.php?id=rebd_789"
-      ]
+      ],
+      "reading": "じゅりあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "ishihara-nozomi",
@@ -144,7 +147,10 @@
         "https://ideapocket.com/works/detail/IPZ652?page_from=actress&sys_code=27425",
         "https://ideapocket.com/works/detail/IPZ671?page_from=actress&sys_code=27425",
         "https://ideapocket.com/works/detail/IPZ686?page_from=actress&sys_code=27425"
-      ]
+      ],
+      "reading": "あいかみれい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "aisaka-haruna",
@@ -178,7 +184,10 @@
         "https://s1s1s1.com/actress/detail/827801?page=9",
         "https://s1s1s1.com/works/date",
         "https://s1s1s1.com/works/detail/SSIS870"
-      ]
+      ],
+      "reading": "なぎひかる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "shinozaki-saho",
@@ -226,7 +235,10 @@
       "verificationSources": [
         "https://moodyz.com/actress/detail/838922",
         "https://moodyz.com/works/detail/MIDA819"
-      ]
+      ],
+      "reading": "ひまり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "ashitaba-mitsuha",
@@ -288,7 +300,10 @@
       "verificationSources": [
         "https://s1s1s1.com/actress/detail/872700",
         "https://s1s1s1.com/works/detail/SNOS486"
-      ]
+      ],
+      "reading": "あおいすず",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "nakamori-nanami",
@@ -302,7 +317,10 @@
       "verificationSources": [
         "https://attackers.net/actress/detail/869426",
         "https://attackers.net/works/detail/ATID701"
-      ]
+      ],
+      "reading": "なかもりななみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "shido-rui",
@@ -384,7 +402,10 @@
       "verificationSources": [
         "https://moodyz.com/actress/detail/867863",
         "https://moodyz.com/works/detail/MNGS079"
-      ]
+      ],
+      "reading": "さつきなお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1082938",
@@ -397,7 +418,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1588plby00070"
-      ]
+      ],
+      "reading": "るなこらそん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1071601",
@@ -410,7 +434,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1534grmo00376"
-      ]
+      ],
+      "reading": "ささきさわ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1030492",
@@ -423,7 +450,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1489j99p00141"
-      ]
+      ],
+      "reading": "うえしまみつこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1088602",
@@ -468,7 +498,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vrkm01954"
-      ]
+      ],
+      "reading": "あおさかあおい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111138",
@@ -481,7 +514,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=juvr00326"
-      ]
+      ],
+      "reading": "かみやしいな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1069135",
@@ -494,7 +530,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1489j9900818b"
-      ]
+      ],
+      "reading": "きょうのみさ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104926",
@@ -523,7 +562,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1silk02101"
-      ]
+      ],
+      "reading": "つじさくら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111835",
@@ -536,7 +578,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=5050marr00017"
-      ]
+      ],
+      "reading": "みつこのは",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1076785",
@@ -549,7 +594,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1start00695"
-      ]
+      ],
+      "reading": "かみきれい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1079035",
@@ -562,7 +610,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1start00679"
-      ]
+      ],
+      "reading": "ほしのりこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116886",
@@ -575,7 +626,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sdam00188"
-      ]
+      ],
+      "reading": "ふじいちなつ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1065724",
@@ -588,7 +642,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=savr01287"
-      ]
+      ],
+      "reading": "おつありす",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099813",
@@ -601,7 +658,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_237nact00233"
-      ]
+      ],
+      "reading": "はなもりかほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104612",
@@ -614,7 +674,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_237nact00232"
-      ]
+      ],
+      "reading": "ゆきむらいつき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1093504",
@@ -627,7 +690,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_237nact00231"
-      ]
+      ],
+      "reading": "せおりん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1044468",
@@ -640,7 +706,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_237nact00229"
-      ]
+      ],
+      "reading": "しおかわかな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075463",
@@ -653,7 +722,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_237nact00227"
-      ]
+      ],
+      "reading": "みなはたふうか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1096631",
@@ -666,7 +738,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651y00486"
-      ]
+      ],
+      "reading": "えどがわもなか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1107264",
@@ -679,7 +754,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651y00478"
-      ]
+      ],
+      "reading": "あおばななみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1100952",
@@ -692,7 +770,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651hnf0900003"
-      ]
+      ],
+      "reading": "さかもとりお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083676",
@@ -705,7 +786,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=tksk00004"
-      ]
+      ],
+      "reading": "はやまさゆり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1034956",
@@ -718,7 +802,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=tksk00003"
-      ]
+      ],
+      "reading": "あやなりな（ななはらあかり）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-26225",
@@ -731,7 +818,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=savr01259"
-      ]
+      ],
+      "reading": "はたのゆい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1094286",
@@ -744,7 +834,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=rlmp00036"
-      ]
+      ],
+      "reading": "かのあも",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1105812",
@@ -757,7 +850,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ntrd00129"
-      ]
+      ],
+      "reading": "ほしなきほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1061348",
@@ -770,7 +866,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mvg00182"
-      ]
+      ],
+      "reading": "つばきりか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1044731",
@@ -783,7 +882,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mond00313"
-      ]
+      ],
+      "reading": "みずのゆうか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1078618",
@@ -796,7 +898,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mkmp00777"
-      ]
+      ],
+      "reading": "おざきえりか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1109243",
@@ -809,7 +914,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mibb00093"
-      ]
+      ],
+      "reading": "はづきなぎさ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1098305",
@@ -822,7 +930,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mibb00092"
-      ]
+      ],
+      "reading": "ゆいひな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092214",
@@ -835,7 +946,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mgmq00175"
-      ]
+      ],
+      "reading": "たちばなひなた",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1097130",
@@ -848,7 +962,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mdvr00461"
-      ]
+      ],
+      "reading": "しらとも（しらいわとも）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1106522",
@@ -861,7 +978,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=lucy00034"
-      ]
+      ],
+      "reading": "あいなあい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1097457",
@@ -874,7 +994,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=kymi00059"
-      ]
+      ],
+      "reading": "ともえひかり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1086583",
@@ -887,7 +1010,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=juyu00011"
-      ]
+      ],
+      "reading": "つきのゆりね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1112309",
@@ -900,7 +1026,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=hery00177"
-      ]
+      ],
+      "reading": "つきしろふゆか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092427",
@@ -913,7 +1042,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ekdv00838"
-      ]
+      ],
+      "reading": "きたおかかりん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1097985",
@@ -926,7 +1058,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=cemd00931"
-      ]
+      ],
+      "reading": "みのべさやか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101573",
@@ -939,7 +1074,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bhg00059"
-      ]
+      ],
+      "reading": "じょうがさきももせ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1093790",
@@ -952,7 +1090,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=avsa00472"
-      ]
+      ],
+      "reading": "おのさかゆいか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-27588",
@@ -965,7 +1106,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aldn00636"
-      ]
+      ],
+      "reading": "あいかわゆみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-23130",
@@ -978,7 +1122,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aldn00635"
-      ]
+      ],
+      "reading": "かわかみゆう（もりのしずく）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1020685",
@@ -991,7 +1138,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aldn00634"
-      ]
+      ],
+      "reading": "もりさわかな（いいおかかなこ）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1085063",
@@ -1004,7 +1154,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=agkc00001"
-      ]
+      ],
+      "reading": "あんどうはるの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1110209",
@@ -1017,7 +1170,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=55t3800078c"
-      ]
+      ],
+      "reading": "しみずゆあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083068",
@@ -1030,7 +1186,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=55t3800078b"
-      ]
+      ],
+      "reading": "ひびきれん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-20640",
@@ -1043,7 +1202,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=snos00705"
-      ]
+      ],
+      "reading": "なかむらみう",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092997",
@@ -1056,7 +1218,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=snos00563"
-      ]
+      ],
+      "reading": "くらきはな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115896",
@@ -1069,7 +1234,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=snos00558"
-      ]
+      ],
+      "reading": "ゆきのひな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1098949",
@@ -1082,7 +1250,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=royd00387"
-      ]
+      ],
+      "reading": "あんづあん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1053420",
@@ -1095,7 +1266,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=royd00385"
-      ]
+      ],
+      "reading": "たけうちゆき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1037291",
@@ -1108,7 +1282,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00594"
-      ]
+      ],
+      "reading": "いっしきももこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116487",
@@ -1121,7 +1298,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00590"
-      ]
+      ],
+      "reading": "みなせまなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1046237",
@@ -1134,7 +1314,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00589"
-      ]
+      ],
+      "reading": "あおいゆりか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1112548",
@@ -1147,7 +1330,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00587"
-      ]
+      ],
+      "reading": "すぎさきほのか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114925",
@@ -1160,7 +1346,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=oae00329"
-      ]
+      ],
+      "reading": "きりたにえま",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115852",
@@ -1173,7 +1362,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=oae00322"
-      ]
+      ],
+      "reading": "さいとうめい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099472",
@@ -1186,7 +1378,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=oae00320"
-      ]
+      ],
+      "reading": "せとかんな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116489",
@@ -1199,7 +1394,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=msaj00024"
-      ]
+      ],
+      "reading": "いしだまほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114126",
@@ -1212,7 +1410,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mism00471"
-      ]
+      ],
+      "reading": "あきかわひな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116490",
@@ -1225,7 +1426,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=khsk00005"
-      ]
+      ],
+      "reading": "しらいししょうこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1105375",
@@ -1238,7 +1442,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jur00945"
-      ]
+      ],
+      "reading": "たまいはるか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114770",
@@ -1251,7 +1458,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jur00943"
-      ]
+      ],
+      "reading": "ほうじょうみさと",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1107397",
@@ -1264,7 +1474,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jur00939"
-      ]
+      ],
+      "reading": "ゆうきかのは",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1057013",
@@ -1277,7 +1490,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00020"
-      ]
+      ],
+      "reading": "なかやまふみか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1100717",
@@ -1290,7 +1506,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00016"
-      ]
+      ],
+      "reading": "いちみやるい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115895",
@@ -1303,7 +1522,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00015"
-      ]
+      ],
+      "reading": "いくたみお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116486",
@@ -1316,7 +1538,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00014"
-      ]
+      ],
+      "reading": "くろせりお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1010958",
@@ -1329,7 +1554,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00006"
-      ]
+      ],
+      "reading": "こじまみなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1035622",
@@ -1342,7 +1570,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ipvr00405"
-      ]
+      ],
+      "reading": "にしみやゆめ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1112121",
@@ -1355,7 +1586,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1780vnhdb00010"
-      ]
+      ],
+      "reading": "かなでまあや",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108792",
@@ -1368,7 +1602,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1780vnhdb00009"
-      ]
+      ],
+      "reading": "ひびきあおい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1113769",
@@ -1381,7 +1618,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1780vnhdb00008"
-      ]
+      ],
+      "reading": "じゅんじゅん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1103705",
@@ -1394,7 +1634,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dsod00177"
-      ]
+      ],
+      "reading": "おとなしすず",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114927",
@@ -1407,7 +1650,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dsod00150"
-      ]
+      ],
+      "reading": "うづきめい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1061659",
@@ -1420,7 +1666,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dsod00144"
-      ]
+      ],
+      "reading": "ひめさきはな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1060141",
@@ -1433,7 +1682,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dsod00123"
-      ]
+      ],
+      "reading": "きのしたひまり（はなざわひまり）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1053537",
@@ -1446,7 +1698,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bebl00088"
-      ]
+      ],
+      "reading": "うえだみるきぃ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1076675",
@@ -1459,7 +1714,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aqula00153"
-      ]
+      ],
+      "reading": "あかりののか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1102531",
@@ -1472,7 +1730,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aquco00199"
-      ]
+      ],
+      "reading": "ささきかんな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083561",
@@ -1485,7 +1746,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=5642hodv22148"
-      ]
+      ],
+      "reading": "かみきあや（つくもよる）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1064600",
@@ -1602,7 +1866,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24ainod00023"
-      ]
+      ],
+      "reading": "うめみやあん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-23931",
@@ -1629,7 +1896,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24ainod00018"
-      ]
+      ],
+      "reading": "ななせゆうり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-12266",
@@ -1642,7 +1912,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24aibnd00007"
-      ]
+      ],
+      "reading": "はねだゆか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-23343",
@@ -1655,7 +1928,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24aibnd00006"
-      ]
+      ],
+      "reading": "あいぶらん（みついとわ）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-19412",
@@ -1668,7 +1944,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24aibnd00005"
-      ]
+      ],
+      "reading": "いいじまなつき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1001860",
@@ -1681,7 +1960,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24aiaad00007"
-      ]
+      ],
+      "reading": "なかのさやか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1001374",
@@ -1694,7 +1976,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24aiaad00005"
-      ]
+      ],
+      "reading": "いがわゆい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-20506",
@@ -1707,7 +1992,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24aiaad00002"
-      ]
+      ],
+      "reading": "たからべゆき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1086883",
@@ -1720,7 +2008,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_346rebd01093"
-      ]
+      ],
+      "reading": "たきもとしずは",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1078407",
@@ -1733,7 +2024,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_346rebd01092"
-      ]
+      ],
+      "reading": "くのひなの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1069697",
@@ -1746,7 +2040,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_346rebd01090"
-      ]
+      ],
+      "reading": "みなも",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1037663",
@@ -1759,7 +2056,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_346rebd01089"
-      ]
+      ],
+      "reading": "あかりつむぎ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115549",
@@ -1772,7 +2072,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jura00230"
-      ]
+      ],
+      "reading": "かみたかなりみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115155",
@@ -1785,7 +2088,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jura00229"
-      ]
+      ],
+      "reading": "ゆみかわしおな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116197",
@@ -1798,7 +2104,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jrze00340"
-      ]
+      ],
+      "reading": "くどうひなの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116199",
@@ -1811,7 +2120,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jrze00339"
-      ]
+      ],
+      "reading": "やまたけゆみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116198",
@@ -1824,7 +2136,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jrze00338"
-      ]
+      ],
+      "reading": "たかみねらん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116200",
@@ -1837,7 +2152,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jrze00337"
-      ]
+      ],
+      "reading": "ほんだみつか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1113797",
@@ -1850,7 +2168,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086iro00065"
-      ]
+      ],
+      "reading": "えなみみさこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114701",
@@ -1863,7 +2184,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086euud00095"
-      ]
+      ],
+      "reading": "はるたかなん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1103541",
@@ -1876,7 +2200,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aarm00380"
-      ]
+      ],
+      "reading": "ひろせみゆ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1094004",
@@ -1889,7 +2216,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=433neo00960"
-      ]
+      ],
+      "reading": "はづきかのん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101619",
@@ -1902,7 +2232,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=433neo00861"
-      ]
+      ],
+      "reading": "あさくらゆら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116193",
@@ -1915,7 +2248,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1jimmy00018"
-      ]
+      ],
+      "reading": "ふじさわなみえ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115518",
@@ -1928,7 +2264,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1jimmy00016"
-      ]
+      ],
+      "reading": "もりしたなおみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083586",
@@ -1941,7 +2280,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1globl00001"
-      ]
+      ],
+      "reading": "えれな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1064154",
@@ -1954,7 +2296,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1fthtd00247"
-      ]
+      ],
+      "reading": "つきのかすみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1079605",
@@ -1967,7 +2312,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1fthtd00233"
-      ]
+      ],
+      "reading": "みやぎりえ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1072395",
@@ -1980,7 +2328,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1fns00277"
-      ]
+      ],
+      "reading": "つばさまい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1094541",
@@ -1993,7 +2344,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1fns00259"
-      ]
+      ],
+      "reading": "みさきそのか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1090262",
@@ -2006,7 +2360,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vrkm01970"
-      ]
+      ],
+      "reading": "あいせみな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-28271",
@@ -2032,7 +2389,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1ienfe47402"
-      ]
+      ],
+      "reading": "はるのるる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1088058",
@@ -2045,7 +2405,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1akdl00376"
-      ]
+      ],
+      "reading": "おとはみすず",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1077136",
@@ -2058,7 +2421,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00067"
-      ]
+      ],
+      "reading": "めぐろひなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1073338",
@@ -2071,7 +2437,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00066"
-      ]
+      ],
+      "reading": "かみさかめい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1070843",
@@ -2084,7 +2453,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00065"
-      ]
+      ],
+      "reading": "みづきめい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1079121",
@@ -2097,7 +2469,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00064"
-      ]
+      ],
+      "reading": "みすみれい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1063728",
@@ -2110,7 +2485,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00063"
-      ]
+      ],
+      "reading": "みさきさくら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1062051",
@@ -2123,7 +2501,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00060"
-      ]
+      ],
+      "reading": "まえのなな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1088706",
@@ -2136,7 +2517,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00050"
-      ]
+      ],
+      "reading": "みさきおと",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1090689",
@@ -2149,7 +2533,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173spsc00046"
-      ]
+      ],
+      "reading": "あめみめあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1073267",
@@ -2162,7 +2549,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_173gigp00052"
-      ]
+      ],
+      "reading": "みたさくら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075829",
@@ -2175,7 +2565,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1start00678"
-      ]
+      ],
+      "reading": "こいぶちももな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104833",
@@ -2188,7 +2581,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1start00645"
-      ]
+      ],
+      "reading": "おがさわらなの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116350",
@@ -2201,7 +2597,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sods00103"
-      ]
+      ],
+      "reading": "つるさきくるみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114307",
@@ -2214,7 +2613,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sdnm00575"
-      ]
+      ],
+      "reading": "しぶやつき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115162",
@@ -2227,7 +2629,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sdnm00574"
-      ]
+      ],
+      "reading": "ながおあかね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108463",
@@ -2240,7 +2645,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1favr00015"
-      ]
+      ],
+      "reading": "こいずみくみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116472",
@@ -2253,7 +2661,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1758jjgg00014"
-      ]
+      ],
+      "reading": "たなかしほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1006297",
@@ -2266,7 +2677,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sace00024ai"
-      ]
+      ],
+      "reading": "にしなももか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116673",
@@ -2279,7 +2693,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651kist0900004"
-      ]
+      ],
+      "reading": "みずきさな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1103696",
@@ -2292,7 +2709,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651hnf0900002"
-      ]
+      ],
+      "reading": "ひろいうみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1064397",
@@ -2305,7 +2725,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1489j9900816a"
-      ]
+      ],
+      "reading": "しょうのみつよ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1015274",
@@ -2318,7 +2741,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=gml00771"
-      ]
+      ],
+      "reading": "ふじしたりか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1078408",
@@ -2331,7 +2757,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sun00079a"
-      ]
+      ],
+      "reading": "とみおかありさ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1096367",
@@ -2344,7 +2773,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vrprd00235"
-      ]
+      ],
+      "reading": "ぜんばまみましろまみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1096780",
@@ -2357,7 +2789,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=sykh00204"
-      ]
+      ],
+      "reading": "まつざかつぐみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1063408",
@@ -2370,7 +2805,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=sykh00203"
-      ]
+      ],
+      "reading": "みなみのそら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1097983",
@@ -2383,7 +2821,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=myba00101"
-      ]
+      ],
+      "reading": "よりもとしおり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1042314",
@@ -2396,7 +2837,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=hoks00243"
-      ]
+      ],
+      "reading": "いずみりおん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1057344",
@@ -2409,7 +2853,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=hoks00242"
-      ]
+      ],
+      "reading": "なかじょうあおい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1063016",
@@ -2422,7 +2869,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=hhkl00270"
-      ]
+      ],
+      "reading": "ふじたこずえ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1078181",
@@ -2435,7 +2885,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=hale00083"
-      ]
+      ],
+      "reading": "るかわはるか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075066",
@@ -2448,7 +2901,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_491tenn00056"
-      ]
+      ],
+      "reading": "くるみさくら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101354",
@@ -2461,7 +2917,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_491kdmn00060"
-      ]
+      ],
+      "reading": "たにだかりな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1055816",
@@ -2474,7 +2933,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1133otin00031"
-      ]
+      ],
+      "reading": "もなみすず",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108590",
@@ -2487,7 +2949,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=fstu00037"
-      ]
+      ],
+      "reading": "しいなきき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1084337",
@@ -2500,7 +2965,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=crnx00408"
-      ]
+      ],
+      "reading": "はるなのあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1051394",
@@ -2513,7 +2981,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bonu00049"
-      ]
+      ],
+      "reading": "やませみき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075010",
@@ -2526,7 +2997,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bitu00002"
-      ]
+      ],
+      "reading": "ししどりほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1043123",
@@ -2539,7 +3013,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=atya00049"
-      ]
+      ],
+      "reading": "ありむらのぞみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1002043",
@@ -2552,7 +3029,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vod00067"
-      ]
+      ],
+      "reading": "ともだあやか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092429",
@@ -2565,7 +3045,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vema00270"
-      ]
+      ],
+      "reading": "おのりんか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108601",
@@ -2578,7 +3061,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pred00912"
-      ]
+      ],
+      "reading": "たむらかな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1065327",
@@ -2591,7 +3077,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pred00910"
-      ]
+      ],
+      "reading": "ありおかみう",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1051794",
@@ -2604,7 +3093,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pppe00467"
-      ]
+      ],
+      "reading": "ねおあかり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1087324",
@@ -2617,7 +3109,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pppe00466"
-      ]
+      ],
+      "reading": "ごじょうれん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1019323",
@@ -2630,7 +3125,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mimk00301"
-      ]
+      ],
+      "reading": "ゆめのあいか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1061586",
@@ -2643,7 +3141,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mikr00139"
-      ]
+      ],
+      "reading": "もりひなこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116400",
@@ -2656,7 +3157,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00922"
-      ]
+      ],
+      "reading": "あいざわあい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108595",
@@ -2669,7 +3173,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00900"
-      ]
+      ],
+      "reading": "こいかわこもも",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1096172",
@@ -2682,7 +3189,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00897"
-      ]
+      ],
+      "reading": "いずみももか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1096999",
@@ -2695,7 +3205,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00894"
-      ]
+      ],
+      "reading": "しのまゆ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1042129",
@@ -2708,7 +3221,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00893"
-      ]
+      ],
+      "reading": "ななさわみあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108973",
@@ -2735,7 +3251,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00867"
-      ]
+      ],
+      "reading": "かなでたまき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114819",
@@ -2748,7 +3267,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00230"
-      ]
+      ],
+      "reading": "なぎあすか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115628",
@@ -2761,7 +3283,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00229"
-      ]
+      ],
+      "reading": "とわひかる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114134",
@@ -2774,7 +3299,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00228"
-      ]
+      ],
+      "reading": "しらとすずか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099929",
@@ -2787,7 +3315,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00227"
-      ]
+      ],
+      "reading": "わかなつき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108605",
@@ -2800,7 +3331,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00225"
-      ]
+      ],
+      "reading": "だんれいな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1078009",
@@ -2813,7 +3347,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00224"
-      ]
+      ],
+      "reading": "とつきるいさ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1100674",
@@ -2826,7 +3363,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00223"
-      ]
+      ],
+      "reading": "おおたにふたば",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1813",
@@ -2839,7 +3379,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ka02005ai"
-      ]
+      ],
+      "reading": "ひじりさやか（もりたなお）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1084796",
@@ -2852,7 +3395,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=hmn00933"
-      ]
+      ],
+      "reading": "いつかいちめい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1082669",
@@ -2865,7 +3411,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=fpre00251"
-      ]
+      ],
+      "reading": "きくのらん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116401",
@@ -2878,7 +3427,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ebwh00398"
-      ]
+      ],
+      "reading": "ほしのくりすてぃーな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092578",
@@ -2891,7 +3443,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ebwh00396"
-      ]
+      ],
+      "reading": "きよみやとあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115631",
@@ -2904,7 +3459,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ebwh00388"
-      ]
+      ],
+      "reading": "はせがわゆきね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092211",
@@ -2917,7 +3475,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dvrt00082"
-      ]
+      ],
+      "reading": "あだちゆり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1091790",
@@ -2930,7 +3491,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dvmm00474"
-      ]
+      ],
+      "reading": "こさかひまり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1072848",
@@ -2956,7 +3520,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1vrnc00116"
-      ]
+      ],
+      "reading": "くるすゆき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1046723",
@@ -2969,7 +3536,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sbgvr00029"
-      ]
+      ],
+      "reading": "みなづきひかる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1065525",
@@ -2982,7 +3552,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vrkm01969"
-      ]
+      ],
+      "reading": "たかせりな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1103086",
@@ -2995,7 +3568,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=nkwmr00039"
-      ]
+      ],
+      "reading": "あきづきまりな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1102740",
@@ -3008,7 +3584,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mdvr00460"
-      ]
+      ],
+      "reading": "ましろさな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083740",
@@ -3021,7 +3600,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1780vdmtm00001"
-      ]
+      ],
+      "reading": "あいかわさき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1103452",
@@ -3034,7 +3616,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1780gptpj00038"
-      ]
+      ],
+      "reading": "もものまりな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1027558",
@@ -3047,7 +3632,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1780gjscj00002"
-      ]
+      ],
+      "reading": "みさきかんな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1056220",
@@ -3060,7 +3648,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1711docm00006"
-      ]
+      ],
+      "reading": "あまかわそら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1067504",
@@ -3073,7 +3664,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1664kir00082"
-      ]
+      ],
+      "reading": "おおはらりお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-26452",
@@ -3100,7 +3694,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_005rbc00164ai"
-      ]
+      ],
+      "reading": "つきのひめ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1548",
@@ -3113,7 +3710,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=84rdamd00027ai"
-      ]
+      ],
+      "reading": "しんどうゆみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1110837",
@@ -3126,7 +3726,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=59hez00945"
-      ]
+      ],
+      "reading": "なるみこゆき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1073408",
@@ -3139,7 +3742,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=59hez00940"
-      ]
+      ],
+      "reading": "るう（とつかるう）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1094629",
@@ -3152,7 +3758,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=kiwvr00934"
-      ]
+      ],
+      "reading": "くろさきはな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116614",
@@ -3165,7 +3774,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sdnm00572"
-      ]
+      ],
+      "reading": "かんだみわ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1102575",
@@ -3178,7 +3790,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sdjs00391"
-      ]
+      ],
+      "reading": "もりやよしの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116009",
@@ -3191,7 +3806,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sdam00187"
-      ]
+      ],
+      "reading": "しらはねすぅ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1078496",
@@ -3204,7 +3822,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1489j9900814b"
-      ]
+      ],
+      "reading": "わかつきめぐみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-26762",
@@ -3217,7 +3838,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sace00022ai"
-      ]
+      ],
+      "reading": "よこやまみゆき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1071048",
@@ -3230,7 +3854,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1namh00083"
-      ]
+      ],
+      "reading": "みずはらみその",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1064143",
@@ -3243,7 +3870,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=savr01263"
-      ]
+      ],
+      "reading": "さつきえな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1089408",
@@ -3256,7 +3886,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651y00472"
-      ]
+      ],
+      "reading": "やもりわかな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092903",
@@ -3269,7 +3902,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651kist0900003"
-      ]
+      ],
+      "reading": "ましろりま",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1035931",
@@ -3282,7 +3918,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sun00078a"
-      ]
+      ],
+      "reading": "たまきくるみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111017",
@@ -3295,7 +3934,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=xvsr00913"
-      ]
+      ],
+      "reading": "ももじりうらら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1095604",
@@ -3308,7 +3950,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=tksk00001"
-      ]
+      ],
+      "reading": "しらゆきみつき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1025436",
@@ -3321,7 +3966,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=nsfs00533"
-      ]
+      ],
+      "reading": "にしだかりな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1106360",
@@ -3334,7 +3982,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=nsfs00532"
-      ]
+      ],
+      "reading": "もりかおり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1054439",
@@ -3347,7 +3998,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mvg00180"
-      ]
+      ],
+      "reading": "きさきひかり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092663",
@@ -3360,7 +4014,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mond00312"
-      ]
+      ],
+      "reading": "なかさきゆきね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083282",
@@ -3373,7 +4030,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mgmj00087"
-      ]
+      ],
+      "reading": "とうかゆうり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099160",
@@ -3386,7 +4046,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_237hdka00337"
-      ]
+      ],
+      "reading": "はづきほなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1089768",
@@ -3399,7 +4062,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1711maan01203"
-      ]
+      ],
+      "reading": "あまみやひびき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1017139",
@@ -3412,7 +4078,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=gvh00903"
-      ]
+      ],
+      "reading": "はすみくれあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1085628",
@@ -3425,7 +4094,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=cemd00927"
-      ]
+      ],
+      "reading": "くろしまれい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1097645",
@@ -3438,7 +4110,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=cemd00926"
-      ]
+      ],
+      "reading": "ひなたゆな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1066647",
@@ -3451,7 +4126,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=cemd00924"
-      ]
+      ],
+      "reading": "おうさかひとみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1094422",
@@ -3464,7 +4142,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=basj00053"
-      ]
+      ],
+      "reading": "たまきかおり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1057476",
@@ -3477,7 +4158,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bacj00201"
-      ]
+      ],
+      "reading": "ひろせなるみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1089485",
@@ -3490,7 +4174,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aldn00632"
-      ]
+      ],
+      "reading": "もりあやみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1033869",
@@ -3503,7 +4190,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aldn00631"
-      ]
+      ],
+      "reading": "ささはらゆり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1107691",
@@ -3516,7 +4206,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=uman00019"
-      ]
+      ],
+      "reading": "とよたれいか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115352",
@@ -3529,7 +4222,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=snos00529"
-      ]
+      ],
+      "reading": "つじさらさ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1008965",
@@ -3542,7 +4238,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=snos00513"
-      ]
+      ],
+      "reading": "おくださき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1071155",
@@ -3555,7 +4254,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=snos00494"
-      ]
+      ],
+      "reading": "かえでふうあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1006092",
@@ -3568,7 +4270,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00595"
-      ]
+      ],
+      "reading": "きりおかさつき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116157",
@@ -3581,7 +4286,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00585"
-      ]
+      ],
+      "reading": "こうだきほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1071241",
@@ -3594,7 +4302,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00584"
-      ]
+      ],
+      "reading": "せおれいこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1110838",
@@ -3607,7 +4318,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00583"
-      ]
+      ],
+      "reading": "いなもりみやび",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1074401",
@@ -3620,7 +4334,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00582"
-      ]
+      ],
+      "reading": "よしながとうこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116156",
@@ -3633,7 +4350,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00444"
-      ]
+      ],
+      "reading": "よしのみずほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075254",
@@ -3646,7 +4366,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=kiwvr00933"
-      ]
+      ],
+      "reading": "はなやぎあんな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1059227",
@@ -3659,7 +4382,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jur00927"
-      ]
+      ],
+      "reading": "きのしたりりこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1113103",
@@ -3672,7 +4398,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00019"
-      ]
+      ],
+      "reading": "やまだゆり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116155",
@@ -3685,7 +4414,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00018"
-      ]
+      ],
+      "reading": "いのうえしおり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1041897",
@@ -3698,7 +4430,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=jqj00009"
-      ]
+      ],
+      "reading": "じんぐうじなお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115354",
@@ -3711,7 +4446,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=idpc00041"
-      ]
+      ],
+      "reading": "ゆんすあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1105546",
@@ -3724,7 +4462,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00514"
-      ]
+      ],
+      "reading": "ちばゆうか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1088749",
@@ -3737,7 +4478,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00513"
-      ]
+      ],
+      "reading": "いっしきさら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116471",
@@ -3750,7 +4494,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00512"
-      ]
+      ],
+      "reading": "あいざわゆうは",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1093154",
@@ -3763,7 +4510,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00510"
-      ]
+      ],
+      "reading": "あかねうらら（にかいどううらら）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1102921",
@@ -3776,7 +4526,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00509"
-      ]
+      ],
+      "reading": "おぐりみさお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104322",
@@ -3789,7 +4542,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00508"
-      ]
+      ],
+      "reading": "つきのことね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1107670",
@@ -3802,7 +4558,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00506"
-      ]
+      ],
+      "reading": "しらいしせいら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1107859",
@@ -3815,7 +4574,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00505"
-      ]
+      ],
+      "reading": "さのあきほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1030864",
@@ -3828,7 +4590,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00504"
-      ]
+      ],
+      "reading": "よしざわゆき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1077065",
@@ -3841,7 +4606,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00502"
-      ]
+      ],
+      "reading": "なぎさひかる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1098550",
@@ -3854,7 +4622,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_283pmft00500"
-      ]
+      ],
+      "reading": "うらがみひのり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1051459",
@@ -3867,7 +4638,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1607htubo00234"
-      ]
+      ],
+      "reading": "とうあことね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1110674",
@@ -3880,7 +4654,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1607htubo00233"
-      ]
+      ],
+      "reading": "つきもとあすか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1103438",
@@ -3893,7 +4670,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1607htubo00232"
-      ]
+      ],
+      "reading": "つかはらかえで",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1109070",
@@ -3906,7 +4686,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1607htubo00231"
-      ]
+      ],
+      "reading": "なかじまみなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-12565",
@@ -3919,7 +4702,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1607htubo00229"
-      ]
+      ],
+      "reading": "こうだりり（こうだみり、いわしたみき）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1059940",
@@ -3932,7 +4718,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1607htubo00227"
-      ]
+      ],
+      "reading": "たどころゆり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111018",
@@ -3945,7 +4734,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1607htubo00226"
-      ]
+      ],
+      "reading": "せいのみより",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108497",
@@ -3958,7 +4750,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1601hfc00044"
-      ]
+      ],
+      "reading": "かたおかゆう",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1064392",
@@ -3971,7 +4766,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dsod00140"
-      ]
+      ],
+      "reading": "くりやまりお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1093156",
@@ -3984,7 +4782,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dsod00103"
-      ]
+      ],
+      "reading": "なみなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111132",
@@ -3997,7 +4798,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bokd00323"
-      ]
+      ],
+      "reading": "くるみもえ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-6407",
@@ -4010,7 +4814,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aidvprn00018"
-      ]
+      ],
+      "reading": "さかしたまい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-9141",
@@ -4023,7 +4830,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aidvdps00869"
-      ]
+      ],
+      "reading": "あかねほたる（あきつきあんな）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-10208",
@@ -4036,7 +4846,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aidvdps00798"
-      ]
+      ],
+      "reading": "のあ（とりごえのあ）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-16322",
@@ -4049,7 +4862,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aidvdps00705"
-      ]
+      ],
+      "reading": "しょうだちさと",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-15908",
@@ -4062,7 +4878,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aidvdps00678"
-      ]
+      ],
+      "reading": "よーこ（かえで）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1008769",
@@ -4075,7 +4894,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=achj00105"
-      ]
+      ],
+      "reading": "まききょうこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-22574",
@@ -4088,7 +4910,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=achj00104"
-      ]
+      ],
+      "reading": "めぐり（ふじうらめぐ）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075774",
@@ -4101,7 +4926,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1noskn00106"
-      ]
+      ],
+      "reading": "ゆらかな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1018061",
@@ -4114,7 +4942,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=15ymdd00026ai"
-      ]
+      ],
+      "reading": "まりあけいこえまにえる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1015450",
@@ -4127,7 +4958,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=15ymdd00010ai"
-      ]
+      ],
+      "reading": "ありすくりすてぃーん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1009783",
@@ -4140,7 +4974,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=15jmd00104ai"
-      ]
+      ],
+      "reading": "みずさわまお（ながさわまおみ）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1020682",
@@ -4153,7 +4990,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=15jmd00103ai"
-      ]
+      ],
+      "reading": "さいきゆあ（たけざきゆりな）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1019602",
@@ -4166,7 +5006,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=15jmd00102ai"
-      ]
+      ],
+      "reading": "さくらいあゆ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1110365",
@@ -4179,7 +5022,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=urvrsp00648"
-      ]
+      ],
+      "reading": "ふじさきそあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1090733",
@@ -4192,7 +5038,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=parathd04602"
-      ]
+      ],
+      "reading": "きりたにすずね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1069634",
@@ -4205,7 +5054,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_346rebd01087"
-      ]
+      ],
+      "reading": "あゆみりょう",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-27093",
@@ -4218,7 +5070,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1489j99p00138"
-      ]
+      ],
+      "reading": "えんじょうひとみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101259",
@@ -4231,7 +5086,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086xmom00127"
-      ]
+      ],
+      "reading": "みさきひかり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108586",
@@ -4244,7 +5102,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jura00228"
-      ]
+      ],
+      "reading": "いしかわみすず",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115161",
@@ -4257,7 +5118,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jura00226"
-      ]
+      ],
+      "reading": "ましろゆりね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115913",
@@ -4270,7 +5134,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jrze00336"
-      ]
+      ],
+      "reading": "すだひろみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115914",
@@ -4283,7 +5150,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jrze00335"
-      ]
+      ],
+      "reading": "おおつきみのり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115912",
@@ -4296,7 +5166,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_086jrze00334"
-      ]
+      ],
+      "reading": "はなぞのみつこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1091938",
@@ -4309,7 +5182,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1mist54104"
-      ]
+      ],
+      "reading": "みこしばみか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1049688",
@@ -4322,7 +5198,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1mist54103"
-      ]
+      ],
+      "reading": "すぎさきみさき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1103087",
@@ -4335,7 +5214,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1mist54102"
-      ]
+      ],
+      "reading": "おぐらみきね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1035406",
@@ -4348,7 +5230,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1mist54101"
-      ]
+      ],
+      "reading": "なるさわひなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101467",
@@ -4361,7 +5246,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1koja00076"
-      ]
+      ],
+      "reading": "おぐらひかり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111811",
@@ -4388,7 +5276,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1hbad00746"
-      ]
+      ],
+      "reading": "ななみみう",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1106590",
@@ -4401,7 +5292,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1fns00275"
-      ]
+      ],
+      "reading": "こうきみあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1112624",
@@ -4414,7 +5308,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1fns00272"
-      ]
+      ],
+      "reading": "かしわぎしずく",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1076817",
@@ -4427,7 +5324,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pxvr00542"
-      ]
+      ],
+      "reading": "すみすみれ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1026090",
@@ -4440,7 +5340,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=dpvr00059"
-      ]
+      ],
+      "reading": "いのうえあやこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092426",
@@ -4453,7 +5356,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=atvr00076"
-      ]
+      ],
+      "reading": "えびさきあお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1036352",
@@ -4466,7 +5372,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vrkm01956"
-      ]
+      ],
+      "reading": "にいむらあかり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1087774",
@@ -4479,7 +5388,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=parathd04606"
-      ]
+      ],
+      "reading": "おおとりかれん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1090885",
@@ -4492,7 +5404,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=parathd04601"
-      ]
+      ],
+      "reading": "すみかわみはな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1013499",
@@ -4505,7 +5420,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mrec00016"
-      ]
+      ],
+      "reading": "すのはらみき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-17145",
@@ -4518,7 +5436,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=awt00052ai"
-      ]
+      ],
+      "reading": "えなみりゅう（りゅう）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-11238",
@@ -4531,7 +5452,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=awt00046ai"
-      ]
+      ],
+      "reading": "とうまゆき（さくらいまみ）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116358",
@@ -4544,7 +5468,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=55fays00019"
-      ]
+      ],
+      "reading": "たかなしりん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083217",
@@ -4557,7 +5484,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1start00675"
-      ]
+      ],
+      "reading": "しばさきはる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101476",
@@ -4570,7 +5500,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1dldss00574"
-      ]
+      ],
+      "reading": "いまいみゆ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1113319",
@@ -4583,7 +5516,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1dldss00573"
-      ]
+      ],
+      "reading": "みやうえゆいか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1028195",
@@ -4596,7 +5532,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1dldss00571"
-      ]
+      ],
+      "reading": "たにはらのぞみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115024",
@@ -4609,7 +5548,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1dldss00569"
-      ]
+      ],
+      "reading": "へんみなお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1073977",
@@ -4622,7 +5564,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_796san00510"
-      ]
+      ],
+      "reading": "みやにしひかる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1044544",
@@ -4635,7 +5580,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1757olm00381e"
-      ]
+      ],
+      "reading": "いちじょうみお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099301",
@@ -4648,7 +5596,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ajvr00336"
-      ]
+      ],
+      "reading": "さくらゆの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116031",
@@ -4661,7 +5612,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=71gas00550"
-      ]
+      ],
+      "reading": "ひめみやうた",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1083816",
@@ -4674,7 +5628,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=59dht01373"
-      ]
+      ],
+      "reading": "ありすかなう",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1074816",
@@ -4687,7 +5644,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=59dht01372"
-      ]
+      ],
+      "reading": "たなかななみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1017135",
@@ -4700,7 +5660,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=59dht01371"
-      ]
+      ],
+      "reading": "すずきまゆ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-4931",
@@ -4713,7 +5676,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=47jf00724"
-      ]
+      ],
+      "reading": "ことのゆうか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1109081",
@@ -4726,7 +5692,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=13dsvr02052"
-      ]
+      ],
+      "reading": "ななせたずね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101001",
@@ -4739,7 +5708,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=savr01247"
-      ]
+      ],
+      "reading": "まるもれあ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116163",
@@ -4752,7 +5724,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1758jjgg00013"
-      ]
+      ],
+      "reading": "きたがわひな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075824",
@@ -4765,7 +5740,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651kist0900002"
-      ]
+      ],
+      "reading": "たちばなきょうか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1071712",
@@ -4778,7 +5756,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651hnf0800002"
-      ]
+      ],
+      "reading": "すめらぎゆず",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075675",
@@ -4791,7 +5772,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1489j9900813a"
-      ]
+      ],
+      "reading": "すえひろじゅん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1085922",
@@ -4804,7 +5788,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=5050marr00016"
-      ]
+      ],
+      "reading": "うるきさらら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104855",
@@ -4817,7 +5804,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ymds00343"
-      ]
+      ],
+      "reading": "さとうめる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1091797",
@@ -4830,7 +5820,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vrprd00230"
-      ]
+      ],
+      "reading": "うさみすい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1085754",
@@ -4843,7 +5836,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=smok00050"
-      ]
+      ],
+      "reading": "ここのいすなお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1047611",
@@ -4856,7 +5852,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mvg00179"
-      ]
+      ],
+      "reading": "くろかわすみれ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1097485",
@@ -4869,7 +5868,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mopp00130"
-      ]
+      ],
+      "reading": "くどうゆり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1095802",
@@ -4882,7 +5884,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mooc00034"
-      ]
+      ],
+      "reading": "こはくひな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1053857",
@@ -4895,7 +5900,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ktb00125"
-      ]
+      ],
+      "reading": "こうめえな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1107857",
@@ -4908,7 +5916,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=hoks00241"
-      ]
+      ],
+      "reading": "まみやゆい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1020511",
@@ -4921,7 +5932,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787mcsr10002"
-      ]
+      ],
+      "reading": "ゆつかちはや",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-14128",
@@ -4934,7 +5948,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787mcsr10001"
-      ]
+      ],
+      "reading": "ひのひかり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1011992",
@@ -4947,7 +5964,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787mcsr08603"
-      ]
+      ],
+      "reading": "ほんじょうひとみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1014547",
@@ -4960,7 +5980,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787mcsr06703"
-      ]
+      ],
+      "reading": "ささのはるか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1013063",
@@ -4973,7 +5996,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787mcsr06702"
-      ]
+      ],
+      "reading": "こうさかみお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-19133",
@@ -4986,7 +6012,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787mcsr06701"
-      ]
+      ],
+      "reading": "やなぎだやよい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1053033",
@@ -4999,7 +6028,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787jksr43702"
-      ]
+      ],
+      "reading": "さがらゆりこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1057921",
@@ -5012,7 +6044,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787jksr43701"
-      ]
+      ],
+      "reading": "かねさきみゆ（あいのれいあさみせな）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1055004",
@@ -5025,7 +6060,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787jksr43302"
-      ]
+      ],
+      "reading": "まえだいろは",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1047378",
@@ -5038,7 +6076,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1787jksr43301"
-      ]
+      ],
+      "reading": "なつはらゆい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116084",
@@ -5051,7 +6092,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1738byna00004"
-      ]
+      ],
+      "reading": "きゃしーらいと",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1078210",
@@ -5064,7 +6108,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1738byna00003"
-      ]
+      ],
+      "reading": "るるらぶ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111977",
@@ -5077,7 +6124,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1738byna00002"
-      ]
+      ],
+      "reading": "ぶるーえんじぇる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1033806",
@@ -5090,7 +6140,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1738byna00001"
-      ]
+      ],
+      "reading": "あきらろーど",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1049662",
@@ -5103,7 +6156,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1738byfb00003"
-      ]
+      ],
+      "reading": "ありーなくろふと",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1065567",
@@ -5116,7 +6172,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1738byfb00002"
-      ]
+      ],
+      "reading": "ごーるでぃぐろっく",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1024240",
@@ -5129,7 +6188,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1738byfb00001"
-      ]
+      ],
+      "reading": "しゃねるぷれすとん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1112625",
@@ -5142,7 +6204,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1711maan01204"
-      ]
+      ],
+      "reading": "くろさわななみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-25223",
@@ -5155,7 +6220,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=gml00765"
-      ]
+      ],
+      "reading": "なかもりれいこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108600",
@@ -5168,7 +6236,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=fjin00177"
-      ]
+      ],
+      "reading": "はるかわゆの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1087778",
@@ -5181,7 +6252,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=crvr00424"
-      ]
+      ],
+      "reading": "つきのえすい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1102910",
@@ -5194,7 +6268,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=crnx00400"
-      ]
+      ],
+      "reading": "ひいずみまいか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104902",
@@ -5207,7 +6284,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aed00268"
-      ]
+      ],
+      "reading": "あおばこなつ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099307",
@@ -5220,7 +6300,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=2dje00090"
-      ]
+      ],
+      "reading": "まのいのり（まきたいのり）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1098399",
@@ -5233,7 +6316,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24ped00050"
-      ]
+      ],
+      "reading": "いといるか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099574",
@@ -5246,7 +6332,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=24nhd00011"
-      ]
+      ],
+      "reading": "あだちみお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1044099",
@@ -5259,7 +6348,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=yuj00080"
-      ]
+      ],
+      "reading": "みそのわか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1069952",
@@ -5272,7 +6364,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=waaa00719"
-      ]
+      ],
+      "reading": "あらいりま",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1015559",
@@ -5285,7 +6380,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vod00066"
-      ]
+      ],
+      "reading": "てらしましほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1032130",
@@ -5298,7 +6396,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mikr00135"
-      ]
+      ],
+      "reading": "ささきあき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111973",
@@ -5311,7 +6412,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00885"
-      ]
+      ],
+      "reading": "あいねさな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1060677",
@@ -5324,7 +6428,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mida00876"
-      ]
+      ],
+      "reading": "おのりっか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-2843",
@@ -5337,7 +6444,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=kr09145ai"
-      ]
+      ],
+      "reading": "きたむらうるか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-3989",
@@ -5350,7 +6460,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ka01769ai"
-      ]
+      ],
+      "reading": "てらだやよい",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-2383",
@@ -5363,7 +6476,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ka01480ai"
-      ]
+      ],
+      "reading": "たむらかおり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1109952",
@@ -5376,7 +6492,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=juvr00322"
-      ]
+      ],
+      "reading": "みひななみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116011",
@@ -5389,7 +6508,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=juta00202"
-      ]
+      ],
+      "reading": "きたおかみゆき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1115212",
@@ -5402,7 +6524,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=idpc00039"
-      ]
+      ],
+      "reading": "おおはられいな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116037",
@@ -5415,7 +6540,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=idpc00034"
-      ]
+      ],
+      "reading": "みさきゆずは",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1096632",
@@ -5428,7 +6556,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1758pmgg00036"
-      ]
+      ],
+      "reading": "ひめのじゅり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1098547",
@@ -5441,7 +6572,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_113tameg00011"
-      ]
+      ],
+      "reading": "はなみやきょうこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1081592",
@@ -5454,7 +6588,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_113tameg00006"
-      ]
+      ],
+      "reading": "かなであや",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104929",
@@ -5467,7 +6604,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_113ps00135"
-      ]
+      ],
+      "reading": "さかいもか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104927",
@@ -5480,7 +6620,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_113horo00001"
-      ]
+      ],
+      "reading": "さくらばももな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1114928",
@@ -5493,7 +6636,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=fpre00247"
-      ]
+      ],
+      "reading": "つるぎせれん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1075460",
@@ -5506,7 +6652,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aqumam00050"
-      ]
+      ],
+      "reading": "たましろかほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1092210",
@@ -5519,7 +6668,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aqula00150"
-      ]
+      ],
+      "reading": "かわむらまなみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1077520",
@@ -5532,7 +6684,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=5642hodv22136"
-      ]
+      ],
+      "reading": "つくしさくら（つくもめい）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1108798",
@@ -5558,7 +6713,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406mmraa00405"
-      ]
+      ],
+      "reading": "おうかゆいみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1110548",
@@ -5571,7 +6729,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406mbraa00372"
-      ]
+      ],
+      "reading": "はるのななせ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1110551",
@@ -5584,7 +6745,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406mbraa00371"
-      ]
+      ],
+      "reading": "みずきあめ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1080952",
@@ -5688,7 +6852,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1vrnc00113"
-      ]
+      ],
+      "reading": "まつもとあすか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1101261",
@@ -5701,7 +6868,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1mgnl00199"
-      ]
+      ],
+      "reading": "たきかわすみれ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104023",
@@ -5714,7 +6884,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1joy00020"
-      ]
+      ],
+      "reading": "こひなためる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1102564",
@@ -5727,7 +6900,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1joy00019"
-      ]
+      ],
+      "reading": "あおばはる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1111972",
@@ -5740,7 +6916,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1joy00018"
-      ]
+      ],
+      "reading": "あらがきめる",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1091230",
@@ -5753,7 +6932,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1drpt00129"
-      ]
+      ],
+      "reading": "ふたばさら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1056456",
@@ -5766,7 +6948,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=vrprd00229"
-      ]
+      ],
+      "reading": "たにあづさ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1097700",
@@ -5779,7 +6964,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pxvr00539"
-      ]
+      ],
+      "reading": "さわじりうた",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099925",
@@ -5792,7 +6980,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pxvr00536"
-      ]
+      ],
+      "reading": "こすずみかん",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1072805",
@@ -5805,7 +6996,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=pxvr00531"
-      ]
+      ],
+      "reading": "にしもとめいさ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1028847",
@@ -5818,7 +7012,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1846skbc00029"
-      ]
+      ],
+      "reading": "さくらいなつ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1066039",
@@ -5857,7 +7054,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ebvr00135"
-      ]
+      ],
+      "reading": "りりはるか",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1012844",
@@ -5870,7 +7070,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1start00677"
-      ]
+      ],
+      "reading": "さくらまな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1077723",
@@ -5883,7 +7086,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1start00672"
-      ]
+      ],
+      "reading": "こみなとよつは",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116159",
@@ -5896,7 +7102,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1sdnm00569"
-      ]
+      ],
+      "reading": "やすみやあかね",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1113771",
@@ -5909,7 +7118,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=snos00408"
-      ]
+      ],
+      "reading": "みらいみう",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1068671",
@@ -5922,7 +7134,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=royd00389"
-      ]
+      ],
+      "reading": "きたのみな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116640",
@@ -5935,7 +7150,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=roe00607"
-      ]
+      ],
+      "reading": "しろさきゆず",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1043753",
@@ -5948,7 +7166,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=rki00778"
-      ]
+      ],
+      "reading": "くらきしおり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-20186",
@@ -5961,7 +7182,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=rbmx00009ai"
-      ]
+      ],
+      "reading": "はまさきりお（もりしたえりか、しのはらえりか）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-17700",
@@ -5974,7 +7198,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=mfyd00235"
-      ]
+      ],
+      "reading": "かとうつばき（なつきかおる）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1835",
@@ -5987,7 +7214,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ka01667ai"
-      ]
+      ],
+      "reading": "にしのみお",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-6585",
@@ -6000,7 +7230,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=ka01200ai"
-      ]
+      ],
+      "reading": "かとりふみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1109951",
@@ -6013,7 +7246,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=juvr00323"
-      ]
+      ],
+      "reading": "みうらなな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1076464",
@@ -6026,7 +7262,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1762djnh00015"
-      ]
+      ],
+      "reading": "あやかわゆめ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1037168",
@@ -6039,7 +7278,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1714grace00041"
-      ]
+      ],
+      "reading": "まつもとななみ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1105256",
@@ -6052,7 +7294,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=aqula00156"
-      ]
+      ],
+      "reading": "はづきえり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1016368",
@@ -6065,7 +7310,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=5642reosv00027"
-      ]
+      ],
+      "reading": "みさとまり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-24032",
@@ -6078,7 +7326,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=5642rehodv60017"
-      ]
+      ],
+      "reading": "まりな",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1001148",
@@ -6091,7 +7342,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=5642rehodv20650"
-      ]
+      ],
+      "reading": "あきやましょうこ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-19608",
@@ -6118,7 +7372,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1vrnc00117"
-      ]
+      ],
+      "reading": "ながせしおり",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104591",
@@ -6131,7 +7388,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1mgnl00205"
-      ]
+      ],
+      "reading": "しばまたしほ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1116675",
@@ -6144,7 +7404,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=1joy00017"
-      ]
+      ],
+      "reading": "しらかわことの",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1099750",
@@ -6157,7 +7420,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651y00465"
-      ]
+      ],
+      "reading": "おとはらぶ",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1059492",
@@ -6170,7 +7436,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=h_1651kist0900001"
-      ]
+      ],
+      "reading": "たけうちなつき",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1104853",
@@ -6196,7 +7465,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=nsfs00529"
-      ]
+      ],
+      "reading": "あおなみう（あおなみしずく）",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     },
     {
       "id": "fanza-1051235",
@@ -6209,7 +7481,10 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=juyu00010"
-      ]
+      ],
+      "reading": "いとうさら",
+      "readingSourceUrl": "https://affiliate.dmm.com/api/",
+      "readingSourceLabel": "DMM Webサービス ActressSearch API（ruby）"
     }
   ],
   "works": [
