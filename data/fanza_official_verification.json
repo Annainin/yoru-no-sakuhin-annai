@@ -654,25 +654,27 @@
       "releaseDate": "2026-12-22",
       "duration": "140分",
       "label": "Madonna",
-      "verificationStatus": "official_maker_product_page",
+      "verificationStatus": "official_maker_product_page_api_cid_verified_editorial_hold",
       "checkedAt": "2026-12-25",
       "officialUrl": "https://madonna-av.com/works/detail/JQJ020",
       "verifiedFields": [
-        "正式タイトル",
-        "出演者",
-        "DVD発売日",
-        "メーカー品番",
-        "収録時間",
-        "レーベル"
+        "メーカー公式個別商品ページでDVD品番JQJ020を確認",
+        "公式出演者プロフィールと中山ふみかの氏名一致",
+        "DVD発売日2026-12-22・収録時間140分・レーベルMadonna",
+        "公式FANZA動画購入リンクのCID jqj00020を確認",
+        "API候補contentId jqj00020と公式FANZA CIDの一致",
+        "メーカー共通注記で出演女優全員18歳以上を確認"
       ],
       "remainingChecks": [
-        "DMM API動画配信商品との形式・リンク整合性",
-        "API配信日とDVD発売日の区別",
+        "作品内の相手役「連れ子の優斗君」の年齢・成人設定の確認",
         "最終編集・安全性確認"
       ],
-      "publicationHoldReason": "公式作品ページの基本情報は確認済み。登場人物の年齢・同意に関する追加確認とAPI配信形式の最終照合が完了するまで公開保留。",
-      "formatNote": "メーカー公式ページでDVD品番JQJ020・DVD発売日2026-12-22・収録時間140分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間138分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
-      "publishable": false
+      "publicationHoldReason": "公式あらすじに登場する連れ子の相手役「優斗君」の年齢・成人設定が明記されていないため、成人確認ができるまで公開保留。",
+      "formatNote": "公式ページはDVD JQJ020・2026-12-22発売・140分・Madonnaを表示。公式FANZA動画購入リンクのCIDはjqj00020で、既存API候補のcontentIdと一致。DVD発売日と動画配信開始日は別管理とし、API側の配信日・収録時間は別途照合が必要。",
+      "publishable": false,
+      "performerUrl": "https://madonna-av.com/actress/detail/229040",
+      "editorialReview": "公式あらすじおよび公式出演者ページで出演者名は一致。メーカー共通注記では出演女優全員18歳以上。ただし、あらすじに「性欲旺盛な連れ子の優斗君」とあるものの、相手役の年齢や成人設定を公式ページ上で確認できない。出演者の成人注記だけでは相手役の年齢を確定できないため、公開保留を継続。",
+      "publicationStatus": "already_in_catalog_api_record_pending_editorial_review"
     },
     {
       "productCode": "jqj00014",
