@@ -45,6 +45,11 @@ def build_report(catalog, verification):
         for key in record_keys(record):
             verified_by_code.setdefault(key, []).append(record)
 
+    performer_names = {str(row.get("id")): row.get("name") for row in catalog.get("performers", []) if row.get("id") and row.get("name")}
+    catalog_codes = set()
+    for work in catalog.get("works", []):
+        catalog_codes.update(record_keys(work))
+
     makers = {}
     api_total = 0
     official_total = 0
@@ -94,8 +99,8 @@ def build_report(catalog, verification):
         bucket["candidates"].append({
             "productCode": work.get("productCode"),
             "contentId": work.get("contentId"),
-            "title": work.get("title") or work.get("officialTitle"),
-            "performer": work.get("performer") or work.get("actress"),
+            "title": work.get("displayTitle") or work.get("title") or work.get("officialTitle"),
+            "performer": work.get("performer") or work.get("actress") or [performer_names.get(str(pid), str(pid)) for pid in work.get("performerIds", [])],
             "releaseDate": str(work.get("releaseDate") or "")[:10],
             "verificationQueueStatus": candidate_status,
             "officialUrl": official_url,
@@ -122,6 +127,23 @@ def build_report(catalog, verification):
         row["unmatchedApiWorks"], row["apiWorks"], row["maker"]
     ), reverse=True)
 
+    log_only_records = []
+    for record in verified_records:
+        if not (record_keys(record) & catalog_codes):
+            log_only_records.append({
+                "productCode": record.get("productCode"),
+                "manufacturerProductCode": record.get("manufacturerProductCode"),
+                "maker": record.get("maker"),
+                "officialTitle": record.get("officialTitle"),
+                "performer": record.get("performer"),
+                "verificationStatus": record.get("verificationStatus"),
+                "checkedAt": record.get("checkedAt"),
+                "officialUrl": record.get("officialUrl"),
+                "publishable": bool(record.get("publishable", False)),
+                "publicationStatus": record.get("publicationStatus"),
+                "remainingChecks": record.get("remainingChecks", []),
+            })
+
     return {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "source": "catalog.json + data/fanza_official_verification.json",
@@ -133,6 +155,7 @@ def build_report(catalog, verification):
             "apiWorksNotMatchedToOfficialVerificationLog": api_total - matched_api_total,
             "makerCountWithApiWorks": len(rows),
             "verificationLogRecords": len(verified_records),
+            "verificationLogRecordsNotInCatalog": len(log_only_records),
             "matchedVerificationStatuses": dict(status_totals),
         },
         "matchingRules": [
@@ -142,6 +165,7 @@ def build_report(catalog, verification):
             "公式URLが未記録の場合はURLを推測せず、未確認として残す",
         ],
         "makers": rows,
+        "verificationLogRecordsNotInCatalog": log_only_records,
     }
 
 

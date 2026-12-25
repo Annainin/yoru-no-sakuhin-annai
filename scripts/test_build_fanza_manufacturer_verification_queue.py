@@ -38,6 +38,25 @@ class ManufacturerQueueTests(unittest.TestCase):
         self.assertEqual("not_yet_matched", report["makers"][0]["candidates"][0]["verificationQueueStatus"])
         self.assertIsNone(report["makers"][0]["candidates"][0]["officialUrl"])
 
+    def test_catalog_display_title_and_performer_ids_are_resolved(self):
+        catalog = {
+            "performers": [{"id": "performer-1", "name": "出演者A"}],
+            "works": [{"verificationStatus": "fanza_api_item", "productCode": "aaa001",
+                       "maker": "Maker", "displayTitle": "正式表示タイトル",
+                       "performerIds": ["performer-1"]}],
+        }
+        row = build_report(catalog, {"records": []})["makers"][0]["candidates"][0]
+        self.assertEqual("正式表示タイトル", row["title"])
+        self.assertEqual(["出演者A"], row["performer"])
+
+    def test_verification_records_outside_catalog_are_reported_separately(self):
+        catalog = {"works": [{"verificationStatus": "fanza_api_item", "productCode": "aaa001", "maker": "Maker"}]}
+        verification = {"records": [{"productCode": "bbb002", "maker": "Other",
+                                     "verificationStatus": "official_maker_product_page"}]}
+        report = build_report(catalog, verification)
+        self.assertEqual(1, report["summary"]["verificationLogRecordsNotInCatalog"])
+        self.assertEqual("bbb002", report["verificationLogRecordsNotInCatalog"][0]["productCode"])
+
     def test_non_api_items_are_counted_separately(self):
         catalog = {"works": [
             {"verificationStatus": "fanza_api_item", "productCode": "aaa001", "maker": "Maker"},
