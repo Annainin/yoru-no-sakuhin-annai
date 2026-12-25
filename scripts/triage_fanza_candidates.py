@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 from datetime import datetime, timezone
+from fanza_review_state import collect_blocked_codes
 
 INPUT = Path("data/fanza_candidates.json")
 OUTPUT = Path("data/fanza_priority_review.json")
@@ -151,17 +152,24 @@ def main():
     items = data.get("candidates", [])
     pool = []
     hold_counts = {}
-    reviewed_codes = set()
+    review_documents = []
     if REVIEW_QUEUE.exists():
-        collect_reviewed_codes(json.loads(REVIEW_QUEUE.read_text(encoding="utf-8")), reviewed_codes)
+        review_documents.append(json.loads(REVIEW_QUEUE.read_text(encoding="utf-8")))
     if VERIFICATION_LOG.exists():
-        collect_reviewed_codes(json.loads(VERIFICATION_LOG.read_text(encoding="utf-8")), reviewed_codes)
-    already_reviewed = 0
+        review_documents.append(json.loads(VERIFICATION_LOG.read_text(encoding="utf-8")))
+    blocked = collect_blocked_codes(*review_documents)
+    published_codes = blocked["published"]
+    safety_hold_codes = blocked["safety_hold"]
+    already_published = 0
+    safety_held = 0
 
     for item in items:
         item_keys = code_keys(item.get("productCode")) | code_keys(item.get("contentId"))
-        if item_keys & reviewed_codes:
-            already_reviewed += 1
+        if item_keys & published_codes:
+            already_published += 1
+            continue
+        if item_keys & safety_hold_codes:
+            safety_held += 1
             continue
         item_reasons = hold_reasons(item)
         for reason in item_reasons:
@@ -200,8 +208,8 @@ def main():
         "source": "FANZA digital/videoa API candidate batch",
         "scanned": len(items),
         "candidatePoolAfterConservativeScreen": len(pool),
-        "alreadyReviewedExcluded": already_reviewed,
-        "reviewedCodeKeyCount": len(reviewed_codes),
+        "alreadyPublishedExcluded": already_published,\n        "safetyHeldExcluded": safety_held,
+        "publishedCodeKeyCount": len(published_codes),\n        "safetyHoldCodeKeyCount": len(safety_hold_codes),
         "priorityBatch": {
             "standard": len(standard),
             "vr": len(vr),
@@ -214,7 +222,7 @@ def main():
             "ジャンル情報に「単体作品」がある",
             "作品名・メーカー・発売日・画像・アフィリエイトリンクがそろっている",
             "年齢・学校設定、非同意・犯罪・暴力、近親関係、総集編、排泄・スカトロ系テーマを示す語句が見つかった候補は自動で保留",
-            "過去の審査キュー・公式確認ログに記録済みの品番は、公開済み・保留中・確認中を問わず次回候補から除外",
+            "公開済みの品番と明示的な安全・編集保留だけを除外。情報不足・確認中の候補は新しいAPI情報で再審査",
             "通常作品は発売日の新しい順に最大20件、VR作品は最大15件を選定",
         ],
         "importantLimitations": [
