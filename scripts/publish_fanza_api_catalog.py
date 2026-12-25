@@ -9,7 +9,10 @@ import os
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
-from fanza_review_state import collect_blocked_codes
+try:
+    from .fanza_review_state import collect_blocked_codes
+except ImportError:
+    from fanza_review_state import collect_blocked_codes
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
