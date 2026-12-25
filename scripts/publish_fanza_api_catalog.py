@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Safely publish a small batch of eligible FANZA API records into the static catalog.
+"""Publish every eligible FANZA API record into the static catalog.
 The daily workflow runs this after a fresh API scan and commits only after validation."""
 import json
 import re
@@ -172,6 +172,7 @@ def main():
 
     # Publish every record that passes the data-quality and duplicate checks.
     # There is no fixed per-run item cap; API limits and workflow runtime remain the practical bounds.
+    catalog["description"] = f"FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品{len(works)}件、出演者{len(performers)}名。重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。"
 
     added = []
     added_performers = []
@@ -277,7 +278,8 @@ def main():
     print(f"Strictly eligible: {len(eligible)}; published: {len(added)}.")
 
     if not added:
-        print("No new eligible records to publish.")
+        CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        print("No new eligible records to publish; refreshed catalog description.")
         return 0
 
     catalog["updatedAt"] = date.today().isoformat()
