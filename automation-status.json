@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-25T10:44:04.202081+00:00",
+  "updatedAt": "2026-12-25T10:48:15.842667+00:00",
   "run": {
-    "id": "51772219822",
-    "number": "117",
-    "startedAt": "2026-12-25T10:42:11Z",
-    "commit": "1cfe6f5d35257c93f967d322be5e6115d83b7ee6",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51772219822"
+    "id": "51772242637",
+    "number": "118",
+    "startedAt": "2026-12-25T10:44:25Z",
+    "commit": "ade913b8a9a5c91866b78eceda5875df849a3b3b",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51772242637"
   },
   "catalog": {
     "version": "6.3.77",
@@ -33,9 +33,9 @@
     "genreDiscoveryAttempted": 20,
     "genreDiscoveryErrors": 0,
     "combinedRowsReviewed": 6764,
-    "newCandidates": 3999,
-    "vrCandidates": 209,
-    "skippedExistingOrIncomplete": 2765
+    "newCandidates": 3992,
+    "vrCandidates": 208,
+    "skippedExistingOrIncomplete": 2772
   },
   "review": {
     "priorityBatch": {
@@ -43,13 +43,13 @@
       "vr": 15,
       "total": 35
     },
-    "candidatePoolAfterConservativeScreen": 815
+    "candidatePoolAfterConservativeScreen": 808
   },
   "publication": {
-    "eligibleAfterStrictChecks": 7,
+    "eligibleAfterStrictChecks": 0,
     "publicationCapApplied": null,
-    "publishedThisRun": 7,
-    "newPerformersThisRun": 2
+    "publishedThisRun": 0,
+    "newPerformersThisRun": 0
   },
   "note": "この表示は正常終了した最新の自動処理記録です。候補数は公開数ではなく、公開は厳格な条件を通過した作品に限られます。"
 }
