@@ -21,7 +21,6 @@ CANDIDATES = ROOT / "data/fanza_candidates.json"
 WORK_TEMPLATE = ROOT / "work-mngs00079.html"
 PERFORMER_TEMPLATE = ROOT / "performer-satsuki-nao.html"
 BASE = "https://annainin.github.io/yoru-no-sakuhin-annai/"
-MAX_PER_RUN = 20
 
 # Fictional themes are not publication filters for products supplied by FANZA.
 # Keep only the separate catalog-format curation rule for compilations.
@@ -166,19 +165,13 @@ def main():
         deduplicated_eligible.append(row)
     eligible = deduplicated_eligible
 
-    # Scale publication gradually with the number of strictly eligible records.
-    # Keep a conservative floor of 20 and a hard safety ceiling of 30 per run.
-    configured_cap = os.environ.get("FANZA_MAX_PER_RUN", "")
-    if configured_cap.isdigit():
-        publication_cap = max(1, min(30, int(configured_cap)))
-    else:
-        publication_cap = min(30, 20 + len(eligible) // 100)
+    # Publish every record that passes the data-quality and duplicate checks.
+    # There is no fixed per-run item cap; API limits and workflow runtime remain the practical bounds.
+    publication_cap = None
 
     added = []
     added_performers = []
     for release, normalized, item, keys in eligible:
-        if len(added) >= publication_cap:
-            break
         code = str(item.get("productCode") or item.get("contentId"))
         slug = compact(code)
         if not slug:
@@ -266,7 +259,8 @@ def main():
     summary = {
         "createdAt": datetime.now(timezone.utc).isoformat(),
         "eligibleAfterStrictChecks": len(eligible),
-        "publicationCapApplied": publication_cap,
+        "publicationCapApplied": None,
+        "fixedPublicationCap": False,
         "publishedThisRun": len(added),
         "newPerformersThisRun": len(added_performers),
         "works": len(works),
@@ -287,7 +281,7 @@ def main():
     match = re.search(r"(\d+)\.(\d+)\.(\d+)", old_version)
     if match:
         catalog["version"] = f"{match.group(1)}.{match.group(2)}.{int(match.group(3)) + 1}"
-    catalog["description"] = f"FANZA API連携による自動更新。掲載作品{len(works)}件、出演者{len(performers)}名。API情報を基礎に自動精査し、保留対象を除外して掲載。"
+    catalog["description"] = f"FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品{len(works)}件、出演者{len(performers)}名。重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。"
     CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     index_path = ROOT / "index.html"
