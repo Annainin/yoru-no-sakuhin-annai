@@ -60,6 +60,9 @@ def is_eligible(verified):
     official_statuses = {
         "official_maker_product_page",
         "manufacturer_official_product_page_verified",
+        # Explicitly cleared records also prove that the official maker page,
+        # API CID, and editorial review were checked together.
+        "official_maker_product_page_api_cid_verified_editorial_cleared",
     }
     return (
         status in official_statuses

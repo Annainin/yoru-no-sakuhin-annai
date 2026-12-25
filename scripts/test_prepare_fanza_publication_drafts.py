@@ -84,6 +84,23 @@ class PublicationDraftTests(unittest.TestCase):
         }
         self.assertFalse(is_eligible(verified))
 
+    def test_official_api_cid_verified_and_editorially_cleared_status_is_eligible(self):
+        verified = {
+            "verificationStatus": "official_maker_product_page_api_cid_verified_editorial_cleared",
+            "officialUrl": "https://maker.example/works/123",
+            "publishable": True, "remainingChecks": [], "publicationHoldReason": "",
+        }
+        self.assertTrue(is_eligible(verified))
+
+    def test_official_api_cid_verified_status_still_requires_editorial_clearance(self):
+        verified = {
+            "verificationStatus": "official_maker_product_page_api_cid_verified_editorial_cleared",
+            "officialUrl": "https://maker.example/works/123",
+            "publishable": True, "remainingChecks": ["editorial review"],
+            "publicationHoldReason": "",
+        }
+        self.assertFalse(is_eligible(verified))
+
     def test_unrecognized_product_status_is_not_eligible(self):
         verified = {
             "verificationStatus": "third_party_product_page",
