@@ -1,5 +1,5 @@
 {
-  "version": "6.3.64",
+  "version": "6.3.65",
   "updatedAt": "2026-12-25",
   "description": "FANZA API連携による自動更新。掲載作品645件、出演者470名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
@@ -34,7 +34,10 @@
         "https://moodyz.com/works/detail/MIDA846",
         "https://moodyz.com/works/detail/MIDA807",
         "https://moodyz.com/works/detail/MIDA691"
-      ]
+      ],
+      "reading": "やぎなな",
+      "readingSourceUrl": "https://cyzo.jp/geinou/post_407942/",
+      "readingSourceLabel": "サイゾーオンライン（読み仮名明記）"
     },
     {
       "id": "miyashita-rena",
@@ -84,7 +87,10 @@
         "https://moodyz.com/works/detail/MDVR439",
         "https://moodyz.com/works/detail/MIDA671",
         "https://moodyz.com/works/detail/MIDA785"
-      ]
+      ],
+      "reading": "いしはらのぞみ",
+      "readingSourceUrl": "https://twitcasting.tv/nozomi_ishihara",
+      "readingSourceLabel": "本人公式配信プロフィール（読み仮名明記）"
     },
     {
       "id": "kaede-karen",
@@ -234,7 +240,10 @@
       "verificationSources": [
         "https://ideapocket.com/actress/detail/831643",
         "https://ideapocket.com/works/detail/IPZZ982"
-      ]
+      ],
+      "reading": "あしたばみつは",
+      "readingSourceUrl": "https://avfan.org/performers/2787/",
+      "readingSourceLabel": "AV女優FANプロフィール（読み仮名明記）"
     },
     {
       "id": "kizuki-amane",
@@ -248,7 +257,10 @@
       "verificationSources": [
         "https://ideapocket.com/actress/detail/874787",
         "https://ideapocket.com/works/detail/IDPC010"
-      ]
+      ],
+      "reading": "きづきあまね",
+      "readingSourceUrl": "https://www.i-dol.tv/idol/detail/711/",
+      "readingSourceLabel": "Aircontrol公式プロフィール（読み仮名明記）"
     },
     {
       "id": "minami-haru",
@@ -332,7 +344,10 @@
       "verificationSources": [
         "https://premium-beauty.com/actress/detail/800157",
         "https://premium-beauty.com/works/detail/PRED890?page_from=actress&sys_code=71452"
-      ]
+      ],
+      "reading": "ゆずりはかれん",
+      "readingSourceUrl": "https://www.culturestation.co.jp/talents/list?talent_id=17978",
+      "readingSourceLabel": "カルチャーステーション出演者データ（読み仮名明記）"
     },
     {
       "id": "mikikanna",
@@ -346,7 +361,10 @@
       "verificationSources": [
         "https://oppai-av.com/actress/detail/848271",
         "https://oppai-av.com/works/detail/PPPE436"
-      ]
+      ],
+      "reading": "さんのきかんな",
+      "readingSourceUrl": "https://prtimes.com/main/html/rd/p/000000302.000118288.html",
+      "readingSourceLabel": "大洋図書プレスリリース（読み方の訂正を明記）"
     },
     {
       "id": "satsuki-nao",
