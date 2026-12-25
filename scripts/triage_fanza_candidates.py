@@ -4,7 +4,10 @@ import json
 import re
 from pathlib import Path
 from datetime import datetime, timezone
-from fanza_review_state import collect_blocked_codes
+try:
+    from .fanza_review_state import collect_blocked_codes
+except ImportError:
+    from fanza_review_state import collect_blocked_codes
 
 INPUT = Path("data/fanza_candidates.json")
 OUTPUT = Path("data/fanza_priority_review.json")
