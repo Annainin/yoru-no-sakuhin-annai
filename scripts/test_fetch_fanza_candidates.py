@@ -7,8 +7,8 @@ from fetch_fanza_candidates import API_MAX_OFFSET, actress_search_offsets, candi
 
 
 class CandidateExclusionTest(unittest.TestCase):
-    def test_actress_search_paginates_up_to_three_hundred_profiles(self):
-        self.assertEqual(actress_search_offsets(487), [1, 101, 201])
+    def test_actress_search_paginates_up_to_five_hundred_profiles(self):
+        self.assertEqual(actress_search_offsets(487), [1, 101, 201, 301, 401])
         self.assertEqual(actress_search_offsets(74), [1])
         self.assertEqual(actress_search_offsets("invalid"), [])
 
