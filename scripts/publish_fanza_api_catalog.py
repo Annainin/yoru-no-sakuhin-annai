@@ -182,6 +182,7 @@ def main():
     added = []
     added_performers = []
     publication_skip_reasons = {"invalid_slug": 0, "existing_work_id_or_page": 0, "performer_id_conflict": 0}
+    publication_skip_details = []
     for release, normalized, item, keys in publication_batch(eligible):
         code = str(item.get("productCode") or item.get("contentId"))
         slug = compact(code)
@@ -189,8 +190,17 @@ def main():
             publication_skip_reasons["invalid_slug"] += 1
             continue
         work_id = "work-" + slug
-        if any(w.get("id") == work_id for w in works) or (ROOT / (work_id + ".html")).exists():
+        catalog_work_exists = any(w.get("id") == work_id for w in works)
+        page_exists = (ROOT / (work_id + ".html")).exists()
+        if catalog_work_exists or page_exists:
             publication_skip_reasons["existing_work_id_or_page"] += 1
+            publication_skip_details.append({
+                "workId": work_id,
+                "productCode": code,
+                "title": str(item.get("title") or ""),
+                "catalogWorkExists": catalog_work_exists,
+                "pageExists": page_exists,
+            })
             continue
         actress = item["actresses"][0]
         name = str(actress["name"]).strip()
@@ -278,6 +288,7 @@ def main():
         "publishedThisRun": len(added),
         "newPerformersThisRun": len(added_performers),
         "publicationSkipReasons": publication_skip_reasons,
+        "publicationSkipDetails": publication_skip_details,
         "works": len(works),
         "performers": len(performers),
         "holdReasonCounts": holds,
