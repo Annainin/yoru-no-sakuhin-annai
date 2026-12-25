@@ -9,6 +9,7 @@ on:
       - "scripts/enrich_catalog_from_api.py"
       - "scripts/audit_fanza_metadata_apis.py"
       - "scripts/publish_fanza_api_catalog.py"
+      - "scripts/test_publish_fanza_api_catalog.py"
       - "scripts/prepare_fanza_api_drafts.py"
       - "scripts/triage_fanza_candidates.py"
       - "scripts/fanza_review_state.py"
