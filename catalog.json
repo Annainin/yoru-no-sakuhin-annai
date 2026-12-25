@@ -1,5 +1,5 @@
 {
-  "version": "6.3.62",
+  "version": "6.3.63",
   "updatedAt": "2026-12-25",
   "description": "FANZA API連携による自動更新。掲載作品645件、出演者470名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
@@ -16,7 +16,10 @@
         "https://moodyz.com/works/detail/MIMK267",
         "https://moodyz.com/works/detail/MIDA837",
         "https://moodyz.com/works/detail/MIDA762"
-      ]
+      ],
+      "reading": "いしかわみお",
+      "readingSourceUrl": "https://wpb.shueisha.co.jp/gravure/movie/20240202-122136/",
+      "readingSourceLabel": "週プレNEWSプロフィール（読み仮名明記）"
     },
     {
       "id": "yagi-nana",
@@ -47,7 +50,10 @@
         "https://moodyz.com/works/detail/MDVR398?page_from=actress&sys_code=72242",
         "https://moodyz.com/works/detail/MIDA368?page_from=actress&sys_code=72242",
         "https://moodyz.com/works/detail/MIDA368"
-      ]
+      ],
+      "reading": "みやしたれな",
+      "readingSourceUrl": "https://www.youtube.com/channel/UC9tX6xlexS704vbyC6AijZQ",
+      "readingSourceLabel": "本人公式YouTubeプロフィール"
     },
     {
       "id": "julia",
@@ -94,7 +100,10 @@
         "https://ideapocket.com/works/detail/IPZZ778",
         "https://ideapocket.com/works/detail/IPZZ677?page_from=actress&sys_code=31460",
         "https://ideapocket.com/works/detail/IPZZ677"
-      ]
+      ],
+      "reading": "かえでかれん",
+      "readingSourceUrl": "https://moodyz.com/actress/detail/711789",
+      "readingSourceLabel": "MOODYZ公式プロフィール（ローマ字表記）"
     },
     {
       "id": "kawakita-saika",
@@ -110,7 +119,10 @@
         "https://s1s1s1.com/works/detail/SNOS371",
         "https://s1s1s1.com/works/detail/SNOS320",
         "https://s1s1s1.com/works/detail/SNOS275"
-      ]
+      ],
+      "reading": "かわきたさいか",
+      "readingSourceUrl": "https://www.t-powers.co.jp/talent/kawakitasaika/",
+      "readingSourceLabel": "T-POWERS公式プロフィール（ローマ字表記）"
     },
     {
       "id": "aika-mirei",
