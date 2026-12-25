@@ -78,7 +78,7 @@ def resolve_format_label(queue_record, verification_record):
         return explicit
 
     note = str(verification_record.get("formatNote", ""))
-    has_download_streaming = re.search(r"ダウンロード\\s*[＋+]\\s*ストリーミング", note)
+    has_download_streaming = re.search(r"ダウンロード\s*[＋+]\s*ストリーミング", note)
     has_publication_context = any(
         phrase in note
         for phrase in ("公開形式", "公開対象形式", "FANZA動画購入導線", "購入導線")
