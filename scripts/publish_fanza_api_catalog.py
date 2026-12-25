@@ -199,7 +199,7 @@ def main():
     holds = {}
     rejection_counts = {
         "missing_product_code": 0, "already_in_catalog_or_published": 0,
-        "compilation_or_collection": 0, "actress_count_not_one": 0,
+        "compilation_or_collection": 0, "missing_actress_data": 0,
         "missing_single_work_genre": 0, "missing_required_fields": 0,
         "invalid_or_missing_https_urls": 0, "affiliate_id_mismatch": 0,
         "invalid_release_date": 0, "not_yet_released": 0,
@@ -225,16 +225,35 @@ def main():
                 holds[reason] = holds.get(reason, 0) + 1
             rejection_counts["compilation_or_collection"] += 1
             continue
-        if len(actresses) != 1:
-            rejection_counts["actress_count_not_one"] += 1
+        # FANZA may list multiple performers for a single product. The catalog
+        # schema and UI already support multiple performerIds, so retain all valid
+        # API-listed performers instead of rejecting group/cast works.
+        normalized_actresses = []
+        seen_actresses = set()
+        invalid_actress_data = not actresses
+        for actress in actresses:
+            if not isinstance(actress, dict):
+                invalid_actress_data = True
+                break
+            actress_name = str(actress.get("name") or "").strip()
+            actress_api_id = str(actress.get("id") or "").strip()
+            if not actress_name or not actress_api_id:
+                invalid_actress_data = True
+                break
+            actress_key = (compact(actress_api_id), actress_name)
+            if actress_key not in seen_actresses:
+                seen_actresses.add(actress_key)
+                normalized_actresses.append({"name": actress_name, "id": actress_api_id})
+        if invalid_actress_data or not normalized_actresses:
+            rejection_counts["missing_actress_data"] += 1
             continue
         if not any(g == "単体作品" for g in genre_names):
             rejection_counts["missing_single_work_genre"] += 1
             continue
-        actress = actresses[0]
-        if not all((code, title, item.get("maker"), item.get("releaseDate"), actress.get("name"), actress.get("id"))):
+        if not all((code, title, item.get("maker"), item.get("releaseDate"))):
             rejection_counts["missing_required_fields"] += 1
             continue
+        item["actresses"] = normalized_actresses
         if not all(safe_https(item.get(k)) for k in ("imageUrl", "affiliateUrl", "productUrl")):
             rejection_counts["invalid_or_missing_https_urls"] += 1
             continue
@@ -306,34 +325,58 @@ def main():
             continue
         if replaceable_orphan:
             reused_orphan_pages.append(work_id)
-        actress = item["actresses"][0]
-        name = str(actress["name"]).strip()
-        api_id = str(actress["id"]).strip()
-        performer = performer_by_name.get(name)
-        if performer:
-            performer_id = performer["id"]
-        else:
-            performer_id = "fanza-" + compact(api_id)
-            if not performer_id or any(p.get("id") == performer_id for p in performers):
-                publication_skip_reasons["performer_id_conflict"] += 1
-                continue
-            performer = {
-                "id": performer_id,
-                "name": name,
-                "sourceUrl": item["productUrl"],
-                "sourceLabel": "FANZA商品情報API（出演者情報）",
-                "sourceType": "fanza_api_item",
-                "catalogStatus": "api_verified",
-                "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。",
-                "checkedAt": date.today().isoformat(),
-                "verificationSources": [item["productUrl"]],
-            }
+        # Resolve every API-listed performer before mutating the catalog. This
+        # avoids leaving orphan performer records if one ID conflicts.
+        resolved_performers = []
+        pending_performers = []
+        performer_ids_for_work = []
+        performer_ids_in_work = set()
+        performer_by_id = {p.get("id"): p for p in performers if p.get("id")}
+        has_performer_conflict = False
+        for actress in item["actresses"]:
+            name = str(actress["name"]).strip()
+            api_id = str(actress["id"]).strip()
+            performer = performer_by_name.get(name)
+            if performer:
+                performer_id = performer["id"]
+            else:
+                performer_id = "fanza-" + compact(api_id)
+                existing_id_record = performer_by_id.get(performer_id)
+                if not performer_id or (existing_id_record and existing_id_record.get("name") != name):
+                    has_performer_conflict = True
+                    break
+                if existing_id_record:
+                    performer = existing_id_record
+                else:
+                    performer = {
+                        "id": performer_id,
+                        "name": name,
+                        "sourceUrl": item["productUrl"],
+                        "sourceLabel": "FANZA商品情報API（出演者情報）",
+                        "sourceType": "fanza_api_item",
+                        "catalogStatus": "api_verified",
+                        "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。",
+                        "checkedAt": date.today().isoformat(),
+                        "verificationSources": [item["productUrl"]],
+                    }
+                    pending_performers.append(performer)
+                    performer_by_id[performer_id] = performer
+                performer_by_name[name] = performer
+            if performer_id not in performer_ids_in_work:
+                performer_ids_in_work.add(performer_id)
+                performer_ids_for_work.append(performer_id)
+                resolved_performers.append(performer)
+        if has_performer_conflict or not performer_ids_for_work:
+            publication_skip_reasons["performer_id_conflict"] += 1
+            continue
+        for performer in pending_performers:
             performers.append(performer)
             added_performers.append(performer)
-            performer_by_name[name] = performer
-            (ROOT / ("performer-" + performer_id + ".html")).write_text(
-                make_performer_page(performer_template, performer_id, name), encoding="utf-8"
+            (ROOT / ("performer-" + performer["id"] + ".html")).write_text(
+                make_performer_page(performer_template, performer["id"], performer["name"]),
+                encoding="utf-8",
             )
+
         duration = item.get("duration")
         try:
             duration_text = str(int(float(duration))) + "分" if duration not in (None, "") else ""
@@ -345,7 +388,7 @@ def main():
             "id": work_id,
             "displayTitle": str(item["title"]),
             "titleKind": "official_title",
-            "performerIds": [performer_id],
+            "performerIds": performer_ids_for_work,
             "releaseDate": release,
             "duration": duration_text,
             "productCode": code,
@@ -369,7 +412,7 @@ def main():
             "verificationStatus": "fanza_api_item",
             "verificationNote": "作品名・出演者・品番・発売日・販売ページはFANZA/DMM商品情報APIから取得しています。",
             "checkedAt": date.today().isoformat(),
-            "editorialSummary": f"{name}出演。{item['maker']}の{release}発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+            "editorialSummary": f"{'・'.join(p['name'] for p in item['actresses'])}出演。{item['maker']}の{release}発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
             "imageUrl": item["imageUrl"],
             "imageSource": "DMM Webサービス 商品情報API",
             "imageContentId": item.get("contentId") or code,
