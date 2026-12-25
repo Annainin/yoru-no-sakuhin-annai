@@ -481,22 +481,21 @@
       "checkedAt": "2026-12-25",
       "officialUrl": "https://madonna-av.com/works/detail/JUVR323",
       "verifiedFields": [
-        "正式作品ページ",
-        "出演者",
-        "DVD発売日",
-        "メーカー品番",
-        "収録時間",
-        "レーベル",
-        "FANZA購入導線"
+        "メーカー公式個別商品ページ",
+        "メーカー公式出演者プロフィールと出演者名",
+        "DVD品番・発売日・収録時間・レーベル",
+        "公式FANZA動画購入リンクのCID",
+        "API動画配信商品とのcontentId一致",
+        "VR動画配信形式・発売日・収録時間の一致",
+        "出演者18歳以上のメーカー共通注記",
+        "掲載用タイトルと公式商品名の一致"
       ],
-      "remainingChecks": [
-        "API配信商品の形式・リンク整合性",
-        "配信開始日とDVD発売日の区別",
-        "掲載用短縮タイトル",
-        "最終編集・安全性確認"
-      ],
-      "formatNote": "公式ページはDVD品番JUVR323・85分・MadonnaVRを表示し、FANZA購入導線はダウンロード＋ストリーミング。API側のVR動画配信情報とDVD品番は別形式として保持し、リンク先SKUの一致確認が必要。",
-      "publishable": false
+      "remainingChecks": [],
+      "formatNote": "メーカー公式ページはDVD JUVR323・2026-12-25発売・85分・MadonnaVRを表示。公式FANZA動画購入リンクのCIDはjuvr00323で、既存API商品のcontentIdおよびアフィリエイト遷移先IDと一致。API商品はVR動画配信・2026-12-25・85分で、今回は日付・収録時間も一致。DVD品番と配信商品IDは別フィールドで保持する。",
+      "publishable": true,
+      "performerUrl": "https://madonna-av.com/actress/detail/865191",
+      "editorialReview": "公式あらすじは営業先への訪問中に雨宿りする上司と部下の設定。学校・受験・未成年を示す設定や、抵抗・強制を示す描写は確認できず、メーカーは出演女優全員18歳以上と明記。出演者プロフィールは公式ページで三浦奈々と一致。年齢不明の相手役は成人設定の職場関係者として描写されており、公開保留に該当する明確な懸念は確認されなかった。",
+      "publicationStatus": "already_in_catalog_api_record_pending_manual_refresh"
     },
     {
       "productCode": "jqj00015",
