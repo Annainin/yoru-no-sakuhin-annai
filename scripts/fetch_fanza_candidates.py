@@ -17,6 +17,21 @@ HITS_PER_REQUEST = 100
 API_MAX_OFFSET = 5000
 REQUEST_DELAY_SECONDS = 0.25
 
+ACTRESS_SEARCH_PAGE_SIZE = 100
+ACTRESS_DISCOVERY_PROFILE_LIMIT = 300
+
+
+def actress_search_offsets(total_count, page_size=ACTRESS_SEARCH_PAGE_SIZE, max_profiles=ACTRESS_DISCOVERY_PROFILE_LIMIT):
+    """Return bounded ActressSearch page offsets, respecting the API page size."""
+    try:
+        total = max(0, int(total_count))
+    except (TypeError, ValueError):
+        total = 0
+    if page_size < 1 or max_profiles < 0:
+        raise ValueError("page_size must be positive and max_profiles non-negative")
+    limit = min(total, max_profiles)
+    return list(range(1, limit + 1, page_size))
+
 def fetch(offset, extra_params=None):
     params = {
         "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
@@ -206,19 +221,46 @@ def main():
     actress_discovery_profiles_without_id = 0
     try:
         time.sleep(1.0)
+        actress_rows = []
         actress_params = {
             "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
-            "hits": 100, "offset": 1, "output": "json"
+            "hits": ACTRESS_SEARCH_PAGE_SIZE, "offset": 1, "output": "json"
         }
         actress_url = "https://api.dmm.com/affiliate/v3/ActressSearch?" + urllib.parse.urlencode(actress_params)
         actress_req = urllib.request.Request(actress_url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
         with urllib.request.urlopen(actress_req, timeout=40) as response:
             actress_payload = json.load(response)
-        actress_rows = actress_payload.get("result", {}).get("actress", [])
-        if isinstance(actress_rows, dict):
-            actress_rows = [actress_rows]
+        actress_result = actress_payload.get("result", {})
+        actress_total = actress_result.get("total_count", 0)
+        page_rows = actress_result.get("actress", [])
+        if isinstance(page_rows, dict):
+            page_rows = [page_rows]
+        actress_rows.extend(page_rows)
+        for page_offset in actress_search_offsets(actress_total):
+            if page_offset == 1:
+                continue
+            time.sleep(0.5)
+            actress_params = {
+                "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
+                "hits": ACTRESS_SEARCH_PAGE_SIZE, "offset": page_offset, "output": "json"
+            }
+            actress_url = "https://api.dmm.com/affiliate/v3/ActressSearch?" + urllib.parse.urlencode(actress_params)
+            actress_req = urllib.request.Request(actress_url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
+            with urllib.request.urlopen(actress_req, timeout=40) as response:
+                actress_payload = json.load(response)
+            page_rows = actress_payload.get("result", {}).get("actress", [])
+            if isinstance(page_rows, dict):
+                page_rows = [page_rows]
+            actress_rows.extend(page_rows)
         actress_discovery_profiles_available = len(actress_rows)
-        for actress in actress_rows[:100]:
+        unique_actresses = []
+        seen_actress_ids = set()
+        for actress in actress_rows:
+            actress_id = str(actress.get("id") or actress.get("actress_id") or "").strip()
+            if actress_id and actress_id not in seen_actress_ids:
+                seen_actress_ids.add(actress_id)
+                unique_actresses.append(actress)
+        for actress in unique_actresses[:ACTRESS_DISCOVERY_PROFILE_LIMIT]:
             actress_id = str(actress.get("id") or actress.get("actress_id") or "").strip()
             actress_name = str(actress.get("name") or actress.get("actress_name") or "").strip()
             if not actress_id or not actress_name:

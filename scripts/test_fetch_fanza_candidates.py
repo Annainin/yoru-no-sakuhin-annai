@@ -3,10 +3,18 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch_fanza_candidates import API_MAX_OFFSET, candidate_exclusion_codes, merge_actress_entities
+from fetch_fanza_candidates import API_MAX_OFFSET, actress_search_offsets, candidate_exclusion_codes, merge_actress_entities
 
 
 class CandidateExclusionTest(unittest.TestCase):
+    def test_actress_search_paginates_up_to_three_hundred_profiles(self):
+        self.assertEqual(actress_search_offsets(487), [1, 101, 201])
+        self.assertEqual(actress_search_offsets(74), [1])
+        self.assertEqual(actress_search_offsets("invalid"), [])
+
+    def test_actress_search_page_limit_can_be_configured(self):
+        self.assertEqual(actress_search_offsets(1000, page_size=50, max_profiles=120), [1, 51, 101])
+
     def test_current_api_offset_ceiling_is_5000(self):
         self.assertEqual(API_MAX_OFFSET, 5000)
 
