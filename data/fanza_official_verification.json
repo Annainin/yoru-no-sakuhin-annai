@@ -622,6 +622,246 @@
       ],
       "formatNote": "公式ページはDVD品番JQJ016・150分・Madonnaを表示し、FANZA購入導線にダウンロード＋ストリーミングとDVDを掲載。API側は動画配信商品で、発売日・収録時間に差があるため別項目として保持。",
       "publishable": false
+    },
+    {
+      "productCode": "jqj00020",
+      "apiProductCode": "jqj00020",
+      "manufacturerProductCode": "JQJ020",
+      "maker": "マドンナ",
+      "officialTitle": "Madonna専属 電・撃・移・籍 中山ふみか やわ艶Hカップ 大人の色気溢れるベロキス中出し3本番。",
+      "performer": "中山ふみか",
+      "releaseDate": "2026-12-22",
+      "duration": "140分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JQJ020",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "公式作品ページの基本情報は確認済み。登場人物の年齢・同意に関する追加確認とAPI配信形式の最終照合が完了するまで公開保留。",
+      "formatNote": "メーカー公式ページでDVD品番JQJ020・DVD発売日2026-12-22・収録時間140分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間138分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
+    },
+    {
+      "productCode": "jqj00014",
+      "apiProductCode": "jqj00014",
+      "manufacturerProductCode": "JQJ014",
+      "maker": "マドンナ",
+      "officialTitle": "【欲望大暴走】家庭という名の檻から解放されたGカップ獣妻 黒瀬りお 30歳 AV DEBUT 脳汁ドバドバ初撮り不倫ドキュメント。",
+      "performer": "黒瀬りお",
+      "releaseDate": "2026-12-22",
+      "duration": "140分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JQJ014",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "公式出演者情報で黒瀬りお30歳を確認。登場人物の年齢・同意に関する最終編集確認とAPI配信形式の照合が未完了のため公開保留。",
+      "formatNote": "メーカー公式ページでDVD品番JQJ014・DVD発売日2026-12-22・収録時間140分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間141分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
+    },
+    {
+      "productCode": "jur00945",
+      "apiProductCode": "jur00945",
+      "manufacturerProductCode": "JUR945",
+      "maker": "マドンナ",
+      "officialTitle": "息子の友人ともう5年間、セフレ関係を続けていますー。 年下の子と不埒な火遊び…中出し情事に溺れる私。",
+      "performer": "玉井晴香",
+      "releaseDate": "2026-12-22",
+      "duration": "120分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JUR945",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "息子の友人との関係を扱う筋書きで、相手の年齢が公式情報から明確に確認できないため公開保留。",
+      "formatNote": "メーカー公式ページでDVD品番JUR945・DVD発売日2026-12-22・収録時間120分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間121分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
+    },
+    {
+      "productCode": "jur00939",
+      "apiProductCode": "jur00939",
+      "manufacturerProductCode": "JUR939",
+      "maker": "マドンナ",
+      "officialTitle": "掃除中の無防備尻を即ズボされてまさかのケツ穴剥き出しでイキ狂い、何度も何度も生ハメSEXに溺れた美しすぎる人妻デカ尻家政婦。",
+      "performer": "結城花乃羽",
+      "releaseDate": "2026-12-22",
+      "duration": "120分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JUR939",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "公式紹介文に性的な強制・抵抗を示す描写があるため公開対象外として保留。",
+      "formatNote": "メーカー公式ページでDVD品番JUR939・DVD発売日2026-12-22・収録時間120分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間118分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
+    },
+    {
+      "productCode": "jur00948",
+      "apiProductCode": "jur00948",
+      "manufacturerProductCode": "JUR948",
+      "maker": "マドンナ",
+      "officialTitle": "恥辱のケツ穴ガン開き土下座レ×プ 暴走クレーマーの制御不能なバックピストンでおま○こオイルダダ漏れ絶頂してしまった自動車整備士の私。",
+      "performer": "竹内有紀",
+      "releaseDate": "2026-12-22",
+      "duration": "120分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JUR948",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "公式タイトル・紹介文がレイプおよび性的強制を明示するため公開対象外として保留。",
+      "formatNote": "メーカー公式ページでDVD品番JUR948・DVD発売日2026-12-22・収録時間120分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間119分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
+    },
+    {
+      "productCode": "jur00937",
+      "apiProductCode": "jur00937",
+      "manufacturerProductCode": "JUR937",
+      "maker": "マドンナ",
+      "officialTitle": "吹き出る汗、吹き飛ぶ理性―。 宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫SEX。",
+      "performer": "華宮椎奈",
+      "releaseDate": "2026-12-22",
+      "duration": "110分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JUR937",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "公式紹介文に言葉で抵抗する描写が含まれ、同意が明確と判断できないため公開保留。",
+      "formatNote": "メーカー公式ページでDVD品番JUR937・DVD発売日2026-12-22・収録時間110分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間114分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
+    },
+    {
+      "productCode": "roe00594",
+      "apiProductCode": "roe00594",
+      "manufacturerProductCode": "ROE594",
+      "maker": "マドンナ",
+      "officialTitle": "「ひとりで悩まないで。おばさんでよかったら…。」女性不信の青年を受け止めるはずが、その若い肉体に溺れ何度も絶頂してしまった私。 同情《性奉仕》ボランティア",
+      "performer": "一色桃子",
+      "releaseDate": "2026-12-22",
+      "duration": "140分",
+      "label": "MONROE",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/ROE594",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "公式紹介文の青年の年齢が明確でないため、登場人物が成人であることを確認できるまで公開保留。",
+      "formatNote": "メーカー公式ページでDVD品番ROE594・DVD発売日2026-12-22・収録時間140分・レーベルMONROEを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間136分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
+    },
+    {
+      "productCode": "roe00587",
+      "apiProductCode": "roe00587",
+      "manufacturerProductCode": "ROE587",
+      "maker": "マドンナ",
+      "officialTitle": "最愛の娘の彼氏と、大痙攣エビ反り性交に溺れた私。",
+      "performer": "杉咲穂果",
+      "releaseDate": "2026-12-22",
+      "duration": "140分",
+      "label": "MONROE",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/ROE587",
+      "verifiedFields": [
+        "正式タイトル",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル"
+      ],
+      "remainingChecks": [
+        "DMM API動画配信商品との形式・リンク整合性",
+        "API配信日とDVD発売日の区別",
+        "最終編集・安全性確認"
+      ],
+      "publicationHoldReason": "娘の彼氏の年齢が公式情報から明確に確認できないため、成人確認が完了するまで公開保留。",
+      "formatNote": "メーカー公式ページでDVD品番ROE587・DVD発売日2026-12-22・収録時間140分・レーベルMONROEを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間144分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
+      "publishable": false
     }
   ],
   "draftPreparationRefreshRequestedAt": "2026-12-24"
