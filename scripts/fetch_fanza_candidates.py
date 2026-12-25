@@ -2,6 +2,7 @@
 """Fetch the newest review-only FANZA video candidates. Never edits the live catalog."""
 import json, os, time, urllib.parse, urllib.request
 from pathlib import Path
+from fanza_review_state import collect_blocked_codes
 
 API_ID = os.environ.get("DMM_API_ID", "")
 AFFILIATE_ID = os.environ.get("DMM_AFFILIATE_ID", "")
@@ -83,6 +84,12 @@ def collect_catalog_codes(catalog):
     return collect_known_codes(catalog)
 
 
+def candidate_exclusion_codes(catalog, review_queue=None, verification=None):
+    """Exclude cataloged and already-published works, not legacy editorial holds."""
+    published = collect_blocked_codes(review_queue or {}, verification or {})["published"]
+    return collect_known_codes(catalog) | published
+
+
 def normalize_entities(items):
     """Keep only public-facing names and stable API IDs from ItemInfo arrays."""
     if isinstance(items, dict):
@@ -145,8 +152,9 @@ def main():
     verification_path = Path("data/fanza_official_verification.json")
     review_queue = json.loads(review_queue_path.read_text(encoding="utf-8")) if review_queue_path.exists() else {}
     verification = json.loads(verification_path.read_text(encoding="utf-8")) if verification_path.exists() else {}
-    # Do not repeatedly fetch works already published, held, or awaiting manual review.
-    existing = collect_known_codes(catalog, review_queue, verification)
+    # Only cataloged/published works are excluded. Legacy editorial holds must not
+    # suppress FANZA API products under the current API-first publication policy.
+    existing = candidate_exclusion_codes(catalog, review_queue, verification)
     all_items, api_total = [], None
     # Fetch the first page to learn the API's available result count.
     first_payload = fetch(1)
