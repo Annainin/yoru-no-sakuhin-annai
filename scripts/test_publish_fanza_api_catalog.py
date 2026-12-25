@@ -1,7 +1,13 @@
 import json
+import tempfile
 import unittest
+from pathlib import Path
 
-from scripts.publish_fanza_api_catalog import publication_batch, serialize_catalog
+from scripts.publish_fanza_api_catalog import (
+    is_replaceable_orphan_page,
+    publication_batch,
+    serialize_catalog,
+)
 
 
 class PublicationBatchTests(unittest.TestCase):
@@ -18,6 +24,45 @@ class PublicationBatchTests(unittest.TestCase):
         serialized = serialize_catalog(source)
         self.assertEqual(json.loads(serialized), source)
         self.assertTrue(serialized.endswith("\n"))
+
+    def test_matching_empty_orphan_shell_can_be_regenerated(self):
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / "work-demo123.html"
+            page.write_text(
+                '<link rel="canonical" href="https://annainin.github.io/yoru-no-sakuhin-annai/work-demo123.html">'
+                '<title>Demo Work｜作品詳細｜夜の作品案内所</title>'
+                '<h1 id="detailTitle">作品情報</h1><dl id="detailSpecs"></dl>'
+                '<section id="detailPurchase"></section><div id="relatedGrid"></div>'
+                '<small>権利確認前の画像は掲載していません</small>',
+                encoding="utf-8",
+            )
+            self.assertTrue(is_replaceable_orphan_page(page, "work-demo123", "Demo Work"))
+
+    def test_page_for_different_title_is_not_replaceable(self):
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / "work-demo123.html"
+            page.write_text(
+                '<link rel="canonical" href="https://annainin.github.io/yoru-no-sakuhin-annai/work-demo123.html">'
+                '<title>Other Work｜作品詳細｜夜の作品案内所</title>'
+                '<h1 id="detailTitle">作品情報</h1><dl id="detailSpecs"></dl>'
+                '<section id="detailPurchase"></section><div id="relatedGrid"></div>'
+                '<small>権利確認前の画像は掲載していません</small>',
+                encoding="utf-8",
+            )
+            self.assertFalse(is_replaceable_orphan_page(page, "work-demo123", "Demo Work"))
+
+    def test_page_with_nonmatching_canonical_is_not_replaceable(self):
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / "work-demo123.html"
+            page.write_text(
+                '<link rel="canonical" href="https://example.com/other.html">'
+                '<title>Demo Work｜作品詳細｜夜の作品案内所</title>'
+                '<h1 id="detailTitle">作品情報</h1><dl id="detailSpecs"></dl>'
+                '<section id="detailPurchase"></section><div id="relatedGrid"></div>'
+                '<small>権利確認前の画像は掲載していません</small>',
+                encoding="utf-8",
+            )
+            self.assertFalse(is_replaceable_orphan_page(page, "work-demo123", "Demo Work"))
 
 
 if __name__ == "__main__":
