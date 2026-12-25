@@ -14,15 +14,13 @@ OUTPUT = Path("data/fanza_priority_review.json")
 VERIFICATION_LOG = Path("data/fanza_official_verification.json")
 REVIEW_QUEUE = Path("data/fanza_review_queue.json")
 
+# Fictional themes and synopsis keywords do not block FANZA API products.
+# Compilation/collection remains a separate catalog-format rule.
 RULES = {
-    "age_or_school_ambiguity": r"女子校生|女子高生|高校|中学|小学生|未成年|少女|児童|幼女|ＪＫ|JK|J○|Ｊ○|J●|制服|学生|勉強|成績|教育ママ|保母|保育|部員|ブルマ|体操服|家庭教師|保健室|ランドセル|幼なじみ|幼馴染|思春期|学生寮|学園|生徒|教室|スクール|女子大生",
-    "coercion_or_criminal_theme": r"強制|強●|監禁|痴漢|凌辱|レイプ|レ●プ|無理やり|抵抗|嫌が|睡眠|昏睡|泥酔|盗撮|隠し撮り|拉致|強姦|暴行|不意打ち|つけ回し|つけまわし|戸惑|泣き叫|脅迫|弱みを握|言いなり|逆らえ|無断|ハメ撮り|盗み撮り|辱め|羞恥|力づく|力ずく|強要|させられ|逃げ|嫌だ|嫌なのに|帰してくれない|帰さない|捕食|声が出せない|気絶|薬漬け|奴隷|奴●|脅す|脅|黙って|痛めつけ|拘束|縛り|縛|折檻|強引|襲う|襲われ|NTR|寝取られ|媚薬|理解らせ|調教|服従|支配|洗脳|薬で|追い込|屈服|お仕置|監視|ストーカー",
-    "family_relationship_ambiguity": r"義父|義母|義兄|義妹|義姉|実父|実母|父親|親父|母親|母娘|父娘|近親|親子|兄妹|姉弟|叔父|叔母|祖父|祖母|家族",
     "compilation_or_collection": r"BEST|ベスト|総集編|完全版|コンプリート|コレクション|100タイトル|1000タイトル|全[0-9０-９]+タイトル|[0-9０-９]+タイトル|[0-9０-９]+人全員|ランキング",
-    # Conservative editorial hold for bodily-waste / scatological themes.
-    "scatological_or_excretion_theme": r"うんこ|糞|便|排泄|スカトロ|飲尿|放尿|おしっこ|小便|尿道|尿|お漏らし|おもらし|ゲロ|嘔吐|浣腸|便器|肉便器",
 }
 COMPILED = {name: re.compile(pattern, re.I) for name, pattern in RULES.items()}
+
 
 
 def is_vr(item):
@@ -79,20 +77,8 @@ def hold_reasons(item):
 
 
 def official_editorial_hold_reasons(record):
-    """Apply the same conservative screen to manually recorded manufacturer-page text."""
-    text_fields = (
-        "officialTitle", "officialDescription", "officialSynopsis",
-        "description", "synopsis", "editorialNotes",
-    )
-    text = " ".join(str(record.get(field, "")) for field in text_fields)
-    reasons = [name for name, pattern in COMPILED.items() if pattern.search(text)]
-    explicit = record.get("editorialHoldReasons") or []
-    if isinstance(explicit, str):
-        explicit = [explicit]
-    reasons.extend(str(reason) for reason in explicit if str(reason))
-    if record.get("publicationHoldReason") and "manual_publication_hold" not in reasons:
-        reasons.append("manual_publication_hold")
-    return list(dict.fromkeys(reasons))
+    """Do not apply content-based editorial screening to FANZA API products."""
+    return []
 
 
 def apply_official_verification(candidate_record, verified):
@@ -140,7 +126,7 @@ def make_record(item, rank, work_type):
             "出演者名を確認",
             "品番を確認",
             "発売日を確認",
-            "作品区分と安全性を確認",
+            "APIの商品コード・商品情報・画像・リンクの整合性を確認",
             "確認日を記録",
         ],
         "publishable": False,
@@ -226,14 +212,15 @@ def main():
             "出演者情報が1名だけ取得できている",
             "ジャンル情報に「単体作品」がある",
             "作品名・メーカー・発売日・画像・アフィリエイトリンクがそろっている",
-            "年齢・学校設定、非同意・犯罪・暴力、近親関係、総集編、排泄・スカトロ系テーマを示す語句が見つかった候補は自動で保留",
-            "公開済みの品番と明示的な安全・編集保留だけを除外。情報不足・確認中の候補は新しいAPI情報で再審査",
+            "フィクション上の設定・演出・テーマ・紹介文のキーワードでは保留しない",
+            "総集編・コレクションは従来の掲載形式ルールとして別途対象外",
+            "公開済みの品番のみ重複防止のため除外。旧内容保留・確認中の候補は再評価",
             "通常作品は発売日の新しい順に最大20件、VR作品は最大15件を選定",
         ],
         "importantLimitations": [
-            "この自動判定は候補を優先順位付けするための一次スクリーニングであり、安全性や公式情報を証明するものではない。",
-            "選定した作品もメーカー公式個別商品ページでの照合が完了するまで公開不可。",
-            "メーカー公式ページURLは推測で作成せず、確認後に登録する。",
+            "FANZA/DMM公式APIの商品情報を掲載元として使用し、メーカー公式ページとの追加照合は掲載条件にしない。",
+            "作品内容のキーワード審査は行わず、必須情報・重複・商品コード・画像・リンクの品質を確認する。",
+            
             "既存の公開カタログ catalog.json は変更していない。",
         ],
         "candidates": selected,
