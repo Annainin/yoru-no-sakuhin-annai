@@ -105,6 +105,31 @@ def normalize_api_detail_page(page):
     return page
 
 
+
+def normalize_legacy_site_copy(page):
+    """Remove obsolete maker-verification claims across every static page."""
+    replacements = {
+        "VERIFIED WORK INFORMATION": "FANZA API PRODUCT INFORMATION",
+        "メーカー公式の個別商品情報を確認 ↗": "FANZA/DMM商品情報APIのデータを確認 ↗",
+        "メーカー公式の個別商品ページを優先し、作品名、出演者、品番、発売日、収録時間などを照合します。": "作品情報はFANZA/DMM商品情報APIから取得し、必須項目・品番・画像・販売リンクなどの整合性を自動確認します。",
+        "公式の出演者一覧で名前を確認した段階の情報は、個別作品の確認済みデータとは区別します。": "出演者情報もFANZA/DMM商品情報APIから取得したデータを基準に掲載します。",
+        "メーカー公式個別商品ページで照合した作品一覧。": "FANZA/DMM商品情報APIに基づく掲載作品一覧。",
+        "公式プロフィール・出演者一覧への出典と、個別作品ページまで照合できた作品を表示します。": "FANZA/DMM商品情報APIの出演者情報と、掲載中の作品情報を表示します。",
+        "メーカー公式プロフィールとの照合は未実施です。": "",
+        "メーカー公式個別ページの追加照合は未実施です。": "",
+        "メーカー公式確認済み": "API取得情報",
+        "メーカー公式個別ページ確認済み": "API取得情報",
+        "公式個別商品ページ確認済み": "API取得情報",
+        "公式個別ページ確認済み": "API取得情報",
+        "メーカー公式一覧・発売日照合": "API取得情報",
+        "公式プロフィール確認済み・作品照合中": "出演作品情報を取得中",
+        "作品の正式表記・販売状況は、必ずリンク先のメーカー公式情報でご確認ください。": "作品の最新表記・販売状況は、FANZAの商品ページでご確認ください。",
+        "メーカー公式情報を照合して整理した詳細ページ。": "FANZA/DMM商品情報APIから取得した商品情報を掲載しています。",
+    }
+    for old, new in replacements.items():
+        page = page.replace(old, new)
+    return page
+
 def make_work_page(template, work_id, title):
     page = template.replace("work-mngs00079.html", work_id + ".html")
     page = page.replace("撮影会を舞台にした彩月七緒出演作品", esc(title))
@@ -366,6 +391,17 @@ def main():
             normalized_api_pages += 1
 
     print(f"Normalized API-origin detail-page labels: {normalized_api_pages}")
+
+    # Apply copy cleanup to every static HTML page, including articles, profiles,
+    # legal pages, legacy work pages, and newly generated pages.
+    normalized_site_pages = 0
+    for page_path in ROOT.glob("*.html"):
+        page = page_path.read_text(encoding="utf-8")
+        normalized = normalize_legacy_site_copy(page)
+        if normalized != page:
+            page_path.write_text(normalized, encoding="utf-8")
+            normalized_site_pages += 1
+    print(f"Normalized obsolete maker-verification copy across site pages: {normalized_site_pages}")
 
     # Persist aggregate publication metrics for the public automation dashboard.
     summary = {
