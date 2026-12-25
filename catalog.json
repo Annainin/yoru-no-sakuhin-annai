@@ -1,5 +1,5 @@
 {
-  "version": "6.3.68",
+  "version": "6.3.69",
   "updatedAt": "2026-12-25",
   "description": "FANZA API連携による自動更新。掲載作品645件、出演者470名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
@@ -1849,7 +1849,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406maraa00243"
-      ]
+      ],
+      "reading": "ゆうきゆい",
+      "readingSourceUrl": "https://avcolle.com/actress/yuukiyui/",
+      "readingSourceLabel": "AVコレナビ出演者プロフィール（かな表記）"
     },
     {
       "id": "fanza-1104299",
@@ -1862,7 +1865,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406maraa00242"
-      ]
+      ],
+      "reading": "なぎさいちか",
+      "readingSourceUrl": "https://darekore.jp/actress/%E6%B8%9A%E5%88%9D%E8%8A%B1/",
+      "readingSourceLabel": "この子だれ？出演者プロフィール（読み明記）"
     },
     {
       "id": "fanza-28496",
@@ -3516,7 +3522,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=bebl00085"
-      ]
+      ],
+      "reading": "あいらみさ",
+      "readingSourceUrl": "https://avcolle.com/actress/airamisa/",
+      "readingSourceLabel": "AVコレナビ出演者プロフィール（かな表記）"
     },
     {
       "id": "fanza-1111647",
@@ -6770,7 +6779,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406mbraa00370"
-      ]
+      ],
+      "reading": "ときためるも",
+      "readingSourceUrl": "https://twitcasting.tv/melmotokita",
+      "readingSourceLabel": "本人プロフィール（常田＝ときたの表記）"
     },
     {
       "id": "fanza-1102841",
@@ -6835,7 +6847,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406mbraa00362"
-      ]
+      ],
+      "reading": "おとわさな",
+      "readingSourceUrl": "https://darekore.jp/actress/%E9%9F%B3%E7%BE%BD%E3%81%95%E3%81%AA/",
+      "readingSourceLabel": "この子だれ？出演者プロフィール（読み明記）"
     },
     {
       "id": "fanza-1082548",
@@ -6848,7 +6863,10 @@
       "checkedAt": "2026-12-24",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=406maraa00240"
-      ]
+      ],
+      "reading": "つきみるい",
+      "readingSourceUrl": "https://darekore.jp/actress/%E6%9C%88%E8%A6%8B%E3%82%8B%E3%81%84/",
+      "readingSourceLabel": "この子だれ？出演者プロフィール（読み明記）"
     },
     {
       "id": "fanza-1111974",
