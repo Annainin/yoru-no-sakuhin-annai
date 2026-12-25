@@ -8,6 +8,7 @@ import sys
 import os
 import hashlib
 from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 try:
@@ -22,6 +23,16 @@ CANDIDATES = ROOT / "data/fanza_candidates.json"
 WORK_TEMPLATE = ROOT / "work-mngs00079.html"
 PERFORMER_TEMPLATE = ROOT / "performer-satsuki-nao.html"
 BASE = "https://annainin.github.io/yoru-no-sakuhin-annai/"
+
+JST = ZoneInfo("Asia/Tokyo")
+
+
+def current_jst_date(now=None):
+    """Return the Japan calendar date, independent of the GitHub runner timezone."""
+    moment = now or datetime.now(timezone.utc)
+    if moment.tzinfo is None or moment.utcoffset() is None:
+        raise ValueError("now must be timezone-aware")
+    return moment.astimezone(JST).date()
 
 # Fictional themes are not publication filters for products supplied by FANZA.
 # Keep only the separate catalog-format curation rule for compilations.
@@ -223,7 +234,7 @@ def main():
     performer_by_name = {p.get("name"): p for p in performers if p.get("name")}
     work_template = WORK_TEMPLATE.read_text(encoding="utf-8")
     performer_template = PERFORMER_TEMPLATE.read_text(encoding="utf-8")
-    today = date.today().isoformat()
+    today = current_jst_date().isoformat()
     eligible = []
     holds = {}
     rejection_counts = {
@@ -375,7 +386,7 @@ def main():
                         "sourceType": "fanza_api_item",
                         "catalogStatus": "api_verified",
                         "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。",
-                        "checkedAt": date.today().isoformat(),
+                        "checkedAt": current_jst_date().isoformat(),
                         "verificationSources": [item["productUrl"]],
                     }
                     pending_performers.append(performer)
@@ -430,7 +441,7 @@ def main():
             "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
             "verificationStatus": "fanza_api_item",
             "verificationNote": "作品名・出演者・品番・発売日・販売ページはFANZA/DMM商品情報APIから取得しています。",
-            "checkedAt": date.today().isoformat(),
+            "checkedAt": current_jst_date().isoformat(),
             "editorialSummary": f"{'・'.join(p['name'] for p in item['actresses'])}出演。{item['maker']}の{release}発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
             "imageUrl": item["imageUrl"],
             "imageSource": "DMM Webサービス 商品情報API",
@@ -515,7 +526,7 @@ def main():
         print("No new eligible records to publish; refreshed catalog description.")
         return 0
 
-    catalog["updatedAt"] = date.today().isoformat()
+    catalog["updatedAt"] = current_jst_date().isoformat()
     old_version = str(catalog.get("version", "6.3.27"))
     match = re.search(r"(\d+)\.(\d+)\.(\d+)", old_version)
     if match:
@@ -568,11 +579,11 @@ def main():
     for w in added:
         node = ET.SubElement(root, f"{{{ns}}}url")
         ET.SubElement(node, f"{{{ns}}}loc").text = BASE + w["id"] + ".html"
-        ET.SubElement(node, f"{{{ns}}}lastmod").text = date.today().isoformat()
+        ET.SubElement(node, f"{{{ns}}}lastmod").text = current_jst_date().isoformat()
     for p in new_performers:
         node = ET.SubElement(root, f"{{{ns}}}url")
         ET.SubElement(node, f"{{{ns}}}loc").text = BASE + "performer-" + p["id"] + ".html"
-        ET.SubElement(node, f"{{{ns}}}lastmod").text = date.today().isoformat()
+        ET.SubElement(node, f"{{{ns}}}lastmod").text = current_jst_date().isoformat()
     ET.register_namespace("", ns)
     tree.write(xml_path, encoding="utf-8", xml_declaration=True)
 

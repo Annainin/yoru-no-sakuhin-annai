@@ -3,7 +3,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from datetime import datetime, timezone
+
 from scripts.publish_fanza_api_catalog import (
+    current_jst_date,
     HOLD_RE,
     image_path_identifier,
     is_replaceable_orphan_page,
@@ -16,6 +19,14 @@ from scripts.publish_fanza_api_catalog import (
 
 
 class PublicationBatchTests(unittest.TestCase):
+    def test_publication_date_uses_japan_timezone_after_utc_midnight(self):
+        utc_time = datetime(2026, 12, 25, 15, 30, tzinfo=timezone.utc)
+        self.assertEqual(current_jst_date(utc_time).isoformat(), "2026-12-26")
+
+    def test_publication_date_rejects_naive_datetime(self):
+        with self.assertRaises(ValueError):
+            current_jst_date(datetime(2026, 12, 26, 0, 30))
+
     def test_api_image_path_identifier_uses_parent_folder(self):
         self.assertEqual(
             image_path_identifier("https://pics.dmm.co.jp/digital/video/apiimage00999/apiimage00999pl.jpg"),
