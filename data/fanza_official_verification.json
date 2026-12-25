@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "description": "Manufacturer-page checks for FANZA API review candidates. Records here do not by themselves authorize public publication; media-format and final editorial checks remain separate.",
   "records": [
     {
@@ -433,6 +433,194 @@
         "API候補の出演者と公式出演者の不一致解消"
       ],
       "reviewNote": "DMM API候補ではJUR00812／竹内有紀として取得されたが、マドンナ公式トップの発売作品一覧に同一タイトル「宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫SEX。」が掲載され、出演者リンクは小島みなみを示している。公式一覧上でAPI候補の竹内有紀と不一致。品番JUR812との対応も公式個別商品ページで未確認。API候補と公式掲載作品を同一と推定せず、出演者・品番の一致が確認できるまで公開保留。",
+      "publishable": false
+    },
+    {
+      "productCode": "juvr00326",
+      "apiProductCode": "juvr00326",
+      "manufacturerProductCode": "JUVR326",
+      "maker": "マドンナ",
+      "officialTitle": "初VR華宮椎奈 怪我した僕を世話してくれる兄貴の嫁・椎奈さんのびしょ濡れ介護 水浸しの身体を熱く蕩かせる密着中出し性交 超高画質８K",
+      "performer": "華宮椎奈",
+      "releaseDate": "2026-12-23",
+      "duration": "95分",
+      "label": "MadonnaVR",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JUVR326",
+      "verifiedFields": [
+        "正式作品ページ",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "FANZA購入導線"
+      ],
+      "remainingChecks": [
+        "API配信商品の形式・リンク整合性",
+        "配信開始日とDVD発売日の区別",
+        "掲載用短縮タイトル",
+        "年齢・設定の明確性を含む最終編集審査"
+      ],
+      "formatNote": "公式ページはDVD品番JUVR326・95分・MadonnaVRを表示し、FANZA購入導線はダウンロード＋ストリーミング。API側はVR動画配信・2026-12-23・95分。公式あらすじに受験生の設定があるため、登場人物の年齢が明確になるまで公開保留。",
+      "publicationHoldReason": "公式あらすじに「受験生」の設定があり、登場人物の成人性をページ上で明確に確認できないため公開保留。",
+      "publishable": false
+    },
+    {
+      "productCode": "juvr00323",
+      "apiProductCode": "juvr00323",
+      "manufacturerProductCode": "JUVR323",
+      "maker": "マドンナ",
+      "officialTitle": "初VR三浦奈々と濃密に舌を絡め合い唾液滴る顔面密着キス特化VR 「うち、近いからおいで」 帰り道、ゲリラ豪雨でびしょ濡れの僕は一緒にいた奈々さんの家に緊急避難!! 冷えた身体をお互い密着させて 温め合う中出し不貞SEXに溺れた 超高画質８K",
+      "performer": "三浦奈々",
+      "releaseDate": "2026-12-25",
+      "duration": "85分",
+      "label": "MadonnaVR",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JUVR323",
+      "verifiedFields": [
+        "正式作品ページ",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "FANZA購入導線"
+      ],
+      "remainingChecks": [
+        "API配信商品の形式・リンク整合性",
+        "配信開始日とDVD発売日の区別",
+        "掲載用短縮タイトル",
+        "最終編集・安全性確認"
+      ],
+      "formatNote": "公式ページはDVD品番JUVR323・85分・MadonnaVRを表示し、FANZA購入導線はダウンロード＋ストリーミング。API側のVR動画配信情報とDVD品番は別形式として保持し、リンク先SKUの一致確認が必要。",
+      "publishable": false
+    },
+    {
+      "productCode": "jqj00015",
+      "apiProductCode": "jqj00015",
+      "manufacturerProductCode": "JQJ015",
+      "maker": "マドンナ",
+      "officialTitle": "歩くフェロモン爆弾、マドンナ専属第２章―。 性欲が果てるまで貪り尽くす、汗まみれ濃密接吻性交。",
+      "performer": "生田澪",
+      "releaseDate": "2026-12-22",
+      "duration": "140分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JQJ015",
+      "verifiedFields": [
+        "正式作品ページ",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "FANZA購入導線"
+      ],
+      "remainingChecks": [
+        "API配信商品の形式・リンク整合性",
+        "配信開始日とDVD発売日の区別",
+        "掲載用短縮タイトル",
+        "最終編集・安全性確認"
+      ],
+      "formatNote": "公式ページはDVD品番JQJ015・140分・Madonnaを表示し、FANZA購入導線にダウンロード＋ストリーミングとDVDを掲載。API側は動画配信商品で、発売日・収録時間に差があるため別項目として保持。",
+      "publishable": false
+    },
+    {
+      "productCode": "jqj00006",
+      "apiProductCode": "jqj00006",
+      "manufacturerProductCode": "JQJ006",
+      "maker": "マドンナ",
+      "officialTitle": "デビュー15周年 小島みなみの全てをアナタに。 “こじみな”の“今”を感じ合う筋書きのないオトナの記念旅行",
+      "performer": "小島みなみ",
+      "releaseDate": "2026-12-22",
+      "duration": "120分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JQJ006",
+      "verifiedFields": [
+        "正式作品ページ",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "FANZA購入導線"
+      ],
+      "remainingChecks": [
+        "API配信商品の形式・リンク整合性",
+        "配信開始日とDVD発売日の区別",
+        "掲載用短縮タイトル",
+        "最終編集・安全性確認"
+      ],
+      "formatNote": "公式ページはDVD品番JQJ006・120分・Madonnaを表示し、FANZA購入導線にダウンロード＋ストリーミングとDVDを掲載。API側は動画配信商品で、発売日・収録時間に差があるため別項目として保持。",
+      "publishable": false
+    },
+    {
+      "productCode": "roe00590",
+      "apiProductCode": "roe00590",
+      "manufacturerProductCode": "ROE590",
+      "maker": "マドンナ",
+      "officialTitle": "この人妻、罪なほどにエロいー。隠れHカップの隠れ性豪ミセス 水瀬茉奈美 43歳　AV DEBUT",
+      "performer": "水瀬茉奈美",
+      "releaseDate": "2026-12-22",
+      "duration": "140分",
+      "label": "MONROE",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/ROE590",
+      "verifiedFields": [
+        "正式作品ページ",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "FANZA購入導線",
+        "出演者の年齢表記"
+      ],
+      "remainingChecks": [
+        "API配信商品の形式・リンク整合性",
+        "配信開始日とDVD発売日の区別",
+        "掲載用短縮タイトル",
+        "最終編集・安全性確認"
+      ],
+      "formatNote": "公式ページはDVD品番ROE590・140分・MONROEを表示し、出演者を43歳と明記。FANZA購入導線にダウンロード＋ストリーミングとDVDを掲載。API側は動画配信商品で、配信開始日・収録時間に差があるため別項目として保持。",
+      "publishable": false
+    },
+    {
+      "productCode": "jqj00016",
+      "apiProductCode": "jqj00016",
+      "manufacturerProductCode": "JQJ016",
+      "maker": "マドンナ",
+      "officialTitle": "MADONNA DEBUT 全方位『神美』BODYのイイオンナ 一宮るい 長い手足を絡ませる大人の濃密ベロキス中出しＳＥＸ３本番",
+      "performer": "一宮るい",
+      "releaseDate": "2026-12-22",
+      "duration": "150分",
+      "label": "Madonna",
+      "verificationStatus": "official_maker_product_page",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JQJ016",
+      "verifiedFields": [
+        "正式作品ページ",
+        "出演者",
+        "DVD発売日",
+        "メーカー品番",
+        "収録時間",
+        "レーベル",
+        "FANZA購入導線"
+      ],
+      "remainingChecks": [
+        "API配信商品の形式・リンク整合性",
+        "配信開始日とDVD発売日の区別",
+        "掲載用短縮タイトル",
+        "最終編集・安全性確認"
+      ],
+      "formatNote": "公式ページはDVD品番JQJ016・150分・Madonnaを表示し、FANZA購入導線にダウンロード＋ストリーミングとDVDを掲載。API側は動画配信商品で、発売日・収録時間に差があるため別項目として保持。",
       "publishable": false
     }
   ],
