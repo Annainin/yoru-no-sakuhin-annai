@@ -172,7 +172,6 @@ def main():
 
     # Publish every record that passes the data-quality and duplicate checks.
     # There is no fixed per-run item cap; API limits and workflow runtime remain the practical bounds.
-    publication_cap = None
 
     added = []
     added_performers = []
