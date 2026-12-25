@@ -23,12 +23,10 @@ PERFORMER_TEMPLATE = ROOT / "performer-satsuki-nao.html"
 BASE = "https://annainin.github.io/yoru-no-sakuhin-annai/"
 MAX_PER_RUN = 20
 
+# Fictional themes are not publication filters for products supplied by FANZA.
+# Keep only the separate catalog-format curation rule for compilations.
 HOLD_RULES = {
-    "age_or_school_ambiguity": r"女子校生|女子高生|高校|中学|小学生|未成年|少女|児童|幼女|JK|ＪＫ|J○|Ｊ○|J●|学生|学園|生徒|教室|スクール|女子大生|制服|保育|保母|ランドセル|ブルマ|体操服|思春期|幼なじみ|幼馴染|学生寮|部員|家庭教師|保健室",
-    "coercion_or_criminal_theme": r"強制|強●|監禁|痴漢|凌辱|レイプ|レ●プ|無理やり|抵抗|嫌が|睡眠|昏睡|泥酔|盗撮|隠し撮り|拉致|強姦|暴行|不意打ち|つけ回し|つけまわし|戸惑|泣き叫|脅迫|弱みを握|言いなり|逆らえ|無断|ハメ撮り|盗み撮り|辱め|羞恥|力づく|力ずく|強要|させられ|逃げ|嫌だ|嫌なのに|帰してくれない|帰さない|捕食|声が出せない|気絶|薬漬け|奴隷|奴●|脅す|黙って|痛めつけ|拘束|縛り|折檻|強引|襲う|襲われ|NTR|寝取られ|媚薬|理解らせ|調教|服従|支配|洗脳|薬で|追い込|屈服|お仕置|監視|ストーカー",
-    "family_relationship_ambiguity": r"義父|義母|義兄|義妹|義姉|実父|実母|父親|母親|母娘|父娘|近親|親子|兄妹|姉弟|叔父|叔母|祖父|祖母|家族",
     "compilation_or_collection": r"BEST|ベスト|総集編|完全版|コンプリート|コレクション|ランキング|全[0-9０-９]+タイトル",
-    "scatological_or_excretion_theme": r"うんこ|糞|便|排泄|スカトロ|飲尿|放尿|おしっこ|小便|尿道|尿|お漏らし|おもらし|ゲロ|嘔吐|浣腸|便器|肉便器",
 }
 HOLD_RE = {k: re.compile(v, re.I) for k, v in HOLD_RULES.items()}
 
