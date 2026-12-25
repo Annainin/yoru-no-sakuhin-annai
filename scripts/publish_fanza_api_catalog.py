@@ -92,6 +92,27 @@ def make_performer_page(template, performer_id, name):
     page = page.replace("公式プロフィール・出演者一覧への出典と、個別作品ページまで照合できた作品を表示します。", "FANZA/DMM商品情報APIの出演者情報と、掲載中の作品情報を表示します。")
     return page
 
+def is_replaceable_orphan_page(page_path, work_id, title):
+    """Allow regeneration only for an unlisted, empty generated shell matching this exact work."""
+    if not page_path.is_file():
+        return False
+    page = page_path.read_text(encoding="utf-8")
+    canonical = re.search(r'<link rel="canonical" href="([^"]+)"', page)
+    page_title = re.search(r"<title>(.*?)</title>", page, re.S)
+    if not canonical or canonical.group(1) != BASE + work_id + ".html" or not page_title:
+        return False
+    visible_title = html.unescape(page_title.group(1)).split("｜作品詳細｜")[0].strip()
+    if visible_title != str(title or "").strip():
+        return False
+    required_shell_markers = (
+        'id="detailTitle">作品情報</h1>',
+        'id="detailSpecs"',
+        'id="detailPurchase"',
+        'id="relatedGrid"',
+        "権利確認前の画像は掲載していません",
+    )
+    return all(marker in page for marker in required_shell_markers)
+
 def main():
     if not CANDIDATES.exists():
         raise SystemExit("candidate file missing")
@@ -183,6 +204,7 @@ def main():
     added_performers = []
     publication_skip_reasons = {"invalid_slug": 0, "existing_work_id_or_page": 0, "performer_id_conflict": 0}
     publication_skip_details = []
+    reused_orphan_pages = []
     for release, normalized, item, keys in publication_batch(eligible):
         code = str(item.get("productCode") or item.get("contentId"))
         slug = compact(code)
@@ -191,8 +213,14 @@ def main():
             continue
         work_id = "work-" + slug
         catalog_work_exists = any(w.get("id") == work_id for w in works)
-        page_exists = (ROOT / (work_id + ".html")).exists()
-        if catalog_work_exists or page_exists:
+        page_path = ROOT / (work_id + ".html")
+        page_exists = page_path.exists()
+        replaceable_orphan = (
+            page_exists
+            and not catalog_work_exists
+            and is_replaceable_orphan_page(page_path, work_id, str(item.get("title") or ""))
+        )
+        if catalog_work_exists or (page_exists and not replaceable_orphan):
             publication_skip_reasons["existing_work_id_or_page"] += 1
             publication_skip_details.append({
                 "workId": work_id,
@@ -200,8 +228,11 @@ def main():
                 "title": str(item.get("title") or ""),
                 "catalogWorkExists": catalog_work_exists,
                 "pageExists": page_exists,
+                "replaceableOrphanPage": replaceable_orphan,
             })
             continue
+        if replaceable_orphan:
+            reused_orphan_pages.append(work_id)
         actress = item["actresses"][0]
         name = str(actress["name"]).strip()
         api_id = str(actress["id"]).strip()
@@ -289,6 +320,7 @@ def main():
         "newPerformersThisRun": len(added_performers),
         "publicationSkipReasons": publication_skip_reasons,
         "publicationSkipDetails": publication_skip_details,
+        "reusedOrphanPages": reused_orphan_pages,
         "works": len(works),
         "performers": len(performers),
         "holdReasonCounts": holds,
@@ -296,7 +328,7 @@ def main():
     (ROOT / "data/fanza_publish_summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    print(f"Strictly eligible: {len(eligible)}; published: {len(added)}; publication skips: {json.dumps(publication_skip_reasons, ensure_ascii=False)}.")
+    print(f"Strictly eligible: {len(eligible)}; published: {len(added)}; reused orphan placeholders: {len(reused_orphan_pages)}; publication skips: {json.dumps(publication_skip_reasons, ensure_ascii=False)}.")
 
     if not added:
         CATALOG.write_text(serialize_catalog(catalog), encoding="utf-8")
