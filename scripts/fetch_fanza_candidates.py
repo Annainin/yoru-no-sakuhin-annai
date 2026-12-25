@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch the newest review-only FANZA video candidates. Never edits the live catalog."""
+"""Fetch FANZA video candidates; the publisher validates before catalog updates."""
 import json, os, time, urllib.parse, urllib.request
 from pathlib import Path
 try:
@@ -18,7 +18,7 @@ API_MAX_OFFSET = 5000
 REQUEST_DELAY_SECONDS = 0.25
 
 ACTRESS_SEARCH_PAGE_SIZE = 100
-ACTRESS_DISCOVERY_PROFILE_LIMIT = 300
+ACTRESS_DISCOVERY_PROFILE_LIMIT = 500
 
 
 def actress_search_offsets(total_count, page_size=ACTRESS_SEARCH_PAGE_SIZE, max_profiles=ACTRESS_DISCOVERY_PROFILE_LIMIT):
