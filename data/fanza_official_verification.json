@@ -581,22 +581,23 @@
       "officialUrl": "https://madonna-av.com/works/detail/ROE590",
       "verifiedFields": [
         "正式作品ページ",
-        "出演者",
-        "DVD発売日",
+        "出演者と公式プロフィール",
+        "DVD発売日・収録時間・レーベル",
         "メーカー品番",
-        "収録時間",
-        "レーベル",
-        "FANZA購入導線",
-        "出演者の年齢表記"
+        "FANZAダウンロード＋ストリーミング導線",
+        "公式リンクのCIDとAPI contentIdの一致",
+        "DVD版とAPI動画配信版の日付・収録時間の区別"
       ],
       "remainingChecks": [
-        "API配信商品の形式・リンク整合性",
-        "配信開始日とDVD発売日の区別",
         "掲載用短縮タイトル",
-        "最終編集・安全性確認"
+        "最終編集・安全性確認（あらすじ中の大学生の年齢が明記されていない点）"
       ],
-      "formatNote": "公式ページはDVD品番ROE590・140分・MONROEを表示し、出演者を43歳と明記。FANZA購入導線にダウンロード＋ストリーミングとDVDを掲載。API側は動画配信商品で、配信開始日・収録時間に差があるため別項目として保持。",
-      "publishable": false
+      "formatNote": "メーカー公式ページはDVD ROE590・140分・MONROE、発売日2026-12-22を表示。FANZAのダウンロード＋ストリーミング導線のCIDはroe00590で、既存API商品のcontentIdおよびアフィリエイト遷移先IDと一致。既存API商品は動画配信版で配信開始日2026-12-18・139分。DVD版と動画配信版は形式・日付・収録時間を分けて扱う。",
+      "publishable": false,
+      "performerUrl": "https://madonna-av.com/actress/detail/877358",
+      "editorialReview": "出演者は公式商品ページで43歳と明記され、公式プロフィールも確認。あらすじに相手役を「大学生」とする記述があるが、年齢が明示されていない。未成年を示す記述は確認できない一方、年齢を断定できないため、公開可否は保守的に保留。",
+      "publicationHoldReason": "公式あらすじ中の相手役「大学生」の年齢が明記されていないため、成人確認ができるまで公開候補から保留。",
+      "publicationStatus": "already_in_catalog_api_record_pending_editorial_review"
     },
     {
       "productCode": "jqj00016",
