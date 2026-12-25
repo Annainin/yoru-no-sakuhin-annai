@@ -418,22 +418,32 @@
       "apiProductCode": "jur00812",
       "manufacturerProductCode": "JUR812",
       "maker": "マドンナ",
-      "officialTitle": "宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫SEX。",
-      "performer": "小島みなみ（公式発売作品一覧のリンク先）",
+      "officialTitle": "宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫ＳＥＸ。",
+      "performer": "竹内有紀",
       "apiPerformerCandidate": "竹内有紀",
-      "verificationStatus": "official_source_conflict",
-      "checkedAt": "2026-12-24",
-      "officialUrl": "https://madonna-av.com/top",
+      "verificationStatus": "official_maker_product_page_editorial_hold",
+      "checkedAt": "2026-12-25",
+      "officialUrl": "https://madonna-av.com/works/detail/JUR812",
       "verifiedFields": [
-        "公式発売作品一覧に同一タイトルを確認",
-        "公式一覧の出演者リンク先は小島みなみ"
+        "メーカー公式個別商品ページでJUR812を確認",
+        "公式個別ページの出演者名と公式出演者プロフィールの一致（竹内有紀）",
+        "DVD品番・発売日・収録時間・レーベル",
+        "公式FANZA動画購入リンクのCID（jur00812）",
+        "出演者18歳以上のメーカー共通注記"
       ],
       "remainingChecks": [
-        "JUR812の公式個別商品ページ確認",
-        "API候補の出演者と公式出演者の不一致解消"
+        "最終編集・安全性確認（公式あらすじに言葉で抵抗する描写があるため、同意が明確でない）"
       ],
       "reviewNote": "DMM API候補ではJUR00812／竹内有紀として取得されたが、マドンナ公式トップの発売作品一覧に同一タイトル「宙に浮くほどイキ飛び跳ねる、真夏の大痙攣エビ反り不倫SEX。」が掲載され、出演者リンクは小島みなみを示している。公式一覧上でAPI候補の竹内有紀と不一致。品番JUR812との対応も公式個別商品ページで未確認。API候補と公式掲載作品を同一と推定せず、出演者・品番の一致が確認できるまで公開保留。",
-      "publishable": false
+      "publishable": false,
+      "releaseDate": "2026-07-28",
+      "duration": "160分",
+      "label": "Madonna",
+      "performerUrl": "https://madonna-av.com/actress/detail/228246",
+      "formatNote": "メーカー公式個別ページはDVD JUR812・2026-07-28発売・160分・Madonnaを表示。公式FANZA動画購入リンクのCIDはjur00812。API候補の出演者は竹内有紀で、個別ページおよび公式出演者プロフィール（/actress/detail/228246）と一致。公式発売作品一覧の旧リンク先に基づく小島みなみ表記は誤りとして訂正。動画配信商品の配信日・収録時間などの詳細なAPI整合性は未検証のため、確認済み扱いにしない。",
+      "editorialReview": "公式あらすじには、夫の部下に求められた女性が「言葉では抵抗しつつも」と記載されている。身体の反応を併記していても、言葉による抵抗がある以上、同意が明確とは判断しない。メーカー共通注記で出演女優全員18歳以上であることは確認したが、同意面の懸念は解消しないため公開対象外として保留。",
+      "publicationHoldReason": "公式あらすじに言葉で抵抗する描写があり、同意が明確でないため公開対象外として保留。",
+      "publicationStatus": "already_in_catalog_api_record_pending_editorial_review"
     },
     {
       "productCode": "juvr00326",
