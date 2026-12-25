@@ -118,6 +118,18 @@ def first_name(items):
     return rows[0]["name"] if rows else ""
 
 
+def merge_actress_entities(primary, supplemental):
+    """Merge iteminfo performers with performers proven by actress-filtered API results."""
+    merged = []
+    seen = set()
+    for row in normalize_entities(primary) + normalize_entities(supplemental):
+        key = (row["name"], row["id"])
+        if key not in seen:
+            seen.add(key)
+            merged.append(row)
+    return merged
+
+
 def sample_image_urls(value):
     """Extract only image URLs from the documented sampleImageURL structure."""
     found = []
@@ -300,7 +312,7 @@ def main():
         discovered_actresses = item.get("_discovered_actresses") or []
         if isinstance(discovered_actresses, dict):
             discovered_actresses = [discovered_actresses]
-        actresses = list(actresses) + list(discovered_actresses)
+        actresses = merge_actress_entities(actresses, discovered_actresses)
         makers = normalize_entities(info.get("maker") or [])
         labels = normalize_entities(info.get("label") or [])
         genres = normalize_entities(info.get("genre") or [])
