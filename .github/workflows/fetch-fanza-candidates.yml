@@ -77,6 +77,13 @@ jobs:
           retention-days: 14
       - name: Publish all eligible API records without a fixed per-run cap
         run: python3 scripts/publish_fanza_api_catalog.py
+      - name: Upload FANZA publication diagnostics
+        uses: actions/upload-artifact@v4
+        with:
+          name: fanza-publication-diagnostics
+          path: data/fanza_publish_summary.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Update public automation status dashboard
         env:
           GITHUB_RUN_ID: ${{ github.run_id }}
