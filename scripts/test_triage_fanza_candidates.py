@@ -90,6 +90,19 @@ class TriageRulesTest(unittest.TestCase):
         self.assertIn("mngs79", found)
 
 
+    def test_main_skips_when_candidate_batch_is_missing_and_preserves_existing_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            input_path = root / "missing-candidates.json"
+            output_path = root / "priority.json"
+            original = {"sentinel": "keep-existing-queue"}
+            output_path.write_text(json.dumps(original), encoding="utf-8")
+            captured = StringIO()
+            with patch.object(triage, "INPUT", input_path), patch.object(triage, "OUTPUT", output_path), redirect_stdout(captured):
+                triage.main()
+            self.assertEqual(original, json.loads(output_path.read_text(encoding="utf-8")))
+            self.assertIn("unchanged", captured.getvalue())
+
     def test_main_excludes_previously_reviewed_items_from_priority_batch(self):
         reviewed = candidate()
         reviewed["productCode"] = "test00001"

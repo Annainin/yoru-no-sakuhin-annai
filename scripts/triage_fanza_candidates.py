@@ -109,6 +109,9 @@ def make_record(item, rank, work_type):
 
 
 def main():
+    if not INPUT.exists():
+        print("No FANZA candidate batch found; leaving the existing review priority queue unchanged.")
+        return
     data = json.loads(INPUT.read_text(encoding="utf-8"))
     items = data.get("candidates", [])
     pool = []
