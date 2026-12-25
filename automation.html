@@ -13,7 +13,7 @@
 <main class="status-wrap"><div class="eyebrow">AUTOMATION STATUS</div><h1>自動更新状況</h1>
 <p class="status-muted">GitHub Actionsで定期実行している作品データ取得・精査・公開処理の集計です。</p>
 <section class="status-card"><h2>現在の掲載データ</h2><div class="status-grid"><div class="status-metric"><strong id="works">—</strong><span>掲載作品</span></div><div class="status-metric"><strong id="performers">—</strong><span>出演者</span></div><div class="status-metric"><strong id="published">—</strong><span>今回の追加作品</span></div><div class="status-metric"><strong id="candidates">—</strong><span>今回の新規候補</span></div></div></section>
-<section class="status-card"><h2>最終正常終了</h2><p id="updated" class="status-muted">読み込み中…</p><p id="version" class="status-muted"></p><p id="scan" class="status-muted"></p><p id="review" class="status-muted"></p><p id="runlink" class="status-muted"></p></section>
+<section class="status-card"><h2>最終正常終了</h2><p id="updated" class="status-muted">読み込み中…</p><p id="version" class="status-muted"></p><p id="scan" class="status-muted"></p><p id="runlink" class="status-muted"></p></section>
 <p class="status-muted">※ 候補数は公開数ではありません。作品は重複・情報不足・掲載基準などを確認し、厳格な条件を通過した場合のみ公開します。ここに表示するのは正常終了した最新の記録です。</p>
 </main><footer class="site-footer"><div class="footer-inner"><a class="footer-brand" href="index.html">夜の作品案内所</a></div></footer>
 <script>
@@ -25,7 +25,7 @@ document.getElementById('candidates').textContent=d.scan.newCandidates;
 document.getElementById('updated').textContent='更新日時：'+new Date(d.updatedAt).toLocaleString('ja-JP');
 document.getElementById('version').textContent='カタログ：v'+d.catalog.version+'（データ更新日 '+d.catalog.updatedAt+'）';
 document.getElementById('scan').textContent='API取得：'+Number(d.scan.fetched).toLocaleString()+'件 / 新規候補 '+Number(d.scan.newCandidates).toLocaleString()+'件';
-document.getElementById('review').textContent='優先確認キュー：'+(d.review.priorityBatch.total||0)+'件 / 厳格条件通過 '+d.publication.eligibleAfterStrictChecks+'件';
+
 if(d.run.url){const a=document.createElement('a');a.href=d.run.url;a.className='status-link';a.textContent='GitHubで実行記録を見る';document.getElementById('runlink').appendChild(a)}
 }).catch(()=>{document.getElementById('updated').textContent='自動更新状況は、最初の正常終了後に表示されます。'});
 </script></body></html>

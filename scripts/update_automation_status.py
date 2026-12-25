@@ -16,7 +16,6 @@ def read_json(path, default=None):
 def main():
     catalog = read_json(ROOT / "catalog.json", {})
     scan = read_json(ROOT / "data/fanza_candidates.json", {})
-    queue = read_json(ROOT / "data/fanza_priority_review.json", {})
     publish = read_json(ROOT / "data/fanza_publish_summary.json", {})
     works = catalog.get("works", [])
     performers = catalog.get("performers", [])
@@ -61,10 +60,6 @@ def main():
             "newCandidates": scan.get("newCandidates", 0),
             "vrCandidates": scan.get("vrCandidates", 0),
             "skippedExistingOrIncomplete": scan.get("skippedExistingOrIncomplete", 0),
-        },
-        "review": {
-            "priorityBatch": queue.get("priorityBatch", {}),
-            "candidatePoolAfterConservativeScreen": queue.get("candidatePoolAfterConservativeScreen", 0),
         },
         "publication": {
             "eligibleAfterStrictChecks": publish.get("eligibleAfterStrictChecks", 0),
