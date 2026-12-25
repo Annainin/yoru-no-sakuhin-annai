@@ -14,8 +14,8 @@ def sync(root=ROOT):
     works = len(catalog.get("works", []))
     performers = len(catalog.get("performers", []))
     catalog["description"] = (
-        f"FANZA API連携による自動更新。掲載作品{works}件、出演者{performers}名。"
-        "API情報を基礎に自動精査し、保留対象を除外して掲載。"
+        f"FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品{works}件、出演者{performers}名。"
+        "重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。"
     )
     catalog_path.write_text(
         json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
