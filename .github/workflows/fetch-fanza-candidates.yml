@@ -8,7 +8,6 @@ on:
       - "scripts/fetch_fanza_candidates.py"
       - "scripts/update_automation_status.py"
       - "automation.html"
-      - "automation-status.json"
       - "scripts/test_fetch_fanza_candidates.py"
       - "scripts/enrich_catalog_from_api.py"
       - "scripts/audit_fanza_metadata_apis.py"
