@@ -1,6 +1,7 @@
 import unittest
 
 from scripts.validate_catalog import (
+    api_content_id_matches,
     has_expected_canonical,
     is_safe_https_url,
     normalized_product_code_keys,
@@ -37,6 +38,25 @@ class SafeHttpsUrlTests(unittest.TestCase):
         self.assertEqual({"mngs079", "mngs79"}, normalized_product_code_keys("MNGS079"))
         self.assertEqual({"ipzz00982", "ipzz982"}, normalized_product_code_keys("IPZZ00982"))
         self.assertEqual({"abc123"}, normalized_product_code_keys("ABC123"))
+
+    def test_api_source_and_affiliate_destination_match_content_id(self):
+        source = "https://video.dmm.co.jp/av/content/?id=sample001"
+        affiliate = (
+            "https://al.fanza.co.jp/?lurl="
+            "https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsample001"
+            "&af_id=trusted-001&ch=api"
+        )
+        self.assertTrue(api_content_id_matches(source, affiliate, "sample001"))
+
+    def test_api_source_and_affiliate_destination_reject_mismatched_ids(self):
+        source = "https://video.dmm.co.jp/av/content/?id=sample001"
+        affiliate = (
+            "https://al.fanza.co.jp/?lurl="
+            "https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dother002"
+            "&af_id=trusted-001&ch=api"
+        )
+        self.assertFalse(api_content_id_matches(source, affiliate, "sample001"))
+        self.assertFalse(api_content_id_matches(source, affiliate, ""))
 
     def test_canonical_link_matches_expected_page_url(self):
         html = '<link rel="canonical" href="https://example.com/work-a.html">'

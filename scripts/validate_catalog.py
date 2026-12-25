@@ -87,6 +87,24 @@ def has_expected_canonical(html, expected_url):
         return False
     return expected_url in parser.hrefs
 
+
+def api_content_id_matches(source_url, affiliate_url, content_id):
+    """Require API-origin source and affiliate destinations to identify the same item."""
+    expected = str(content_id or "").strip().lower()
+    if not expected or not is_safe_https_url(source_url) or not is_safe_https_url(affiliate_url):
+        return False
+    source_ids = parse_qs(urlparse(source_url).query).get("id", [])
+    landing_urls = parse_qs(urlparse(affiliate_url).query).get("lurl", [])
+    if not any(str(value).strip().lower() == expected for value in source_ids):
+        return False
+    for landing_url in landing_urls:
+        if not is_safe_https_url(landing_url):
+            continue
+        landing_ids = parse_qs(urlparse(landing_url).query).get("id", [])
+        if any(str(value).strip().lower() == expected for value in landing_ids):
+            return True
+    return False
+
 def page_structure_errors(html, required_ids):
     """Validate dynamic page hooks while allowing older fully static detail pages."""
     source = str(html or "")
@@ -204,6 +222,12 @@ def main():
         if status == "fanza_api_item":
             if w.get("sourceLabel") != "FANZA/DMM Webサービス 商品情報API":
                 error(f"{wid or code}: API-origin record must disclose its source")
+            if w.get("dataSource") != "DMM Webサービス 商品情報API":
+                error(f"{wid or code}: API-origin record must disclose its data source")
+            if not str(w.get("verificationNote", "")).strip():
+                error(f"{wid or code}: API-origin record must disclose its verification limits")
+            if not api_content_id_matches(w.get("sourceUrl"), affiliate_url, w.get("contentId")):
+                error(f"{wid or code}: API-origin source and affiliate destination must match contentId")
             if not is_safe_https_url(affiliate_url):
                 error(f"{wid or code}: API-origin record requires a valid HTTPS affiliateUrl")
             else:
