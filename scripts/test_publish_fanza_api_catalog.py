@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from scripts.publish_fanza_api_catalog import (
+    HOLD_RE,
     is_replaceable_orphan_page,
     normalize_api_detail_page,
     normalize_legacy_site_copy,
@@ -17,6 +18,14 @@ class PublicationBatchTests(unittest.TestCase):
         eligible = list(range(125))
         self.assertEqual(publication_batch(eligible), eligible)
         self.assertGreater(len(publication_batch(eligible)), 30)
+
+    def test_fictional_theme_keywords_do_not_create_publication_holds(self):
+        fictional_theme_examples = "近親関係 学生設定 逮捕 薬物 強制 支配 同意不明"
+        self.assertFalse(any(pattern.search(fictional_theme_examples) for pattern in HOLD_RE.values()))
+
+    def test_compilation_format_remains_excluded(self):
+        compilation_examples = "BEST 総集編 完全版"
+        self.assertTrue(any(pattern.search(compilation_examples) for pattern in HOLD_RE.values()))
 
     def test_empty_batch_stays_empty(self):
         self.assertEqual(publication_batch([]), [])
