@@ -10,10 +10,7 @@ on:
       - "scripts/audit_fanza_metadata_apis.py"
       - "scripts/publish_fanza_api_catalog.py"
       - "scripts/test_publish_fanza_api_catalog.py"
-      - "scripts/prepare_fanza_api_drafts.py"
-      - "scripts/triage_fanza_candidates.py"
       - "scripts/fanza_review_state.py"
-      - "scripts/test_triage_fanza_candidates.py"
       - "scripts/test_fanza_review_state.py"
       - "scripts/validate_catalog.py"
       - "scripts/test_affiliate_disclosure.py"
@@ -51,7 +48,7 @@ jobs:
       - name: Check automation script syntax
         run: python3 -m py_compile scripts/fanza_review_state.py scripts/audit_fanza_metadata_apis.py scripts/enrich_catalog_from_api.py scripts/publish_fanza_api_catalog.py scripts/update_automation_status.py scripts/sync_homepage_catalog_counts.py scripts/test_sync_homepage_catalog_counts.py scripts/test_affiliate_disclosure.py scripts/test_work_image_rendering.py scripts/test_validate_catalog_images.py scripts/validate_catalog.py
       - name: Run catalog synchronization regression tests
-        run: python3 -m unittest scripts.test_sync_homepage_catalog_counts scripts.test_validate_catalog_urls scripts.test_triage_fanza_candidates scripts.test_fanza_review_state scripts.test_affiliate_disclosure scripts.test_work_image_rendering scripts.test_validate_catalog_images scripts.test_publish_fanza_api_catalog
+        run: python3 -m unittest scripts.test_sync_homepage_catalog_counts scripts.test_validate_catalog_urls scripts.test_fanza_review_state scripts.test_affiliate_disclosure scripts.test_work_image_rendering scripts.test_validate_catalog_images scripts.test_publish_fanza_api_catalog
       - name: Audit complementary FANZA metadata APIs
         continue-on-error: true
         env:
@@ -64,17 +61,6 @@ jobs:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: python3 scripts/enrich_catalog_from_api.py
-      - name: Build conservative review queue
-        run: python3 scripts/triage_fanza_candidates.py
-      - name: Prepare API-first editorial review drafts
-        run: python3 scripts/prepare_fanza_api_drafts.py
-      - name: Upload API-first review drafts
-        uses: actions/upload-artifact@v4
-        with:
-          name: fanza-api-first-review-drafts
-          path: data/fanza_api_publication_drafts.json
-          if-no-files-found: error
-          retention-days: 14
       - name: Publish all eligible API records without a fixed per-run cap
         run: python3 scripts/publish_fanza_api_catalog.py
       - name: Upload FANZA publication diagnostics
