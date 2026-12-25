@@ -6,6 +6,7 @@ import re
 import html
 import sys
 import os
+import hashlib
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
@@ -48,18 +49,18 @@ def publication_batch(eligible):
 
 
 def normalize_actresses(actresses):
-    """Return unique, complete API performer records, or None if unusable."""
+    """Keep all named API performers; an API ID is optional metadata."""
     if not isinstance(actresses, list) or not actresses:
         return None
     normalized = []
     seen = set()
     for actress in actresses:
         if not isinstance(actress, dict):
-            return None
+            continue
         name = str(actress.get("name") or "").strip()
         api_id = str(actress.get("id") or "").strip()
-        if not name or not api_id:
-            return None
+        if not name:
+            continue
         key = (compact(api_id), name)
         if key not in seen:
             seen.add(key)
@@ -219,8 +220,8 @@ def main():
     holds = {}
     rejection_counts = {
         "missing_product_code": 0, "already_in_catalog_or_published": 0,
-        "compilation_or_collection": 0, "missing_actress_data": 0,
-        "missing_single_work_genre": 0, "missing_required_fields": 0,
+        "compilation_or_collection": 0, "missing_actress_names": 0,
+        "missing_genre_metadata": 0, "missing_required_fields": 0,
         "invalid_or_missing_https_urls": 0, "affiliate_id_mismatch": 0,
         "invalid_release_date": 0, "not_yet_released": 0,
     }
@@ -250,11 +251,10 @@ def main():
         # API-listed performers instead of rejecting group/cast works.
         normalized_actresses = normalize_actresses(actresses)
         if normalized_actresses is None:
-            rejection_counts["missing_actress_data"] += 1
+            rejection_counts["missing_actress_names"] += 1
             continue
-        if not any(g == "単体作品" for g in genre_names):
-            rejection_counts["missing_single_work_genre"] += 1
-            continue
+        if not genre_names:
+            rejection_counts["missing_genre_metadata"] += 1
         if not all((code, title, item.get("maker"), item.get("releaseDate"))):
             rejection_counts["missing_required_fields"] += 1
             continue
@@ -345,7 +345,12 @@ def main():
             if performer:
                 performer_id = performer["id"]
             else:
-                performer_id = "fanza-" + compact(api_id)
+                normalized_api_id = compact(api_id)
+                performer_id = (
+                    "fanza-" + normalized_api_id
+                    if normalized_api_id
+                    else "fanza-name-" + hashlib.sha256(name.encode("utf-8")).hexdigest()[:16]
+                )
                 existing_id_record = performer_by_id.get(performer_id)
                 if not performer_id or (existing_id_record and existing_id_record.get("name") != name):
                     has_performer_conflict = True
@@ -356,6 +361,7 @@ def main():
                     performer = {
                         "id": performer_id,
                         "name": name,
+                        "apiId": api_id,
                         "sourceUrl": item["productUrl"],
                         "sourceLabel": "FANZA商品情報API（出演者情報）",
                         "sourceType": "fanza_api_item",
