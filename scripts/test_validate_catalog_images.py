@@ -28,6 +28,14 @@ class CatalogImageAssociationTests(unittest.TestCase):
             "REBD-1066",
         ))
 
+    def test_explicit_api_image_content_id_is_accepted(self):
+        self.assertTrue(image_url_matches_product(
+            "https://pics.dmm.co.jp/digital/video/apiimage00999/apiimage00999pl.jpg",
+            "PRODUCT123",
+            "PRODUCT123",
+            "APIIMAGE00999",
+        ))
+
     def test_unrelated_image_path_is_rejected(self):
         self.assertFalse(image_url_matches_product(
             "https://pics.dmm.co.jp/digital/video/other00001/other00001pl.jpg",
