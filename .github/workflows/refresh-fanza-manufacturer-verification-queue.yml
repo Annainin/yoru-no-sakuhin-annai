@@ -1,0 +1,27 @@
+name: Refresh FANZA manufacturer verification queue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 20 * * *' # Daily at 05:17 JST, after the catalog batch window
+permissions:
+  contents: read
+jobs:
+  build-verification-queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build manufacturer-prioritized verification queue
+        run: python3 scripts/build_fanza_manufacturer_verification_queue.py
+      - name: Run verification queue regression tests
+        run: python3 -m unittest scripts.test_build_fanza_manufacturer_verification_queue
+      - name: Upload verification queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: fanza-manufacturer-verification-queue
+          path: data/fanza_manufacturer_verification_queue.json
+          if-no-files-found: error
+          retention-days: 14
