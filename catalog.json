@@ -1,5 +1,5 @@
 {
-  "version": "6.3.65",
+  "version": "6.3.66",
   "updatedAt": "2026-12-25",
   "description": "FANZA API連携による自動更新。掲載作品645件、出演者470名。API情報を基礎に自動精査し、保留対象を除外して掲載。",
   "performers": [
@@ -316,7 +316,10 @@
       "verificationSources": [
         "https://s1s1s1.com/actress/detail/860136",
         "https://s1s1s1.com/works/detail/SIVR467"
-      ]
+      ],
+      "reading": "しどうるい",
+      "readingSourceUrl": "https://www.mutekimuteki.com/actress/detail/1102441/",
+      "readingSourceLabel": "MUTEKI公式プロフィール（読み仮名明記）"
     },
     {
       "id": "nagahama-mitsuri",
@@ -330,7 +333,10 @@
       "verificationSources": [
         "https://ideapocket.com/actress/detail/835861",
         "https://ideapocket.com/works/detail/IPVR283"
-      ]
+      ],
+      "reading": "ながはまみつり",
+      "readingSourceUrl": "https://www.kodansha.co.jp/titles/1000047210",
+      "readingSourceLabel": "講談社公式プロフィール（読み仮名明記）"
     },
     {
       "id": "yuzuriha-karen",
