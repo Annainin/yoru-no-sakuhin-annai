@@ -512,22 +512,23 @@
       "checkedAt": "2026-12-25",
       "officialUrl": "https://madonna-av.com/works/detail/JQJ015",
       "verifiedFields": [
-        "正式作品ページ",
+        "メーカー公式個別商品ページの正式タイトル",
         "出演者",
-        "DVD発売日",
-        "メーカー品番",
-        "収録時間",
-        "レーベル",
-        "FANZA購入導線"
+        "DVD発売日（2026-12-22）",
+        "メーカー品番（JQJ015）",
+        "収録時間（140分）",
+        "レーベル（Madonna）",
+        "FANZAダウンロード＋ストリーミング購入導線",
+        "公式出演者プロフィール",
+        "公式ページの出演女優18歳以上の共通注記"
       ],
-      "remainingChecks": [
-        "API配信商品の形式・リンク整合性",
-        "配信開始日とDVD発売日の区別",
-        "掲載用短縮タイトル",
-        "最終編集・安全性確認"
-      ],
-      "formatNote": "公式ページはDVD品番JQJ015・140分・Madonnaを表示し、FANZA購入導線にダウンロード＋ストリーミングとDVDを掲載。API側は動画配信商品で、発売日・収録時間に差があるため別項目として保持。",
-      "publishable": false
+      "remainingChecks": [],
+      "formatNote": "メーカー公式個別ページでDVD品番JQJ015・DVD発売日2026-12-22・収録140分を確認。FANZA購入欄にダウンロード＋ストリーミングとDVDの両方を表示。既存カタログのAPI商品は動画配信で、アフィリエイトURLの遷移先ID jqj00015と一致するため、公開形式はダウンロード＋ストリーミングのみ。API側の配信開始日（2026-12-18）・収録時間（142分）とメーカー公式DVD発売日・収録時間は別項目として保持する。",
+      "publishable": true,
+      "performerUrl": "https://madonna-av.com/actress/detail/876593",
+      "editorialReview": "公式紹介文を確認。成人女性の不倫を題材とした内容で、年齢・学校設定の曖昧さや性的強制を示す記述は確認されず。メーカー公式ページに出演女優は全員18歳以上との共通注記あり。",
+      "publicationStatus": "already_in_catalog_api_record_pending_manual_refresh",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-jqj00015.html"
     },
     {
       "productCode": "jqj00006",
