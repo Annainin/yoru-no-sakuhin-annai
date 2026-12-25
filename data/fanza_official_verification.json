@@ -31,7 +31,10 @@
       "publicationHoldReason": "",
       "shortTitle": "篠崎沙帆 FIRST VR IMPRESSION",
       "editorialReview": "公式作品ページは篠崎沙帆を丸の内OL・社会人の恋人役として紹介。公式出演者ページの氏名と一致し、メーカー共通注記で出演女優全員18歳以上を確認。確認した作品説明に未成年設定、性的強制、抵抗を示す記述は見当たらず、編集方針上の保留要因は確認されなかった。",
-      "publicationStatus": "verified_pending_draft"
+      "publicationStatus": "published_in_catalog",
+      "catalogEntryId": "work-ipvr396",
+      "publicUrl": "https://annainin.github.io/yoru-no-sakuhin-annai/work-ipvr00396.html",
+      "publicationNote": "2026-12-25時点のcatalog.jsonにwork-ipvr396として掲載済み。FANZA審査キューにもpublicationStatus=publishedとして記録。下書き生成対象から除外する。"
     },
     {
       "productCode": "mngs00076",
