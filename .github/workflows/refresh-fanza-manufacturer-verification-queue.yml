@@ -1,6 +1,13 @@
 name: Refresh FANZA manufacturer verification queue
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/build_fanza_manufacturer_verification_queue.py"
+      - "scripts/test_build_fanza_manufacturer_verification_queue.py"
+      - ".github/workflows/refresh-fanza-manufacturer-verification-queue.yml"
   schedule:
     - cron: '17 20 * * *' # Daily at 05:17 JST, after the catalog batch window
 permissions:
