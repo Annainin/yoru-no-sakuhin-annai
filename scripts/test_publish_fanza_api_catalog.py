@@ -42,9 +42,15 @@ class PublicationBatchTests(unittest.TestCase):
             [{"name": "出演者A", "id": "100"}, {"name": "出演者B", "id": "200"}],
         )
 
-    def test_missing_or_incomplete_performer_data_is_rejected(self):
+    def test_performer_name_is_sufficient_when_api_id_is_missing(self):
+        self.assertEqual(
+            normalize_actresses([{"name": "出演者A"}]),
+            [{"name": "出演者A", "id": ""}],
+        )
+
+    def test_missing_performer_names_are_rejected(self):
         self.assertIsNone(normalize_actresses([]))
-        self.assertIsNone(normalize_actresses([{"name": "出演者A"}]))
+        self.assertIsNone(normalize_actresses([{"id": "100"}]))
         self.assertIsNone(normalize_actresses([None]))
 
     def test_catalog_serialization_is_one_valid_json_document(self):
