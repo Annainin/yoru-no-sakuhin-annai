@@ -1,7 +1,7 @@
 {
-  "version": "6.3.77",
+  "version": "6.3.78",
   "updatedAt": "2026-12-25",
-  "description": "FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品2040件、出演者1101名。重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。",
+  "description": "FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品2042件、出演者1103名。重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -15750,6 +15750,32 @@
       "checkedAt": "2026-12-25",
       "verificationSources": [
         "https://video.dmm.co.jp/av/content/?id=47kk00055"
+      ]
+    },
+    {
+      "id": "fanza-1038572",
+      "name": "愛里るい",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=ipx00443",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。",
+      "checkedAt": "2026-12-25",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=ipx00443"
+      ]
+    },
+    {
+      "id": "fanza-1055820",
+      "name": "舞鳥るぅ",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=ipx00386",
+      "sourceLabel": "FANZA商品情報API（出演者情報）",
+      "sourceType": "fanza_api_item",
+      "catalogStatus": "api_verified",
+      "note": "出演者名はFANZA/DMM商品情報APIの出演者データに基づきます。",
+      "checkedAt": "2026-12-25",
+      "verificationSources": [
+        "https://video.dmm.co.jp/av/content/?id=ipx00386"
       ]
     }
   ],
@@ -210654,6 +210680,218 @@
         "シックスナイン",
         "中出し",
         "カップル"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-ipx00443",
+      "displayTitle": "1ヶ月間禁欲させ親友のいない数日間に親友の彼氏と朝から晩まで気が狂うくらいセックスしまくった 果てるまでヤリまくる計10性交！ 明里つむぎ",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1037663",
+        "fanza-1038572"
+      ],
+      "releaseDate": "2020-02-08",
+      "duration": "119分",
+      "productCode": "ipx00443",
+      "contentId": "ipx00443",
+      "maker": "アイデアポケット",
+      "makerId": "1219",
+      "label": "ティッシュ",
+      "labelId": "1561",
+      "series": [
+        {
+          "name": "1ヶ月間禁欲し彼女のいない数日間に彼女の○○と",
+          "id": "222046"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "苺原",
+          "id": "101625"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=ipx00443/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "980",
+              "list_price": "980"
+            },
+            {
+              "type": "download",
+              "price": "680",
+              "list_price": "680"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "680",
+              "list_price": "680"
+            },
+            {
+              "type": "androiddl",
+              "price": "680",
+              "list_price": "680"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 21,
+        "average": "4.14"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=ipx00443",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "作品名・出演者・品番・発売日・販売ページはFANZA/DMM商品情報APIから取得しています。",
+      "checkedAt": "2026-12-25",
+      "editorialSummary": "明里つむぎ・愛里るい出演。アイデアポケットの2020-02-08発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/ipx00443/ipx00443pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "ipx00443",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipx00443&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "単体作品",
+        "中出し",
+        "拘束",
+        "ドキュメンタリー",
+        "デジモ",
+        "寝取り・寝取られ・NTR"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-ipx00386",
+      "displayTitle": "1ヶ月間禁欲し彼女のいない数日間に彼女の親友と気が狂うくらい一心不乱にセックスしまくった 西宮ゆめ 合計8回の密着性交！",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1035622",
+        "fanza-1055820"
+      ],
+      "releaseDate": "2019-10-06",
+      "duration": "170分",
+      "productCode": "ipx00386",
+      "contentId": "ipx00386",
+      "maker": "アイデアポケット",
+      "makerId": "1219",
+      "label": "ティッシュ",
+      "labelId": "1561",
+      "series": [
+        {
+          "name": "1ヶ月間禁欲し彼女のいない数日間に彼女の○○と",
+          "id": "222046"
+        }
+      ],
+      "authors": [],
+      "directors": [
+        {
+          "name": "ZAMPA",
+          "id": "108180"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386-12.jpg"
+      ],
+      "sampleMovieUrl": "https://www.dmm.co.jp/litevideo/-/part/=/cid=ipx00386/size=560_360/affi_id=shu1129-990/",
+      "prices": {
+        "price": "300~",
+        "list_price": "300~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "980",
+              "list_price": "980"
+            },
+            {
+              "type": "download",
+              "price": "680",
+              "list_price": "680"
+            },
+            {
+              "type": "stream",
+              "price": "300",
+              "list_price": "300"
+            },
+            {
+              "type": "iosdl",
+              "price": "680",
+              "list_price": "680"
+            },
+            {
+              "type": "androiddl",
+              "price": "680",
+              "list_price": "680"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 14,
+        "average": "3.21"
+      },
+      "workType": "standard",
+      "format": "動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=ipx00386",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "作品名・出演者・品番・発売日・販売ページはFANZA/DMM商品情報APIから取得しています。",
+      "checkedAt": "2026-12-25",
+      "editorialSummary": "西宮ゆめ・舞鳥るぅ出演。アイデアポケットの2019-10-06発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/ipx00386/ipx00386pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "ipx00386",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipx00386&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "淫語",
+        "単体作品",
+        "デジモ",
+        "寝取り・寝取られ・NTR",
+        "ドキュメンタリー",
+        "フェラ"
       ],
       "dataSource": "DMM Webサービス 商品情報API"
     }
