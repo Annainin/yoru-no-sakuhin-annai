@@ -1,0 +1,58 @@
+name: Sync performer readings from DMM API
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/sync_performer_readings_from_api.py"
+      - "scripts/test_sync_performer_readings_from_api.py"
+      - ".github/workflows/sync-performer-readings.yml"
+  schedule:
+    - cron: '47 19 * * *' # Daily at 04:47 JST, after the catalog publication batch
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fanza-performer-reading-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-readings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check Python syntax
+        run: python3 -m py_compile scripts/sync_performer_readings_from_api.py
+
+      - name: Test exact-match and safe reading behavior
+        run: python3 -m unittest scripts.test_sync_performer_readings_from_api -v
+
+      - name: Fetch missing readings from DMM ActressSearch API
+        env:
+          DMM_API_ID: ${{ secrets.DMM_API_ID }}
+          DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
+        run: python3 scripts/sync_performer_readings_from_api.py
+
+      - name: Validate catalog after reading sync
+        run: python3 scripts/validate_catalog.py
+
+      - name: Commit API readings only when changed
+        run: |
+          if git diff --quiet -- catalog.json; then
+            echo "No new DMM API readings; catalog unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          git commit -m "Sync performer readings from DMM ActressSearch API"
+          git pull --rebase origin main
+          git push
