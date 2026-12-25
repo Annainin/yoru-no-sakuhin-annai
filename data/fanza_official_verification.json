@@ -686,25 +686,27 @@
       "releaseDate": "2026-12-22",
       "duration": "140分",
       "label": "Madonna",
-      "verificationStatus": "official_maker_product_page",
+      "verificationStatus": "official_maker_product_page_api_cid_verified_editorial_cleared",
       "checkedAt": "2026-12-25",
       "officialUrl": "https://madonna-av.com/works/detail/JQJ014",
       "verifiedFields": [
-        "正式タイトル",
-        "出演者",
-        "DVD発売日",
-        "メーカー品番",
-        "収録時間",
-        "レーベル"
+        "メーカー公式個別商品ページで正式タイトル・出演者を確認",
+        "作品タイトルと公式紹介文で黒瀬りお30歳を確認",
+        "公式出演者プロフィールで黒瀬りおの氏名一致",
+        "DVD品番JQJ014・発売日2026-12-22・収録時間140分・レーベルMadonna",
+        "公式FANZAダウンロード＋ストリーミング購入導線",
+        "公式FANZAリンクCID jqj00014を確認",
+        "API contentId jqj00014と公式FANZA CIDの一致",
+        "既存カタログのアフィリエイト遷移先ID jqj00014の一致",
+        "DVD発売日・収録時間とAPI動画配信版の差を区別"
       ],
-      "remainingChecks": [
-        "DMM API動画配信商品との形式・リンク整合性",
-        "API配信日とDVD発売日の区別",
-        "最終編集・安全性確認"
-      ],
-      "publicationHoldReason": "公式出演者情報で黒瀬りお30歳を確認。登場人物の年齢・同意に関する最終編集確認とAPI配信形式の照合が未完了のため公開保留。",
-      "formatNote": "メーカー公式ページでDVD品番JQJ014・DVD発売日2026-12-22・収録時間140分・レーベルMadonnaを確認。カタログAPI側は動画配信商品であり、API上の配信日2026-12-18・収録時間141分と公式DVD情報を混同しない。公開時の購入リンクは動画配信形式として別途照合する。",
-      "publishable": false
+      "remainingChecks": [],
+      "publicationHoldReason": "",
+      "formatNote": "Madonna公式個別ページでDVD品番JQJ014・DVD発売日2026-12-22・収録時間140分・レーベルMadonnaを確認。公式FANZAダウンロード＋ストリーミング導線のCIDはjqj00014で、既存APIカタログのcontentIdおよびアフィリエイトURL遷移先IDと一致。API動画配信版は配信開始日2026-12-18・収録時間141分。DVD版と動画配信版の発売日・収録時間は別項目として保持し、サイトの購入形式は既存API商品に合わせ動画配信のみ。",
+      "publishable": true,
+      "performerUrl": "https://madonna-av.com/actress/detail/877414",
+      "editorialReview": "公式作品ページでは出演者を黒瀬りお30歳と明記し、公式プロフィールの氏名とも一致。紹介文は本人がAVデビューを決意する成人女性の設定で、確認した範囲に未成年を示す設定や性的強制・抵抗を示す記述は見当たらない。年齢・同意に関する保留要因は解消と判断。",
+      "publicationStatus": "already_in_catalog_verified"
     },
     {
       "productCode": "jur00945",
