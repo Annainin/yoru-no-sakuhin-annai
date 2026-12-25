@@ -7,6 +7,7 @@ from scripts.publish_fanza_api_catalog import (
     HOLD_RE,
     is_replaceable_orphan_page,
     normalize_api_detail_page,
+    normalize_actresses,
     normalize_legacy_site_copy,
     publication_batch,
     serialize_catalog,
@@ -29,6 +30,22 @@ class PublicationBatchTests(unittest.TestCase):
 
     def test_empty_batch_stays_empty(self):
         self.assertEqual(publication_batch([]), [])
+
+    def test_multiple_api_performers_are_preserved_and_deduplicated(self):
+        source = [
+            {"name": "出演者A", "id": "100"},
+            {"name": "出演者B", "id": "200"},
+            {"name": "出演者A", "id": "100"},
+        ]
+        self.assertEqual(
+            normalize_actresses(source),
+            [{"name": "出演者A", "id": "100"}, {"name": "出演者B", "id": "200"}],
+        )
+
+    def test_missing_or_incomplete_performer_data_is_rejected(self):
+        self.assertIsNone(normalize_actresses([]))
+        self.assertIsNone(normalize_actresses([{"name": "出演者A"}]))
+        self.assertIsNone(normalize_actresses([None]))
 
     def test_catalog_serialization_is_one_valid_json_document(self):
         source = {"version": "test", "works": []}
