@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-12-25T10:53:46.929585+00:00",
-  "sourceCreatedAt": "2026-12-25T10:53:37Z",
+  "createdAt": "2026-12-25T12:06:42.906567+00:00",
+  "sourceCreatedAt": "2026-12-25T12:06:33Z",
   "description": "FANZA API情報を基本データとして作成した掲載候補。メーカー公式個別ページ確認は原則不要。APIリンク・画像のHTTPS確認と編集審査を通過した候補のみを収録。",
   "draftCount": 405,
   "automaticPublication": false,
@@ -5756,7 +5756,7 @@
       "maker": "アートビデオSM/妄想族",
       "label": "アートビデオ（アートビデオSM/妄想族）",
       "releaseDate": "2027-01-09",
-      "duration": "120",
+      "duration": "118",
       "workType": "standard",
       "format": "ダウンロード＋ストリーミング",
       "imageUrl": "https://pics.dmm.co.jp/digital/video/advo00241/advo00241pt.jpg",
@@ -8360,16 +8360,16 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsivr00542&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=sivr00542",
       "genres": [
-        "エステ",
-        "人妻・主婦",
-        "巨乳",
-        "パイズリ",
-        "不倫",
-        "独占配信",
-        "VR専用",
-        "単体作品",
+        "ハイクオリティVR",
         "8KVR",
-        "ハイクオリティVR"
+        "単体作品",
+        "VR専用",
+        "独占配信",
+        "不倫",
+        "パイズリ",
+        "巨乳",
+        "人妻・主婦",
+        "エステ"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -8804,14 +8804,14 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dymds00351&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=ymds00351",
       "genres": [
-        "アナル",
-        "アナルセックス",
-        "中出し",
-        "潮吹き",
-        "おもちゃ",
-        "独占配信",
+        "ハイビジョン",
         "単体作品",
-        "ハイビジョン"
+        "独占配信",
+        "おもちゃ",
+        "潮吹き",
+        "中出し",
+        "アナルセックス",
+        "アナル"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -9030,16 +9030,16 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipvr00415&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=ipvr00415",
       "genres": [
-        "アイドル・芸能人",
-        "キス・接吻",
-        "騎乗位",
-        "フェラ",
-        "スレンダー",
-        "独占配信",
-        "VR専用",
-        "単体作品",
+        "ハイクオリティVR",
         "8KVR",
-        "ハイクオリティVR"
+        "単体作品",
+        "VR専用",
+        "独占配信",
+        "スレンダー",
+        "フェラ",
+        "騎乗位",
+        "キス・接吻",
+        "アイドル・芸能人"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -9064,16 +9064,16 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipvr00413&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=ipvr00413",
       "genres": [
-        "痴女",
-        "OL",
-        "パイズリ",
-        "フェラ",
-        "キス・接吻",
-        "独占配信",
-        "VR専用",
-        "単体作品",
+        "ハイクオリティVR",
         "8KVR",
-        "ハイクオリティVR"
+        "単体作品",
+        "VR専用",
+        "独占配信",
+        "キス・接吻",
+        "フェラ",
+        "パイズリ",
+        "OL",
+        "痴女"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -9766,6 +9766,7 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsoav00144&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=soav00144",
       "genres": [
+        "ハイビジョン",
         "独占配信",
         "中出し",
         "不倫",
@@ -9773,8 +9774,7 @@
         "エマニエル",
         "単体作品",
         "美乳",
-        "人妻・主婦",
-        "ハイビジョン"
+        "人妻・主婦"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -9799,15 +9799,15 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsmok00052&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=smok00052",
       "genres": [
+        "ハイビジョン",
+        "4K",
         "独占配信",
         "巨乳",
         "中出し",
         "人妻・主婦",
         "単体作品",
         "OL",
-        "妄想族",
-        "4K",
-        "ハイビジョン"
+        "妄想族"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -9992,15 +9992,15 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmooc00036&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=mooc00036",
       "genres": [
-        "中出し",
-        "女装・男の娘",
-        "ニューハーフ",
-        "単体作品",
-        "妄想族",
-        "アナルセックス（男の娘）",
-        "独占配信",
+        "ハイビジョン",
         "4K",
-        "ハイビジョン"
+        "独占配信",
+        "アナルセックス（男の娘）",
+        "妄想族",
+        "単体作品",
+        "ニューハーフ",
+        "女装・男の娘",
+        "中出し"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -10025,15 +10025,15 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmooc00035&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=mooc00035",
       "genres": [
+        "ハイビジョン",
+        "4K",
         "独占配信",
         "女装・男の娘",
         "ニューハーフ",
         "アナルセックス（男の娘）",
         "中出し",
         "妄想族",
-        "単体作品",
-        "4K",
-        "ハイビジョン"
+        "単体作品"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -10088,13 +10088,13 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmkd00261&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=mkd00261",
       "genres": [
-        "ハイビジョン",
-        "独占配信",
-        "中出し",
-        "人妻・主婦",
-        "熟女",
+        "デビュー作品",
         "単体作品",
-        "デビュー作品"
+        "熟女",
+        "人妻・主婦",
+        "中出し",
+        "独占配信",
+        "ハイビジョン"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -10216,6 +10216,8 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dfjin00181&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=fjin00181",
       "genres": [
+        "ハイビジョン",
+        "4K",
         "独占配信",
         "ごっくん",
         "騎乗位",
@@ -10223,9 +10225,7 @@
         "単体作品",
         "キス・接吻",
         "フェラ",
-        "妄想族",
-        "4K",
-        "ハイビジョン"
+        "妄想族"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -10250,6 +10250,8 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dfjin00180&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=fjin00180",
       "genres": [
+        "ハイビジョン",
+        "4K",
         "独占配信",
         "単体作品",
         "妄想族",
@@ -10257,9 +10259,7 @@
         "ローション・オイル",
         "パイズリ",
         "巨乳",
-        "野外・露出",
-        "4K",
-        "ハイビジョン"
+        "野外・露出"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -10284,6 +10284,8 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dfjin00179&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=fjin00179",
       "genres": [
+        "ハイビジョン",
+        "4K",
         "独占配信",
         "温泉",
         "巨乳",
@@ -10291,9 +10293,7 @@
         "妄想族",
         "単体作品",
         "野外・露出",
-        "人妻・主婦",
-        "4K",
-        "ハイビジョン"
+        "人妻・主婦"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -10652,14 +10652,14 @@
       "productUrl": "https://video.dmm.co.jp/av/content/?id=vod00068",
       "genres": [
         "ハイビジョン",
+        "4K",
         "独占配信",
         "単体作品",
         "熟女",
         "3P・4P",
         "中出し",
         "人妻・主婦",
-        "ドキュメンタリー",
-        "4K"
+        "ドキュメンタリー"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -10684,6 +10684,7 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dvema00272&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=vema00272",
       "genres": [
+        "ハイビジョン",
         "4K",
         "独占配信",
         "熟女",
@@ -10691,8 +10692,7 @@
         "単体作品",
         "中出し",
         "人妻・主婦",
-        "パンスト・タイツ",
-        "ハイビジョン"
+        "パンスト・タイツ"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -11038,14 +11038,14 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dlulu00467&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=lulu00467",
       "genres": [
+        "ハイビジョン",
+        "4K",
         "独占配信",
         "デカチン・巨根",
         "巨乳",
         "巨尻",
         "単体作品",
-        "中出し",
-        "4K",
-        "ハイビジョン"
+        "中出し"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -11070,14 +11070,14 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dlulu00466&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=lulu00466",
       "genres": [
+        "ハイビジョン",
+        "4K",
         "独占配信",
         "単体作品",
         "人妻・主婦",
         "巨乳",
         "中出し",
-        "キス・接吻",
-        "4K",
-        "ハイビジョン"
+        "キス・接吻"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -11558,13 +11558,13 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_796san00521&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=h_796san00521",
       "genres": [
-        "性転換・女体化",
-        "ギャグ・コメディ",
-        "ファンタジー",
-        "中出し",
-        "ドラマ",
+        "ハイビジョン",
         "単体作品",
-        "ハイビジョン"
+        "ドラマ",
+        "中出し",
+        "ファンタジー",
+        "ギャグ・コメディ",
+        "性転換・女体化"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -11589,13 +11589,13 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_796san00520&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=h_796san00520",
       "genres": [
-        "人妻・主婦",
-        "ギャグ・コメディ",
-        "ファンタジー",
-        "中出し",
-        "ドラマ",
+        "ハイビジョン",
         "単体作品",
-        "ハイビジョン"
+        "ドラマ",
+        "中出し",
+        "ファンタジー",
+        "ギャグ・コメディ",
+        "人妻・主婦"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -11620,13 +11620,13 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1757olm00393e&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=h_1757olm00393e",
       "genres": [
-        "巨乳",
-        "お姉さん",
-        "痴女",
-        "スレンダー",
-        "おもちゃ",
+        "ハイビジョン",
         "単体作品",
-        "ハイビジョン"
+        "おもちゃ",
+        "スレンダー",
+        "痴女",
+        "お姉さん",
+        "巨乳"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -11719,13 +11719,13 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D71gas00552&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=71gas00552",
       "genres": [
-        "巨乳",
-        "超乳",
-        "ぽっちゃり",
-        "パイズリ",
-        "その他フェチ",
+        "単体作品",
         "ハイビジョン",
-        "単体作品"
+        "その他フェチ",
+        "パイズリ",
+        "ぽっちゃり",
+        "超乳",
+        "巨乳"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
@@ -11750,14 +11750,14 @@
       "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D71gas00551&af_id=shu1129-990&ch=api",
       "productUrl": "https://video.dmm.co.jp/av/content/?id=71gas00551",
       "genres": [
-        "巨乳",
-        "デビュー作品",
-        "母乳",
-        "潮吹き",
-        "人妻・主婦",
-        "ぽっちゃり",
+        "単体作品",
         "ハイビジョン",
-        "単体作品"
+        "ぽっちゃり",
+        "人妻・主婦",
+        "潮吹き",
+        "母乳",
+        "デビュー作品",
+        "巨乳"
       ],
       "verificationStatus": "fanza_api_item",
       "manufacturerCheckRequired": false,
