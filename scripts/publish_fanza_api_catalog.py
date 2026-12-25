@@ -42,6 +42,11 @@ def safe_https(value):
 def compact(value):
     return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
 
+def publication_batch(eligible):
+    """Return every eligible record; publication has no fixed per-run item cap."""
+    return list(eligible)
+
+
 def code_keys(value):
     key = compact(value)
     if not key:
@@ -171,7 +176,7 @@ def main():
 
     added = []
     added_performers = []
-    for release, normalized, item, keys in eligible:
+    for release, normalized, item, keys in publication_batch(eligible):
         code = str(item.get("productCode") or item.get("contentId"))
         slug = compact(code)
         if not slug:
