@@ -79,11 +79,37 @@ def collect_reviewed(value, found):
         for child in value:
             collect_reviewed(child, found)
 
+def normalize_api_detail_page(page):
+    """Use API-specific labels so API data is not mistaken for maker-page verification."""
+    api_description = "作品名、出演者、品番、発売日など、FANZA/DMM商品情報APIから取得した商品情報を掲載。メーカー公式個別ページの追加照合は未実施です。"
+    page = re.sub(
+        r'(<meta name="description" content=")[^"]*(">)',
+        lambda m: m.group(1) + api_description + m.group(2),
+        page,
+        count=1,
+    )
+    page = re.sub(
+        r'(<meta property="og:description" content=")[^"]*(">)',
+        lambda m: m.group(1) + api_description + m.group(2),
+        page,
+        count=1,
+    )
+    page = page.replace(
+        '<div class="eyebrow">VERIFIED WORK INFORMATION</div>',
+        '<div class="eyebrow">FANZA API PRODUCT INFORMATION</div>',
+    )
+    page = page.replace(
+        "メーカー公式の個別商品情報を確認 ↗",
+        "FANZA/DMM商品情報APIのデータを確認 ↗",
+    )
+    return page
+
+
 def make_work_page(template, work_id, title):
     page = template.replace("work-mngs00079.html", work_id + ".html")
     page = page.replace("撮影会を舞台にした彩月七緒出演作品", esc(title))
     page = page.replace("画像・動画・公式紹介文の転載は行わず、正式な広告リンクも未掲載です。", "画像・動画・公式紹介文の転載は行いません。広告リンクはFANZA配信ページへ移動します。")
-    return page
+    return normalize_api_detail_page(page)
 
 def make_performer_page(template, performer_id, name):
     page = template.replace("performer-satsuki-nao.html", "performer-" + performer_id + ".html")
@@ -310,6 +336,37 @@ def main():
             make_work_page(work_template, work_id, str(item["title"])), encoding="utf-8"
         )
         added.append(work)
+    # Correct stale generic labels on existing API-origin detail pages only.
+    # Require an exact canonical URL and matching title before touching a page.
+    normalized_api_pages = 0
+    for work in works:
+        if work.get("verificationStatus") != "fanza_api_item":
+            continue
+        work_id = str(work.get("id") or "")
+        if not work_id.startswith("work-"):
+            continue
+        page_path = ROOT / (work_id + ".html")
+        if not page_path.is_file():
+            continue
+        page = page_path.read_text(encoding="utf-8")
+        canonical = re.search(r'<link rel="canonical" href="([^"]+)"', page)
+        page_title = re.search(r"<title>(.*?)</title>", page, re.S)
+        expected_title = str(work.get("displayTitle") or work.get("officialTitle") or "").strip()
+        if (
+            not canonical
+            or canonical.group(1) != BASE + work_id + ".html"
+            or not page_title
+            or html.unescape(page_title.group(1)).split("｜作品詳細｜")[0].strip() != expected_title
+            or 'id="detailTitle"' not in page
+        ):
+            continue
+        normalized = normalize_api_detail_page(page)
+        if normalized != page:
+            page_path.write_text(normalized, encoding="utf-8")
+            normalized_api_pages += 1
+
+    print(f"Normalized API-origin detail-page labels: {normalized_api_pages}")
+
     # Persist aggregate publication metrics for the public automation dashboard.
     summary = {
         "createdAt": datetime.now(timezone.utc).isoformat(),
