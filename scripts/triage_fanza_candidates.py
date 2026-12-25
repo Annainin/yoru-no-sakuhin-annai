@@ -236,8 +236,7 @@ def main():
         "candidates": selected,
     }
 
-    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "
-", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Priority review queue: {len(standard)} standard + {len(vr)} VR = {len(selected)}.")
     print("Review-only. Live catalog was NOT changed.")
 
