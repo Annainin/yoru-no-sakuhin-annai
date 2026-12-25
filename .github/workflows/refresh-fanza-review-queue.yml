@@ -23,7 +23,7 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
       - name: Test conservative candidate screening
-        run: python3 -m unittest scripts/test_triage_fanza_candidates.py -v
+        run: python3 -m unittest scripts/test_triage_fanza_candidates.py scripts/test_fanza_review_state.py -v
       - name: Build and safely commit latest review-only priority queue
         run: |
           set -e
