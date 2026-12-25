@@ -165,6 +165,10 @@ def normalize_legacy_site_copy(page):
         "公式プロフィール確認済み・作品照合中": "出演作品情報を取得中",
         "作品の正式表記・販売状況は、必ずリンク先のメーカー公式情報でご確認ください。": "作品の最新表記・販売状況は、FANZAの商品ページでご確認ください。",
         "メーカー公式情報を照合して整理した詳細ページ。": "FANZA/DMM商品情報APIから取得した商品情報を掲載しています。",
+        "出演者の公式出典と個別商品ページ確認済みの関連作品。": "FANZA/DMM商品情報APIから取得した出演者情報と掲載作品一覧。",
+        "照合済み作品一覧。": "FANZA/DMM商品情報APIに基づく掲載作品一覧。",
+        "照合済みの個別作品": "掲載作品",
+        "現在、掲載基準を満たす個別商品ページ確認済み作品はありません。未確認作品を推測で表示していません。": "現在、掲載中の作品はありません。",
     }
     for old, new in replacements.items():
         page = page.replace(old, new)
@@ -181,7 +185,7 @@ def make_performer_page(template, performer_id, name):
     page = page.replace("彩月七緒", esc(name))
     page = page.replace("メーカー公式個別商品ページで照合した作品一覧。", "FANZA/DMM商品情報APIに基づく掲載作品一覧。")
     page = page.replace("公式プロフィール・出演者一覧への出典と、個別作品ページまで照合できた作品を表示します。", "FANZA/DMM商品情報APIの出演者情報と、掲載中の作品情報を表示します。")
-    return page
+    return normalize_legacy_site_copy(page)
 
 def is_replaceable_orphan_page(page_path, work_id, title):
     """Allow regeneration only for an unlisted, empty generated shell matching this exact work."""

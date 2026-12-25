@@ -92,6 +92,20 @@ class PublicationBatchTests(unittest.TestCase):
         self.assertNotIn("VERIFIED WORK INFORMATION", result)
 
 
+    def test_legacy_performer_copy_uses_api_source_and_publication_language(self):
+        source = (
+            '<meta property="og:description" content="出演者の公式出典と個別商品ページ確認済みの関連作品。">'
+            '<h2>照合済みの個別作品</h2>'
+            '<p>現在、掲載基準を満たす個別商品ページ確認済み作品はありません。未確認作品を推測で表示していません。</p>'
+        )
+        result = normalize_legacy_site_copy(source)
+        self.assertNotIn("公式出典", result)
+        self.assertNotIn("照合済み", result)
+        self.assertNotIn("個別商品ページ確認済み", result)
+        self.assertIn("FANZA/DMM商品情報API", result)
+        self.assertIn("掲載作品", result)
+        self.assertIn("現在、掲載中の作品はありません。", result)
+
     def test_legacy_site_copy_removes_maker_verification_claims(self):
         source = (
             "メーカー公式確認済み"
