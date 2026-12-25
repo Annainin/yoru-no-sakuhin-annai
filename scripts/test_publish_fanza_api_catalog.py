@@ -17,7 +17,7 @@ class PublicationBatchTests(unittest.TestCase):
         source = {"version": "test", "works": []}
         serialized = serialize_catalog(source)
         self.assertEqual(json.loads(serialized), source)
-        self.assertTrue(serialized.endswith("\\n"))
+        self.assertTrue(serialized.endswith("\n"))
 
 
 if __name__ == "__main__":
