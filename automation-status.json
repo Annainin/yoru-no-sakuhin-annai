@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-25T13:50:45.983429+00:00",
+  "updatedAt": "2026-12-25T13:59:31.399793+00:00",
   "run": {
-    "id": "51794371743",
-    "number": "133",
-    "startedAt": "2026-12-25T13:48:56Z",
-    "commit": "ead5b3b7dc6e40451a05ef8438547dad10beac3c",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51794371743"
+    "id": "51795512898",
+    "number": "134",
+    "startedAt": "2026-12-25T13:54:14Z",
+    "commit": "0dab6293529c6d48eddaaa04789c9fd90fdef138",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51795512898"
   },
   "catalog": {
-    "version": "6.3.78",
+    "version": "6.3.79",
     "updatedAt": "2026-12-25",
-    "works": 2042,
-    "performers": 1103
+    "works": 2487,
+    "performers": 1855
   },
   "scan": {
     "apiTotalCount": 5000,
@@ -42,10 +42,10 @@
     "candidatePoolAfterConservativeScreen": 0
   },
   "publication": {
-    "eligibleAfterStrictChecks": 0,
+    "eligibleAfterStrictChecks": 445,
     "publicationCapApplied": null,
-    "publishedThisRun": 0,
-    "newPerformersThisRun": 0
+    "publishedThisRun": 445,
+    "newPerformersThisRun": 752
   },
   "note": "この表示は正常終了した最新の自動処理記録です。候補数は公開数ではなく、公開は厳格な条件を通過した作品に限られます。"
 }
