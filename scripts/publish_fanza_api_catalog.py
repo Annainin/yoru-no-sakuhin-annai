@@ -47,6 +47,11 @@ def publication_batch(eligible):
     return list(eligible)
 
 
+def serialize_catalog(catalog):
+    """Serialize catalog as exactly one valid JSON document with a final newline."""
+    return json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
+
+
 def code_keys(value):
     key = compact(value)
     if not key:
@@ -278,7 +283,7 @@ def main():
     print(f"Strictly eligible: {len(eligible)}; published: {len(added)}.")
 
     if not added:
-        CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        CATALOG.write_text(serialize_catalog(catalog), encoding="utf-8")
         print("No new eligible records to publish; refreshed catalog description.")
         return 0
 
@@ -288,7 +293,7 @@ def main():
     if match:
         catalog["version"] = f"{match.group(1)}.{match.group(2)}.{int(match.group(3)) + 1}"
     catalog["description"] = f"FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品{len(works)}件、出演者{len(performers)}名。重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。"
-    CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    CATALOG.write_text(serialize_catalog(catalog), encoding="utf-8")
 
     index_path = ROOT / "index.html"
     index_html = index_path.read_text(encoding="utf-8")
