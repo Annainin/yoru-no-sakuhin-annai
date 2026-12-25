@@ -208,8 +208,10 @@ def main():
         "source": "FANZA digital/videoa API candidate batch",
         "scanned": len(items),
         "candidatePoolAfterConservativeScreen": len(pool),
-        "alreadyPublishedExcluded": already_published,\n        "safetyHeldExcluded": safety_held,
-        "publishedCodeKeyCount": len(published_codes),\n        "safetyHoldCodeKeyCount": len(safety_hold_codes),
+        "alreadyPublishedExcluded": already_published,
+        "safetyHeldExcluded": safety_held,
+        "publishedCodeKeyCount": len(published_codes),
+        "safetyHoldCodeKeyCount": len(safety_hold_codes),
         "priorityBatch": {
             "standard": len(standard),
             "vr": len(vr),
@@ -234,7 +236,8 @@ def main():
         "candidates": selected,
     }
 
-    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "
+", encoding="utf-8")
     print(f"Priority review queue: {len(standard)} standard + {len(vr)} VR = {len(selected)}.")
     print("Review-only. Live catalog was NOT changed.")
 
