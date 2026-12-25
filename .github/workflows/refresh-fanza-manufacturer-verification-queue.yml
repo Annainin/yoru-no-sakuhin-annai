@@ -5,11 +5,13 @@ on:
     branches:
       - main
     paths:
+      - "catalog.json"
+      - "data/fanza_official_verification.json"
       - "scripts/build_fanza_manufacturer_verification_queue.py"
       - "scripts/test_build_fanza_manufacturer_verification_queue.py"
       - ".github/workflows/refresh-fanza-manufacturer-verification-queue.yml"
   schedule:
-    - cron: '17 20 * * *' # Daily at 05:17 JST, after the catalog batch window
+    - cron: '17 20 * * *' # Daily at 05:17 JST as a fallback refresh
 permissions:
   contents: read
 jobs:

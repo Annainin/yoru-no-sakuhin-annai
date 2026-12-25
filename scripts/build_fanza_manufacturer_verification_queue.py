@@ -127,6 +127,7 @@ def build_report(catalog, verification):
         row["unmatchedApiWorks"], row["apiWorks"], row["maker"]
     ), reverse=True)
 
+    catalog_matched_records = [record for record in verified_records if record_keys(record) & catalog_codes]
     log_only_records = []
     for record in verified_records:
         if not (record_keys(record) & catalog_codes):
@@ -151,10 +152,12 @@ def build_report(catalog, verification):
             "catalogWorks": len(catalog.get("works", [])),
             "apiOriginWorks": api_total,
             "nonApiOrOfficialOriginWorks": official_total,
+            "officialMakerVerifiedCatalogWorks": sum(1 for work in catalog.get("works", []) if work.get("verificationStatus") == "official_maker_product_page"),
             "apiWorksMatchedToOfficialVerificationLog": matched_api_total,
             "apiWorksNotMatchedToOfficialVerificationLog": api_total - matched_api_total,
             "makerCountWithApiWorks": len(rows),
             "verificationLogRecords": len(verified_records),
+            "verificationLogRecordsMatchedToCatalog": len(catalog_matched_records),
             "verificationLogRecordsNotInCatalog": len(log_only_records),
             "matchedVerificationStatuses": dict(status_totals),
         },

@@ -57,6 +57,19 @@ class ManufacturerQueueTests(unittest.TestCase):
         self.assertEqual(1, report["summary"]["verificationLogRecordsNotInCatalog"])
         self.assertEqual("bbb002", report["verificationLogRecordsNotInCatalog"][0]["productCode"])
 
+    def test_official_catalog_rows_are_counted_separately_from_api_queue(self):
+        catalog = {"works": [
+            {"verificationStatus": "official_maker_product_page", "productCode": "IPVR396", "maker": "IDEAPOCKET"},
+            {"verificationStatus": "fanza_api_item", "productCode": "other001", "maker": "Maker"},
+        ]}
+        verification = {"records": [{"productCode": "ipvr00396", "apiProductCode": "ipvr00396",
+                                     "verificationStatus": "official_maker_product_page"}]}
+        report = build_report(catalog, verification)
+        self.assertEqual(1, report["summary"]["officialMakerVerifiedCatalogWorks"])
+        self.assertEqual(1, report["summary"]["verificationLogRecordsMatchedToCatalog"])
+        self.assertEqual(0, report["summary"]["verificationLogRecordsNotInCatalog"])
+        self.assertEqual(1, report["summary"]["apiWorksNotMatchedToOfficialVerificationLog"])
+
     def test_non_api_items_are_counted_separately(self):
         catalog = {"works": [
             {"verificationStatus": "fanza_api_item", "productCode": "aaa001", "maker": "Maker"},
