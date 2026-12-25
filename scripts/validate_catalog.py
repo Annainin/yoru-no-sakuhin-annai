@@ -43,7 +43,7 @@ def normalized_product_code_keys(value):
         keys.add(match.group(1) + str(int(match.group(2))))
     return keys
 
-def image_url_matches_product(image_url, product_code, content_id=None, image_content_id=None):
+def image_url_matches_product(image_url, product_code, content_id=None, image_content_id=None, image_path_id=None):
     """Check that an image path identifies the work by its API image ID or product IDs."""
     if not is_safe_https_url(image_url):
         return False
@@ -51,6 +51,7 @@ def image_url_matches_product(image_url, product_code, content_id=None, image_co
         normalized_product_code_keys(product_code)
         | normalized_product_code_keys(content_id)
         | normalized_product_code_keys(image_content_id)
+        | normalized_product_code_keys(image_path_id)
     )
     if not expected:
         return False
@@ -216,9 +217,9 @@ def main():
         if not is_safe_https_url(w.get("imageUrl")):
             error(f"{wid or code}: imageUrl must be a valid HTTPS URL without credentials")
         elif not image_url_matches_product(
-            w.get("imageUrl"), code, w.get("contentId"), w.get("imageContentId")
+            w.get("imageUrl"), code, w.get("contentId"), w.get("imageContentId"), w.get("imagePathId")
         ):
-            error(f"{wid or code}: imageUrl path does not match productCode/contentId")
+            error(f"{wid or code}: imageUrl path does not match productCode/contentId/imageContentId/imagePathId")
         affiliate_url = w.get("affiliateUrl")
         if affiliate_url and not is_safe_https_url(affiliate_url):
             error(f"{wid or code}: affiliateUrl must be a valid HTTPS URL without credentials when present")

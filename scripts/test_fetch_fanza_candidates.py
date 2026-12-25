@@ -3,10 +3,13 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch_fanza_candidates import candidate_exclusion_codes, merge_actress_entities
+from fetch_fanza_candidates import API_MAX_OFFSET, candidate_exclusion_codes, merge_actress_entities
 
 
 class CandidateExclusionTest(unittest.TestCase):
+    def test_current_api_offset_ceiling_is_5000(self):
+        self.assertEqual(API_MAX_OFFSET, 5000)
+
     def test_catalog_and_published_records_are_excluded(self):
         codes = candidate_exclusion_codes(
             {"works": [{"productCode": "CAT00001"}]},

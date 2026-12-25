@@ -41,7 +41,7 @@ jobs:
           ref: main
       - name: Capture workflow start time
         run: echo "GITHUB_RUN_STARTED_AT=$(date -u +'%Y-%m-%dT%H:%M:%SZ')" >> "$GITHUB_ENV"
-      - name: Fetch all available FANZA video candidates (API range up to 50,000)
+      - name: Fetch all available FANZA video candidates (API range up to 5,000)
         env:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}

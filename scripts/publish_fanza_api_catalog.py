@@ -43,6 +43,14 @@ def safe_https(value):
 def compact(value):
     return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
 
+
+def image_path_identifier(image_url):
+    """Return the API-provided image folder token for path-integrity validation."""
+    if not safe_https(image_url):
+        return ""
+    segments = [part for part in urlparse(image_url).path.split("/") if part]
+    return segments[-2] if len(segments) >= 2 else ""
+
 def publication_batch(eligible):
     """Return every eligible record; publication has no fixed per-run item cap."""
     return list(eligible)
@@ -427,6 +435,7 @@ def main():
             "imageUrl": item["imageUrl"],
             "imageSource": "DMM Webサービス 商品情報API",
             "imageContentId": item.get("contentId") or code,
+            "imagePathId": image_path_identifier(item["imageUrl"]),
             "affiliateUrl": item["affiliateUrl"],
             "genres": genres,
             "dataSource": "DMM Webサービス 商品情報API",

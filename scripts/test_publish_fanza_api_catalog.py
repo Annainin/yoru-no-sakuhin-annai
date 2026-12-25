@@ -5,6 +5,7 @@ from pathlib import Path
 
 from scripts.publish_fanza_api_catalog import (
     HOLD_RE,
+    image_path_identifier,
     is_replaceable_orphan_page,
     normalize_api_detail_page,
     normalize_actresses,
@@ -15,6 +16,12 @@ from scripts.publish_fanza_api_catalog import (
 
 
 class PublicationBatchTests(unittest.TestCase):
+    def test_api_image_path_identifier_uses_parent_folder(self):
+        self.assertEqual(
+            image_path_identifier("https://pics.dmm.co.jp/digital/video/apiimage00999/apiimage00999pl.jpg"),
+            "apiimage00999",
+        )
+
     def test_returns_all_eligible_records_above_old_cap(self):
         eligible = list(range(125))
         self.assertEqual(publication_batch(eligible), eligible)

@@ -12,9 +12,9 @@ AFFILIATE_ID = os.environ.get("DMM_AFFILIATE_ID", "")
 API_URL = "https://api.dmm.com/affiliate/v3/ItemList"
 OUT = Path("data/fanza_candidates.json")
 HITS_PER_REQUEST = 100
-# DMM/FANZA ItemList API exposes up to offset 50,000 per query.
-# Fetch the full available range reported by total_count instead of an arbitrary 1,000-item cap.
-API_MAX_OFFSET = 50000
+# DMM/FANZA reduced the ItemList API offset ceiling to 5,000 on 2026-12-21.
+# Fetch the full available range within the current service limit.
+API_MAX_OFFSET = 5000
 REQUEST_DELAY_SECONDS = 0.25
 
 def fetch(offset, extra_params=None):
@@ -183,8 +183,8 @@ def main():
     first_items = first_result.get("items", [])
     all_items.extend(first_items)
 
-    # Continue through every page exposed by the API (up to its documented
-    # 50,000-offset ceiling). Stop early if the API returns an empty page.
+    # Continue through every page exposed by the API (up to its current documented
+    # 5,000-offset ceiling). Stop early if the API returns an empty page.
     offset = 1 + len(first_items)
     while offset <= scan_target and first_items:
         time.sleep(REQUEST_DELAY_SECONDS)

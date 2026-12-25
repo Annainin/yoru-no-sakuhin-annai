@@ -36,6 +36,15 @@ class CatalogImageAssociationTests(unittest.TestCase):
             "APIIMAGE00999",
         ))
 
+    def test_api_image_path_id_is_accepted_when_api_product_id_differs(self):
+        self.assertTrue(image_url_matches_product(
+            "https://pics.dmm.co.jp/digital/video/apiimage00999/apiimage00999pl.jpg",
+            "PRODUCT123",
+            "PRODUCT123",
+            None,
+            "apiimage00999",
+        ))
+
     def test_unrelated_image_path_is_rejected(self):
         self.assertFalse(image_url_matches_product(
             "https://pics.dmm.co.jp/digital/video/other00001/other00001pl.jpg",
