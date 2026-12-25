@@ -197,10 +197,22 @@ def main():
     today = date.today().isoformat()
     eligible = []
     holds = {}
-    for item in source.get("candidates", []):
+    rejection_counts = {
+        "missing_product_code": 0, "already_in_catalog_or_published": 0,
+        "compilation_or_collection": 0, "actress_count_not_one": 0,
+        "missing_single_work_genre": 0, "missing_required_fields": 0,
+        "invalid_or_missing_https_urls": 0, "affiliate_id_mismatch": 0,
+        "invalid_release_date": 0, "not_yet_released": 0,
+    }
+    candidates = source.get("candidates", [])
+    for item in candidates:
         code = item.get("productCode") or item.get("contentId")
         keys = code_keys(code) | code_keys(item.get("contentId"))
-        if not keys or keys & existing_keys or keys & reviewed_keys:
+        if not keys:
+            rejection_counts["missing_product_code"] += 1
+            continue
+        if keys & existing_keys or keys & reviewed_keys:
+            rejection_counts["already_in_catalog_or_published"] += 1
             continue
         actresses = item.get("actresses") or []
         genres = item.get("genres") or []
@@ -211,26 +223,36 @@ def main():
         if reasons:
             for reason in reasons:
                 holds[reason] = holds.get(reason, 0) + 1
+            rejection_counts["compilation_or_collection"] += 1
             continue
-        if len(actresses) != 1 or not any(g == "単体作品" for g in genre_names):
+        if len(actresses) != 1:
+            rejection_counts["actress_count_not_one"] += 1
+            continue
+        if not any(g == "単体作品" for g in genre_names):
+            rejection_counts["missing_single_work_genre"] += 1
             continue
         actress = actresses[0]
         if not all((code, title, item.get("maker"), item.get("releaseDate"), actress.get("name"), actress.get("id"))):
+            rejection_counts["missing_required_fields"] += 1
             continue
         if not all(safe_https(item.get(k)) for k in ("imageUrl", "affiliateUrl", "productUrl")):
+            rejection_counts["invalid_or_missing_https_urls"] += 1
             continue
         affiliate_query = parse_qs(urlparse(item["affiliateUrl"]).query)
         candidate_affiliate_ids = affiliate_query.get("af_id", [])
         if not candidate_affiliate_ids or not any(
             affiliate_id in known_affiliate_ids for affiliate_id in candidate_affiliate_ids
         ):
+            rejection_counts["affiliate_id_mismatch"] += 1
             continue
         release = str(item.get("releaseDate", ""))[:10]
         try:
             parsed = date.fromisoformat(release)
         except ValueError:
+            rejection_counts["invalid_release_date"] += 1
             continue
         if release > today:
+            rejection_counts["not_yet_released"] += 1
             continue
         eligible.append((release, compact(code), item, keys))
     eligible.sort(key=lambda row: (row[0], row[1]), reverse=True)
@@ -406,7 +428,9 @@ def main():
     # Persist aggregate publication metrics for the public automation dashboard.
     summary = {
         "createdAt": datetime.now(timezone.utc).isoformat(),
+        "candidateRecordsReceived": len(candidates),
         "eligibleAfterStrictChecks": len(eligible),
+        "rejectionCounts": rejection_counts,
         "publicationCapApplied": None,
         "fixedPublicationCap": False,
         "publishedThisRun": len(added),
