@@ -47,6 +47,26 @@ def publication_batch(eligible):
     return list(eligible)
 
 
+def normalize_actresses(actresses):
+    """Return unique, complete API performer records, or None if unusable."""
+    if not isinstance(actresses, list) or not actresses:
+        return None
+    normalized = []
+    seen = set()
+    for actress in actresses:
+        if not isinstance(actress, dict):
+            return None
+        name = str(actress.get("name") or "").strip()
+        api_id = str(actress.get("id") or "").strip()
+        if not name or not api_id:
+            return None
+        key = (compact(api_id), name)
+        if key not in seen:
+            seen.add(key)
+            normalized.append({"name": name, "id": api_id})
+    return normalized or None
+
+
 def serialize_catalog(catalog):
     """Serialize catalog as exactly one valid JSON document with a final newline."""
     return json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
@@ -228,23 +248,8 @@ def main():
         # FANZA may list multiple performers for a single product. The catalog
         # schema and UI already support multiple performerIds, so retain all valid
         # API-listed performers instead of rejecting group/cast works.
-        normalized_actresses = []
-        seen_actresses = set()
-        invalid_actress_data = not actresses
-        for actress in actresses:
-            if not isinstance(actress, dict):
-                invalid_actress_data = True
-                break
-            actress_name = str(actress.get("name") or "").strip()
-            actress_api_id = str(actress.get("id") or "").strip()
-            if not actress_name or not actress_api_id:
-                invalid_actress_data = True
-                break
-            actress_key = (compact(actress_api_id), actress_name)
-            if actress_key not in seen_actresses:
-                seen_actresses.add(actress_key)
-                normalized_actresses.append({"name": actress_name, "id": actress_api_id})
-        if invalid_actress_data or not normalized_actresses:
+        normalized_actresses = normalize_actresses(actresses)
+        if normalized_actresses is None:
             rejection_counts["missing_actress_data"] += 1
             continue
         if not any(g == "単体作品" for g in genre_names):
@@ -327,8 +332,8 @@ def main():
             reused_orphan_pages.append(work_id)
         # Resolve every API-listed performer before mutating the catalog. This
         # avoids leaving orphan performer records if one ID conflicts.
-        resolved_performers = []
         pending_performers = []
+        pending_by_name = {}
         performer_ids_for_work = []
         performer_ids_in_work = set()
         performer_by_id = {p.get("id"): p for p in performers if p.get("id")}
@@ -336,7 +341,7 @@ def main():
         for actress in item["actresses"]:
             name = str(actress["name"]).strip()
             api_id = str(actress["id"]).strip()
-            performer = performer_by_name.get(name)
+            performer = performer_by_name.get(name) or pending_by_name.get(name)
             if performer:
                 performer_id = performer["id"]
             else:
@@ -361,17 +366,17 @@ def main():
                     }
                     pending_performers.append(performer)
                     performer_by_id[performer_id] = performer
-                performer_by_name[name] = performer
+                    pending_by_name[name] = performer
             if performer_id not in performer_ids_in_work:
                 performer_ids_in_work.add(performer_id)
                 performer_ids_for_work.append(performer_id)
-                resolved_performers.append(performer)
         if has_performer_conflict or not performer_ids_for_work:
             publication_skip_reasons["performer_id_conflict"] += 1
             continue
         for performer in pending_performers:
             performers.append(performer)
             added_performers.append(performer)
+            performer_by_name[performer["name"]] = performer
             (ROOT / ("performer-" + performer["id"] + ".html")).write_text(
                 make_performer_page(performer_template, performer["id"], performer["name"]),
                 encoding="utf-8",
