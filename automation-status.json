@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-25T12:41:26.426885+00:00",
+  "updatedAt": "2026-12-25T13:12:32.443191+00:00",
   "run": {
-    "id": "51786037906",
-    "number": "129",
-    "startedAt": "2026-12-25T12:36:09Z",
-    "commit": "d414b7c8b0834262ce12ffa8b5fda463ab283208",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51786037906"
+    "id": "51789754777",
+    "number": "130",
+    "startedAt": "2026-12-25T13:06:59Z",
+    "commit": "d1223588848101b4a230162beae3c3db03607b16",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/51789754777"
   },
   "catalog": {
     "version": "6.3.77",
