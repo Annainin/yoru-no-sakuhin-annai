@@ -74,6 +74,41 @@ def hold_reasons(item):
     return [name for name, pattern in COMPILED.items() if pattern.search(text)]
 
 
+def official_editorial_hold_reasons(record):
+    """Apply the same conservative screen to manually recorded manufacturer-page text."""
+    text_fields = (
+        "officialTitle", "officialDescription", "officialSynopsis",
+        "description", "synopsis", "editorialNotes",
+    )
+    text = " ".join(str(record.get(field, "")) for field in text_fields)
+    reasons = [name for name, pattern in COMPILED.items() if pattern.search(text)]
+    explicit = record.get("editorialHoldReasons") or []
+    if isinstance(explicit, str):
+        explicit = [explicit]
+    reasons.extend(str(reason) for reason in explicit if str(reason))
+    if record.get("publicationHoldReason") and "manual_publication_hold" not in reasons:
+        reasons.append("manual_publication_hold")
+    return list(dict.fromkeys(reasons))
+
+
+def apply_official_verification(candidate_record, verified):
+    """Copy official checks without allowing an editorial hold to become publishable."""
+    reasons = official_editorial_hold_reasons(verified)
+    candidate_record.update({
+        "verificationStatus": verified.get("verificationStatus", "pending_official_maker_check"),
+        "manufacturerOfficialUrl": verified.get("officialUrl"),
+        "officialCheckedAt": verified.get("checkedAt"),
+        "officiallyVerifiedFields": verified.get("verifiedFields", []),
+        "officialProductCode": verified.get("manufacturerProductCode"),
+        "officialDuration": verified.get("duration"),
+        "remainingChecks": verified.get("remainingChecks", []),
+        "editorialHoldReasons": reasons,
+        "publicationHoldReason": verified.get("publicationHoldReason"),
+        "publishable": bool(verified.get("publishable", False)) and not reasons,
+    })
+    return candidate_record
+
+
 def make_record(item, rank, work_type):
     actress = item["actresses"][0]
     return {
@@ -157,16 +192,7 @@ def main():
         for record in selected:
             verified = find_verified_record(record, verification_records)
             if verified:
-                record.update({
-                    "verificationStatus": verified.get("verificationStatus", "pending_official_maker_check"),
-                    "manufacturerOfficialUrl": verified.get("officialUrl"),
-                    "officialCheckedAt": verified.get("checkedAt"),
-                    "officiallyVerifiedFields": verified.get("verifiedFields", []),
-                    "officialProductCode": verified.get("manufacturerProductCode"),
-                    "officialDuration": verified.get("duration"),
-                    "remainingChecks": verified.get("remainingChecks", []),
-                    "publishable": bool(verified.get("publishable", False)),
-                })
+                    apply_official_verification(record, verified)
 
     result = {
         "createdAt": datetime.now(timezone.utc).isoformat(),

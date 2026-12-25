@@ -62,6 +62,38 @@ class TriageRulesTest(unittest.TestCase):
             triage.hold_reasons(candidate(genres=[{"name": "放尿・お漏らし"}])),
         )
 
+    def test_official_manufacturer_synopsis_uses_conservative_editorial_rules(self):
+        record = {
+            "officialTitle": "新人デビュー",
+            "officialDescription": "紹介文に少女という表現が含まれる",
+        }
+        self.assertIn("age_or_school_ambiguity", triage.official_editorial_hold_reasons(record))
+        self.assertEqual([], triage.official_editorial_hold_reasons({"officialTitle": "新人デビュー"}))
+
+    def test_official_editorial_hold_overrides_publishable_true(self):
+        record = {"productCode": "test00001"}
+        verified = {
+            "verificationStatus": "official_maker_product_page",
+            "officialUrl": "https://maker.example/work",
+            "publishable": True,
+            "publicationHoldReason": "同意が明確でないため公開保留",
+        }
+        result = triage.apply_official_verification(record, verified)
+        self.assertFalse(result["publishable"])
+        self.assertIn("manual_publication_hold", result["editorialHoldReasons"])
+        self.assertEqual(verified["publicationHoldReason"], result["publicationHoldReason"])
+
+    def test_official_description_coercion_cue_overrides_publishable_true(self):
+        result = triage.apply_official_verification(
+            {},
+            {
+                "publishable": True,
+                "officialSynopsis": "本人の抵抗を無視する描写",
+            },
+        )
+        self.assertFalse(result["publishable"])
+        self.assertIn("coercion_or_criminal_theme", result["editorialHoldReasons"])
+
     def test_vr_is_classified_separately(self):
         self.assertTrue(triage.is_vr(candidate(title="VR作品")))
         self.assertTrue(triage.is_vr(candidate(genres=[{"name": "VR専用"}])))
