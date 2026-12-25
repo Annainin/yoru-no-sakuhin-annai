@@ -11,23 +11,27 @@
       "performer": "篠崎沙帆",
       "releaseDate": "2026-12-23",
       "duration": "68分",
-      "verificationStatus": "official_maker_product_page",
-      "checkedAt": "2026-12-23",
+      "verificationStatus": "official_maker_product_page_api_cid_verified_editorial_cleared",
+      "checkedAt": "2026-12-25",
       "officialUrl": "https://ideapocket.com/works/detail/IPVR396",
       "verifiedFields": [
-        "正式タイトル",
-        "出演者",
-        "発売日",
-        "メーカー品番",
-        "収録時間"
+        "メーカー公式個別商品ページで正式タイトル・出演者を確認",
+        "公式出演者ページで篠崎沙帆の氏名一致",
+        "DVD品番IPVR396・発売日2026-12-23・収録時間68分・レーベルIP-VR",
+        "公式ページのFANZAダウンロード＋ストリーミング購入導線",
+        "公式FANZAリンクCID ipvr00396を確認",
+        "DMM/FANZA審査キューのVR候補ID ipvr00396と公式CIDの一致",
+        "メーカー共通注記で出演女優全員18歳以上を確認",
+        "作品設定が成人の社会人・恋人関係であることを確認"
       ],
-      "remainingChecks": [
-        "DMM API商品との形式・リンク整合性",
-        "サイト掲載用の短縮タイトル",
-        "最終編集・安全性確認"
-      ],
-      "formatNote": "メーカー公式ページはDVD品番IPVR396・収録68分を表示し、FANZA購入欄にはダウンロード+ストリーミングの案内も表示。API側のvideoa商品とDVD版のリンクを混同しないよう、形式別API照合が必要。",
-      "publishable": false
+      "remainingChecks": [],
+      "formatNote": "IDEAPOCKET公式個別ページでDVD品番IPVR396・DVD発売日2026-12-23・収録68分・レーベルIP-VRを確認。公式FANZA動画購入リンクのCIDはipvr00396で、DMM/FANZA審査キューのVR候補productCodeと一致。API候補の配信開始日は2026-12-23。メーカーは配信日と発売日が異なる場合があると注記しているため、DVD発売日とAPI配信開始日は別項目として管理。API配信版の収録時間は審査キューに値がないため、サイト側で未確認値を補完しない。",
+      "publishable": true,
+      "performerUrl": "https://ideapocket.com/actress/detail/865509",
+      "publicationHoldReason": "",
+      "shortTitle": "篠崎沙帆 FIRST VR IMPRESSION",
+      "editorialReview": "公式作品ページは篠崎沙帆を丸の内OL・社会人の恋人役として紹介。公式出演者ページの氏名と一致し、メーカー共通注記で出演女優全員18歳以上を確認。確認した作品説明に未成年設定、性的強制、抵抗を示す記述は見当たらず、編集方針上の保留要因は確認されなかった。",
+      "publicationStatus": "verified_pending_draft"
     },
     {
       "productCode": "mngs00076",
