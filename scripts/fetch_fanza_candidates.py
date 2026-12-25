@@ -190,11 +190,13 @@ def main():
     # Add a bounded actress-specific discovery route beyond the global ItemList window.
     actress_discovery_fetched = 0
     actress_discovery_profiles = 0
+    actress_discovery_profiles_available = 0
+    actress_discovery_profiles_without_id = 0
     try:
         time.sleep(1.0)
         actress_params = {
             "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
-            "hits": 100, "offset": 1, "sort": "-id", "output": "json"
+            "hits": 100, "offset": 1, "output": "json"
         }
         actress_url = "https://api.dmm.com/affiliate/v3/ActressSearch?" + urllib.parse.urlencode(actress_params)
         actress_req = urllib.request.Request(actress_url, headers={"User-Agent": "YoruNoSakuhinAnnai/1.0"})
@@ -203,18 +205,33 @@ def main():
         actress_rows = actress_payload.get("result", {}).get("actress", [])
         if isinstance(actress_rows, dict):
             actress_rows = [actress_rows]
-        for actress in actress_rows[:30]:
-            actress_id = str(actress.get("id") or "").strip()
-            if not actress_id:
+        actress_discovery_profiles_available = len(actress_rows)
+        for actress in actress_rows[:100]:
+            actress_id = str(actress.get("id") or actress.get("actress_id") or "").strip()
+            actress_name = str(actress.get("name") or actress.get("actress_name") or "").strip()
+            if not actress_id or not actress_name:
+                actress_discovery_profiles_without_id += 1
                 continue
-            time.sleep(1.0)
-            payload = fetch(1, {"article": "actress", "article_id": actress_id})
+            time.sleep(0.75)
+            # Indexed array parameters match the API's multi-article filter format.
+            payload = fetch(1, {"article[0]": "actress", "article_id[0]": actress_id})
             rows = payload.get("result", {}).get("items", [])
             if rows:
+                # The API filter itself is authoritative evidence that this performer
+                # is associated with each returned work, even if iteminfo.actress is sparse.
+                for row in rows:
+                    row.setdefault("_discovered_actresses", []).append(
+                        {"name": actress_name, "id": actress_id}
+                    )
                 all_items.extend(rows)
                 actress_discovery_fetched += len(rows)
                 actress_discovery_profiles += 1
-        print(f"Actress discovery: {actress_discovery_profiles} profiles queried; {actress_discovery_fetched} additional product rows fetched.")
+        print(
+            f"Actress discovery: {actress_discovery_profiles} profiles queried with results / "
+            f"{actress_discovery_profiles_available} returned; "
+            f"{actress_discovery_profiles_without_id} lacked usable IDs/names; "
+            f"{actress_discovery_fetched} additional product rows fetched."
+        )
     except Exception as exc:
         print(f"Actress discovery unavailable ({type(exc).__name__}); continuing with primary scan.")
 
@@ -280,6 +297,10 @@ def main():
         actresses = info.get("actress") or []
         if isinstance(actresses, dict):
             actresses = [actresses]
+        discovered_actresses = item.get("_discovered_actresses") or []
+        if isinstance(discovered_actresses, dict):
+            discovered_actresses = [discovered_actresses]
+        actresses = list(actresses) + list(discovered_actresses)
         makers = normalize_entities(info.get("maker") or [])
         labels = normalize_entities(info.get("label") or [])
         genres = normalize_entities(info.get("genre") or [])
