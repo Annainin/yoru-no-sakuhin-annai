@@ -181,13 +181,16 @@ def main():
 
     added = []
     added_performers = []
+    publication_skip_reasons = {"invalid_slug": 0, "existing_work_id_or_page": 0, "performer_id_conflict": 0}
     for release, normalized, item, keys in publication_batch(eligible):
         code = str(item.get("productCode") or item.get("contentId"))
         slug = compact(code)
         if not slug:
+            publication_skip_reasons["invalid_slug"] += 1
             continue
         work_id = "work-" + slug
         if any(w.get("id") == work_id for w in works) or (ROOT / (work_id + ".html")).exists():
+            publication_skip_reasons["existing_work_id_or_page"] += 1
             continue
         actress = item["actresses"][0]
         name = str(actress["name"]).strip()
@@ -198,6 +201,7 @@ def main():
         else:
             performer_id = "fanza-" + compact(api_id)
             if not performer_id or any(p.get("id") == performer_id for p in performers):
+                publication_skip_reasons["performer_id_conflict"] += 1
                 continue
             performer = {
                 "id": performer_id,
@@ -273,6 +277,7 @@ def main():
         "fixedPublicationCap": False,
         "publishedThisRun": len(added),
         "newPerformersThisRun": len(added_performers),
+        "publicationSkipReasons": publication_skip_reasons,
         "works": len(works),
         "performers": len(performers),
         "holdReasonCounts": holds,
@@ -280,7 +285,7 @@ def main():
     (ROOT / "data/fanza_publish_summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    print(f"Strictly eligible: {len(eligible)}; published: {len(added)}.")
+    print(f"Strictly eligible: {len(eligible)}; published: {len(added)}; publication skips: {json.dumps(publication_skip_reasons, ensure_ascii=False)}.")
 
     if not added:
         CATALOG.write_text(serialize_catalog(catalog), encoding="utf-8")
