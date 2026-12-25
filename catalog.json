@@ -1,7 +1,7 @@
 {
-  "version": "6.3.79",
+  "version": "6.3.80",
   "updatedAt": "2026-12-25",
-  "description": "FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品2487件、出演者1855名。重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。",
+  "description": "FANZA/DMM公式APIの商品情報を基準に自動掲載。掲載作品2488件、出演者1855名。重複・必須情報・商品コード・画像・リンクの整合性を確認して更新。",
   "performers": [
     {
       "id": "ishikawa-mio",
@@ -264891,6 +264891,98 @@
         "中出し",
         "女子校生",
         "辱め"
+      ],
+      "dataSource": "DMM Webサービス 商品情報API"
+    },
+    {
+      "id": "work-mdvr00464",
+      "displayTitle": "【VR】175cm 9頭身スケベボディ 100年に1人のキレイなお姉さん白川美玲にダイナミックに弄ばれる世界",
+      "titleKind": "official_title",
+      "performerIds": [
+        "fanza-1113218"
+      ],
+      "releaseDate": "2026-12-23",
+      "duration": "85分",
+      "productCode": "mdvr00464",
+      "contentId": "mdvr00464",
+      "maker": "ムーディーズ",
+      "makerId": "1509",
+      "label": "MOODYZ VR",
+      "labelId": "25848",
+      "series": [],
+      "authors": [],
+      "directors": [
+        {
+          "name": "ジーニアス膝",
+          "id": "111768"
+        }
+      ],
+      "sampleImages": [
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-1.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-2.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-3.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-4.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-5.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-6.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-7.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-8.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-9.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-10.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-11.jpg",
+        "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464-12.jpg"
+      ],
+      "sampleMovieUrl": "",
+      "prices": {
+        "price": "1480~",
+        "list_price": "1480~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "8k",
+              "price": "2280",
+              "list_price": "2280"
+            },
+            {
+              "type": "hd",
+              "price": "1780",
+              "list_price": "1780"
+            },
+            {
+              "type": "download",
+              "price": "1480",
+              "list_price": "1480"
+            }
+          ]
+        }
+      },
+      "campaigns": [],
+      "review": {
+        "count": 6,
+        "average": "3.67"
+      },
+      "workType": "vr",
+      "format": "VR動画配信",
+      "sourceUrl": "https://video.dmm.co.jp/av/content/?id=mdvr00464",
+      "sourceLabel": "FANZA/DMM Webサービス 商品情報API",
+      "verificationStatus": "fanza_api_item",
+      "verificationNote": "作品名・出演者・品番・発売日・販売ページはFANZA/DMM商品情報APIから取得しています。",
+      "checkedAt": "2026-12-25",
+      "editorialSummary": "白川美玲出演。ムーディーズの2026-12-23発売作品。作品名・出演者・品番・発売日・商品画像・配信リンクはFANZA/DMM商品情報APIから取得しています。",
+      "imageUrl": "https://pics.dmm.co.jp/digital/video/mdvr00464/mdvr00464pl.jpg",
+      "imageSource": "DMM Webサービス 商品情報API",
+      "imageContentId": "mdvr00464",
+      "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmdvr00464&af_id=shu1129-990&ch=api",
+      "genres": [
+        "ハイクオリティVR",
+        "8KVR",
+        "単体作品",
+        "VR専用",
+        "独占配信",
+        "主観",
+        "痴女",
+        "脚フェチ",
+        "お姉さん",
+        "長身"
       ],
       "dataSource": "DMM Webサービス 商品情報API"
     }
