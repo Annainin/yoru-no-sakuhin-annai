@@ -80,6 +80,27 @@ class CandidateExclusionTest(unittest.TestCase):
             [{"name": "検索経由出演者", "id": "456"}],
         )
 
+    def test_duplicate_product_rows_fill_missing_catalog_metadata(self):
+        base_row = {
+            "product_code": "abc001",
+            "title": "",
+            "imageURL": {},
+            "affiliateURL": "",
+            "iteminfo": {"actress": []},
+        }
+        richer_row = {
+            "product_code": "ABC001",
+            "title": "API作品タイトル",
+            "imageURL": {"large": "https://example.com/jacket.jpg"},
+            "affiliateURL": "https://example.com/affiliate",
+            "iteminfo": {"actress": [{"id": "42", "name": "出演者A"}]},
+        }
+        merged = merge_duplicate_item_performers(base_row, richer_row)
+        self.assertEqual(merged["title"], "API作品タイトル")
+        self.assertEqual(merged["imageURL"]["large"], "https://example.com/jacket.jpg")
+        self.assertEqual(merged["affiliateURL"], "https://example.com/affiliate")
+        self.assertEqual(merged["iteminfo"]["actress"], [{"name": "出演者A", "id": "42"}])
+
     def test_duplicate_product_rows_deduplicate_merged_performers(self):
         base_row = {
             "iteminfo": {"actress": [{"name": "出演者A", "id": "100"}]},
