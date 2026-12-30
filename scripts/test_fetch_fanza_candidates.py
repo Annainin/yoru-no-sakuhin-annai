@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_fanza_candidates import (API_MAX_OFFSET, ACTRESS_DISCOVERY_TIME_BUDGET_SECONDS,
                                     actress_discovery_time_remaining, actress_search_offsets,
-                                    candidate_exclusion_codes, merge_actress_entities)
+                                    candidate_exclusion_codes, merge_actress_entities, merge_duplicate_item_performers)
 
 
 class CandidateExclusionTest(unittest.TestCase):
@@ -58,6 +58,46 @@ class CandidateExclusionTest(unittest.TestCase):
             [{"name": "出演者A", "id": "100"}],
         )
         self.assertEqual(len(merged), 1)
+
+
+    def test_duplicate_product_rows_merge_performer_data_before_deduplication(self):
+        base_row = {
+            "product_code": "abc001",
+            "iteminfo": {"actress": []},
+        }
+        actress_route_row = {
+            "product_code": "abc001",
+            "iteminfo": {"actress": [{"name": "API出演者", "id": "123"}]},
+            "_discovered_actresses": [{"name": "検索経由出演者", "id": "456"}],
+        }
+        merged = merge_duplicate_item_performers(base_row, actress_route_row)
+        self.assertEqual(
+            merged["iteminfo"]["actress"],
+            [{"name": "API出演者", "id": "123"}],
+        )
+        self.assertEqual(
+            merged["_discovered_actresses"],
+            [{"name": "検索経由出演者", "id": "456"}],
+        )
+
+    def test_duplicate_product_rows_deduplicate_merged_performers(self):
+        base_row = {
+            "iteminfo": {"actress": [{"name": "出演者A", "id": "100"}]},
+            "_discovered_actresses": [],
+        }
+        duplicate_row = {
+            "iteminfo": {"actress": [{"name": "出演者A", "id": "100"}]},
+            "_discovered_actresses": [{"name": "出演者B", "id": "200"}],
+        }
+        merged = merge_duplicate_item_performers(base_row, duplicate_row)
+        self.assertEqual(
+            merged["iteminfo"]["actress"],
+            [{"name": "出演者A", "id": "100"}],
+        )
+        self.assertEqual(
+            merged["_discovered_actresses"],
+            [{"name": "出演者B", "id": "200"}],
+        )
 
     def test_legacy_editorial_holds_do_not_suppress_candidates(self):
         codes = candidate_exclusion_codes(
