@@ -155,7 +155,20 @@ def merge_actress_entities(primary, supplemental):
 
 
 def merge_duplicate_item_performers(existing_item, incoming_item):
-    """Preserve performer metadata when the same product appears in multiple API routes."""
+    """Merge richer metadata when the same product appears in multiple API routes."""
+    for field in ("product_code", "content_id", "title", "affiliateURL", "URL",
+                  "date", "volume", "sampleImageURL", "sampleMovieURL",
+                  "prices", "campaign", "review"):
+        if not existing_item.get(field) and incoming_item.get(field):
+            existing_item[field] = incoming_item[field]
+    existing_image = existing_item.get("imageURL")
+    incoming_image = incoming_item.get("imageURL")
+    if isinstance(incoming_image, dict):
+        merged_image = dict(existing_image) if isinstance(existing_image, dict) else {}
+        for key, value in incoming_image.items():
+            if not merged_image.get(key) and value:
+                merged_image[key] = value
+        existing_item["imageURL"] = merged_image
     existing_info = existing_item.get("iteminfo")
     if not isinstance(existing_info, dict):
         existing_info = {}
@@ -163,6 +176,10 @@ def merge_duplicate_item_performers(existing_item, incoming_item):
     incoming_info = incoming_item.get("iteminfo") or {}
     if not isinstance(incoming_info, dict):
         incoming_info = {}
+    for field in ("maker", "label", "genre", "series", "author", "director"):
+        current = existing_info.get(field) or []
+        added = incoming_info.get(field) or []
+        existing_info[field] = merge_actress_entities(current, added)
     existing_info["actress"] = merge_actress_entities(
         existing_info.get("actress") or [],
         incoming_info.get("actress") or [],
@@ -378,38 +395,39 @@ def main():
             print(f"{dimension.title()} discovery unavailable ({type(exc).__name__}); continuing with other routes.")
 
     candidates, skipped, seen = [], 0, {}
+    processed_items = set()
+    candidate_index_by_item = {}
     for item in all_items:
         code = str(item.get("product_code") or "").strip()
         cid = str(item.get("content_id") or "").strip()
         item_keys = code_keys(code) | code_keys(cid)
-        title = str(item.get("title") or "").strip()
-        image = (item.get("imageURL") or {}).get("large") or (item.get("imageURL") or {}).get("list")
-        affiliate = item.get("affiliateURL") or ""
         if not item_keys or item_keys.intersection(existing):
             skipped += 1
             continue
 
-        # The same product is often returned first by the global ItemList scan
-        # (with sparse iteminfo) and later by an actress-filtered query. Merge
-        # the proven performer metadata before discarding the duplicate row.
         duplicate = next((seen[key] for key in item_keys if key in seen), None)
         if duplicate is not None:
             merge_duplicate_item_performers(duplicate, item)
-            # Register every alias on the duplicate row, including aliases that
-            # only appeared on this later API response.
+            item = duplicate
+            # New aliases from later routes must resolve to this merged record.
             for key in item_keys:
-                seen[key] = duplicate
-            skipped += 1
-            continue
+                seen[key] = item
+        else:
+            # Register identity even when this first API response is sparse;
+            # a later route may supply the required title, image, or link.
+            for key in item_keys:
+                seen[key] = item
 
+        item_identity = id(item)
+        title = str(item.get("title") or "").strip()
+        image_data = item.get("imageURL") or {}
+        image = image_data.get("large") or image_data.get("list") if isinstance(image_data, dict) else ""
+        affiliate = item.get("affiliateURL") or ""
         if not title or not image or not affiliate:
             skipped += 1
             continue
+        processed_items.add(item_identity)
 
-        # Track both aliases so later routes can enrich this exact product row
-        # without introducing a duplicate candidate under another code format.
-        for key in item_keys:
-            seen[key] = item
         info = item.get("iteminfo") or {}
         actresses = info.get("actress") or []
         if isinstance(actresses, dict):
@@ -425,7 +443,7 @@ def main():
         authors = normalize_entities(info.get("author") or [])
         directors = normalize_entities(info.get("director") or [])
         normalized_actresses = normalize_entities(actresses)
-        candidates.append({
+        candidate = {
             "productCode": code or cid,
             "contentId": cid,
             "title": title,
@@ -450,7 +468,13 @@ def main():
             "review": item.get("review") or {},
             "source": "DMM Webサービス 商品情報API",
             "reviewStatus": "needs_verification"
-        })
+        }
+        if item_identity in candidate_index_by_item:
+            candidates[candidate_index_by_item[item_identity]] = candidate
+            skipped += 1
+        else:
+            candidate_index_by_item[item_identity] = len(candidates)
+            candidates.append(candidate)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     release_dates = sorted(
         str(x.get("releaseDate", ""))[:10]
