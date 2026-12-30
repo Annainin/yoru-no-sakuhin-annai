@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-30T09:21:31.394930+00:00",
+  "updatedAt": "2026-12-30T09:38:53.495816+00:00",
   "run": {
-    "id": "52717627824",
-    "number": "165",
-    "startedAt": "2026-12-30T09:05:43Z",
-    "commit": "b8927593ef9d6f2e18b76b545f5c0fdff27f4440",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/52717627824"
+    "id": "52717634216",
+    "number": "166",
+    "startedAt": "2026-12-30T09:22:37Z",
+    "commit": "124e92aa45261d337997658ae407922a7bc3842e",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/52717634216"
   },
   "catalog": {
     "version": "6.3.91",
@@ -18,8 +18,8 @@
   "scan": {
     "apiTotalCount": 5000,
     "fetched": 5000,
-    "actressDiscoveryFetched": 4052,
-    "actressDiscoveryProfiles": 334,
+    "actressDiscoveryFetched": 3767,
+    "actressDiscoveryProfiles": 315,
     "makerDiscoveryFetched": 242,
     "makerDiscoveryProfiles": 20,
     "makerDiscoveryAttempted": 20,
@@ -32,10 +32,10 @@
     "genreDiscoveryProfiles": 16,
     "genreDiscoveryAttempted": 20,
     "genreDiscoveryErrors": 0,
-    "combinedRowsReviewed": 10810,
+    "combinedRowsReviewed": 10525,
     "newCandidates": 3054,
     "vrCandidates": 134,
-    "skippedExistingOrIncomplete": 7756
+    "skippedExistingOrIncomplete": 7471
   },
   "publication": {
     "eligibleAfterStrictChecks": 0,
