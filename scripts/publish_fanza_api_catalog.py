@@ -34,12 +34,10 @@ def current_jst_date(now=None):
         raise ValueError("now must be timezone-aware")
     return moment.astimezone(JST).date()
 
-# Fictional themes are not publication filters for products supplied by FANZA.
-# Keep only the separate catalog-format curation rule for compilations.
-HOLD_RULES = {
-    "compilation_or_collection": r"BEST|ベスト|総集編|完全版|コンプリート|コレクション|ランキング|全[0-9０-９]+タイトル",
-}
-HOLD_RE = {k: re.compile(v, re.I) for k, v in HOLD_RULES.items()}
+# FANZA API-listed products, including compilations and collections, are eligible
+# for the same technical data-quality checks as other catalog entries.
+# Do not exclude a product based on title/format keywords.
+HOLD_RE = {}
 
 def safe_https(value):
     if not isinstance(value, str) or not value.strip():
@@ -243,7 +241,7 @@ def main():
     holds = {}
     rejection_counts = {
         "missing_product_code": 0, "already_in_catalog_or_published": 0,
-        "compilation_or_collection": 0, "missing_actress_names": 0,
+        "missing_actress_names": 0,
         "missing_genre_metadata": 0, "missing_required_fields": 0,
         "invalid_or_missing_https_urls": 0, "affiliate_id_mismatch": 0,
         "invalid_release_date": 0, "not_yet_released": 0,
@@ -262,13 +260,6 @@ def main():
         genres = item.get("genres") or []
         genre_names = [str(g.get("name", "")) for g in genres]
         title = str(item.get("title", ""))
-        combined = title + " " + " ".join(genre_names)
-        reasons = [name for name, pattern in HOLD_RE.items() if pattern.search(combined)]
-        if reasons:
-            for reason in reasons:
-                holds[reason] = holds.get(reason, 0) + 1
-            rejection_counts["compilation_or_collection"] += 1
-            continue
         # FANZA may list multiple performers for a single product. The catalog
         # schema and UI already support multiple performerIds, so retain all valid
         # API-listed performers instead of rejecting group/cast works.
