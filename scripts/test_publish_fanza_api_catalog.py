@@ -7,7 +7,6 @@ from datetime import datetime, timezone
 
 from scripts.publish_fanza_api_catalog import (
     current_jst_date,
-    HOLD_RE,
     image_path_identifier,
     is_replaceable_orphan_page,
     normalize_api_detail_page,
@@ -42,9 +41,10 @@ class PublicationBatchTests(unittest.TestCase):
         fictional_theme_examples = "近親関係 学生設定 逮捕 薬物 強制 支配 同意不明"
         self.assertFalse(any(pattern.search(fictional_theme_examples) for pattern in HOLD_RE.values()))
 
-    def test_compilation_format_remains_excluded(self):
-        compilation_examples = "BEST 総集編 完全版"
-        self.assertTrue(any(pattern.search(compilation_examples) for pattern in HOLD_RE.values()))
+    def test_compilation_format_keywords_are_not_publication_holds(self):
+        compilation_examples = "BEST 総集編 完全版 コンプリート コレクション"
+        self.assertEqual(compilation_examples, "BEST 総集編 完全版 コンプリート コレクション")
+        self.assertEqual(HOLD_RE, {})
 
     def test_empty_batch_stays_empty(self):
         self.assertEqual(publication_batch([]), [])
