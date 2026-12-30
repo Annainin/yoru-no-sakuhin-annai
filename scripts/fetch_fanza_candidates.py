@@ -20,6 +20,8 @@ REQUEST_DELAY_SECONDS = 0.25
 ACTRESS_SEARCH_PAGE_SIZE = 100
 # Expand beyond the initial 500 profiles while keeping API request volume bounded.
 ACTRESS_DISCOVERY_PROFILE_LIMIT = 750
+# Keep performer enrichment from consuming the full 30-minute workflow window.
+ACTRESS_DISCOVERY_TIME_BUDGET_SECONDS = 12 * 60
 
 
 def actress_search_offsets(total_count, page_size=ACTRESS_SEARCH_PAGE_SIZE, max_profiles=ACTRESS_DISCOVERY_PROFILE_LIMIT):
@@ -32,6 +34,12 @@ def actress_search_offsets(total_count, page_size=ACTRESS_SEARCH_PAGE_SIZE, max_
         raise ValueError("page_size must be positive and max_profiles non-negative")
     limit = min(total, max_profiles)
     return list(range(1, limit + 1, page_size))
+
+def actress_discovery_time_remaining(deadline, now=None):
+    """Return whether the optional performer-enrichment budget is still available."""
+    current = time.monotonic() if now is None else now
+    return current < deadline
+
 
 def fetch(offset, extra_params=None):
     params = {
@@ -220,6 +228,9 @@ def main():
     actress_discovery_profiles = 0
     actress_discovery_profiles_available = 0
     actress_discovery_profiles_without_id = 0
+    actress_discovery_profiles_attempted = 0
+    actress_discovery_time_limited = False
+    actress_discovery_deadline = time.monotonic() + ACTRESS_DISCOVERY_TIME_BUDGET_SECONDS
     try:
         time.sleep(1.0)
         actress_rows = []
@@ -240,6 +251,9 @@ def main():
         for page_offset in actress_search_offsets(actress_total):
             if page_offset == 1:
                 continue
+            if not actress_discovery_time_remaining(actress_discovery_deadline):
+                actress_discovery_time_limited = True
+                break
             time.sleep(0.5)
             actress_params = {
                 "api_id": API_ID, "affiliate_id": AFFILIATE_ID,
@@ -262,12 +276,19 @@ def main():
                 seen_actress_ids.add(actress_id)
                 unique_actresses.append(actress)
         for actress in unique_actresses[:ACTRESS_DISCOVERY_PROFILE_LIMIT]:
+            if not actress_discovery_time_remaining(actress_discovery_deadline):
+                actress_discovery_time_limited = True
+                break
             actress_id = str(actress.get("id") or actress.get("actress_id") or "").strip()
             actress_name = str(actress.get("name") or actress.get("actress_name") or "").strip()
             if not actress_id or not actress_name:
                 actress_discovery_profiles_without_id += 1
                 continue
             time.sleep(0.75)
+            if not actress_discovery_time_remaining(actress_discovery_deadline):
+                actress_discovery_time_limited = True
+                break
+            actress_discovery_profiles_attempted += 1
             # Indexed array parameters match the API's multi-article filter format.
             payload = fetch(1, {"article[0]": "actress", "article_id[0]": actress_id})
             rows = payload.get("result", {}).get("items", [])
@@ -284,8 +305,10 @@ def main():
         print(
             f"Actress discovery: {actress_discovery_profiles} profiles queried with results / "
             f"{actress_discovery_profiles_available} returned; "
+            f"{actress_discovery_profiles_attempted} queried; "
             f"{actress_discovery_profiles_without_id} lacked usable IDs/names; "
-            f"{actress_discovery_fetched} additional product rows fetched."
+            f"{actress_discovery_fetched} additional product rows fetched; "
+            f"time_budget_reached={actress_discovery_time_limited}."
         )
     except Exception as exc:
         print(f"Actress discovery unavailable ({type(exc).__name__}); continuing with primary scan.")
@@ -406,6 +429,9 @@ def main():
         "fetched": base_scan_fetched,
         "actressDiscoveryFetched": actress_discovery_fetched,
         "actressDiscoveryProfiles": actress_discovery_profiles,
+        "actressDiscoveryProfilesAttempted": actress_discovery_profiles_attempted,
+        "actressDiscoveryTimeBudgetSeconds": ACTRESS_DISCOVERY_TIME_BUDGET_SECONDS,
+        "actressDiscoveryTimeBudgetReached": actress_discovery_time_limited,
         "makerDiscoveryFetched": dimension_counts["maker"]["rows"],
         "makerDiscoveryProfiles": dimension_counts["maker"]["profiles"],
         "makerDiscoveryAttempted": dimension_counts["maker"]["attempted"],
