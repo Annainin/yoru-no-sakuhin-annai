@@ -21,7 +21,7 @@ ACTRESS_SEARCH_PAGE_SIZE = 100
 # Expand beyond the initial 500 profiles while keeping API request volume bounded.
 ACTRESS_DISCOVERY_PROFILE_LIMIT = 750
 # Keep performer enrichment from consuming the full 30-minute workflow window.
-ACTRESS_DISCOVERY_TIME_BUDGET_SECONDS = 12 * 60
+ACTRESS_DISCOVERY_TIME_BUDGET_SECONDS = 16 * 60
 
 
 def actress_search_offsets(total_count, page_size=ACTRESS_SEARCH_PAGE_SIZE, max_profiles=ACTRESS_DISCOVERY_PROFILE_LIMIT):
