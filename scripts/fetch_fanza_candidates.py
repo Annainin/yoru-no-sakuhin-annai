@@ -154,6 +154,21 @@ def merge_actress_entities(primary, supplemental):
     return merged
 
 
+def merge_duplicate_item_performers(existing_item, incoming_item):
+    """Preserve performer metadata when the same product appears in multiple API routes."""
+    existing_info = existing_item.setdefault("iteminfo", {})
+    incoming_info = incoming_item.get("iteminfo") or {}
+    existing_info["actress"] = merge_actress_entities(
+        existing_info.get("actress") or [],
+        incoming_info.get("actress") or [],
+    )
+    existing_item["_discovered_actresses"] = merge_actress_entities(
+        existing_item.get("_discovered_actresses") or [],
+        incoming_item.get("_discovered_actresses") or [],
+    )
+    return existing_item
+
+
 def sample_image_urls(value):
     """Extract only image URLs from the documented sampleImageURL structure."""
     found = []
@@ -357,21 +372,32 @@ def main():
             dimension_counts[dimension]["errors"] += 1
             print(f"{dimension.title()} discovery unavailable ({type(exc).__name__}); continuing with other routes.")
 
-    candidates, skipped, seen = [], 0, set()
+    candidates, skipped, seen = [], 0, {}
     for item in all_items:
-        info = item.get("iteminfo") or {}
         code = str(item.get("product_code") or "").strip()
         cid = str(item.get("content_id") or "").strip()
         item_keys = code_keys(code) | code_keys(cid)
         title = str(item.get("title") or "").strip()
         image = (item.get("imageURL") or {}).get("large") or (item.get("imageURL") or {}).get("list")
         affiliate = item.get("affiliateURL") or ""
-        if not item_keys or item_keys.intersection(existing) or item_keys.intersection(seen) or not title or not image or not affiliate:
+        if not item_keys or item_keys.intersection(existing) or not title or not image or not affiliate:
             skipped += 1
             continue
-        # Track both aliases so a later API row cannot reintroduce the same work
-        # under a different product_code/content_id representation.
-        seen.update(item_keys)
+
+        # The same product is often returned first by the global ItemList scan
+        # (with sparse iteminfo) and later by an actress-filtered query. Merge
+        # the proven performer metadata before discarding the duplicate row.
+        duplicate = next((seen[key] for key in item_keys if key in seen), None)
+        if duplicate is not None:
+            merge_duplicate_item_performers(duplicate, item)
+            skipped += 1
+            continue
+
+        # Track both aliases so later routes can enrich this exact product row
+        # without introducing a duplicate candidate under another code format.
+        for key in item_keys:
+            seen[key] = item
+        info = item.get("iteminfo") or {}
         actresses = info.get("actress") or []
         if isinstance(actresses, dict):
             actresses = [actresses]
