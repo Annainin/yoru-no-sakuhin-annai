@@ -15,6 +15,9 @@ class CandidateExclusionTest(unittest.TestCase):
     def test_actress_search_page_limit_can_be_configured(self):
         self.assertEqual(actress_search_offsets(1000, page_size=50, max_profiles=120), [1, 51, 101])
 
+    def test_default_actress_discovery_expands_to_seven_hundred_fifty_profiles(self):
+        self.assertEqual(actress_search_offsets(1000), [1, 101, 201, 301, 401, 501, 601, 701])
+
     def test_current_api_offset_ceiling_is_5000(self):
         self.assertEqual(API_MAX_OFFSET, 5000)
 
