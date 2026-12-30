@@ -156,8 +156,13 @@ def merge_actress_entities(primary, supplemental):
 
 def merge_duplicate_item_performers(existing_item, incoming_item):
     """Preserve performer metadata when the same product appears in multiple API routes."""
-    existing_info = existing_item.setdefault("iteminfo", {})
+    existing_info = existing_item.get("iteminfo")
+    if not isinstance(existing_info, dict):
+        existing_info = {}
+        existing_item["iteminfo"] = existing_info
     incoming_info = incoming_item.get("iteminfo") or {}
+    if not isinstance(incoming_info, dict):
+        incoming_info = {}
     existing_info["actress"] = merge_actress_entities(
         existing_info.get("actress") or [],
         incoming_info.get("actress") or [],
@@ -380,7 +385,7 @@ def main():
         title = str(item.get("title") or "").strip()
         image = (item.get("imageURL") or {}).get("large") or (item.get("imageURL") or {}).get("list")
         affiliate = item.get("affiliateURL") or ""
-        if not item_keys or item_keys.intersection(existing) or not title or not image or not affiliate:
+        if not item_keys or item_keys.intersection(existing):
             skipped += 1
             continue
 
@@ -390,6 +395,10 @@ def main():
         duplicate = next((seen[key] for key in item_keys if key in seen), None)
         if duplicate is not None:
             merge_duplicate_item_performers(duplicate, item)
+            skipped += 1
+            continue
+
+        if not title or not image or not affiliate:
             skipped += 1
             continue
 
