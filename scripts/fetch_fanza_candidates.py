@@ -395,6 +395,10 @@ def main():
         duplicate = next((seen[key] for key in item_keys if key in seen), None)
         if duplicate is not None:
             merge_duplicate_item_performers(duplicate, item)
+            # Register every alias on the duplicate row, including aliases that
+            # only appeared on this later API response.
+            for key in item_keys:
+                seen[key] = duplicate
             skipped += 1
             continue
 
