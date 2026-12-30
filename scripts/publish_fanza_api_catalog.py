@@ -60,6 +60,20 @@ def image_path_identifier(image_url):
     segments = [part for part in urlparse(image_url).path.split("/") if part]
     return segments[-2] if len(segments) >= 2 else ""
 
+def performer_catalog_id(api_id, name, performer_by_id):
+    """Prefer FANZA's performer ID, but fall back to a stable name ID on ID collisions."""
+    normalized_api_id = compact(api_id)
+    performer_id = (
+        "fanza-" + normalized_api_id
+        if normalized_api_id
+        else "fanza-name-" + hashlib.sha256(name.encode("utf-8")).hexdigest()[:16]
+    )
+    existing = performer_by_id.get(performer_id)
+    if existing and existing.get("name") != name:
+        performer_id = "fanza-name-" + hashlib.sha256(name.encode("utf-8")).hexdigest()[:16]
+    return performer_id
+
+
 def publication_batch(eligible):
     """Return every eligible record; publication has no fixed per-run item cap."""
     return list(eligible)
@@ -359,12 +373,7 @@ def main():
             if performer:
                 performer_id = performer["id"]
             else:
-                normalized_api_id = compact(api_id)
-                performer_id = (
-                    "fanza-" + normalized_api_id
-                    if normalized_api_id
-                    else "fanza-name-" + hashlib.sha256(name.encode("utf-8")).hexdigest()[:16]
-                )
+                performer_id = performer_catalog_id(api_id, name, performer_by_id)
                 existing_id_record = performer_by_id.get(performer_id)
                 if not performer_id or (existing_id_record and existing_id_record.get("name") != name):
                     has_performer_conflict = True
