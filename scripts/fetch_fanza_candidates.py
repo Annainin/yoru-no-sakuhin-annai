@@ -396,6 +396,7 @@ def main():
 
     candidates, skipped, seen = [], 0, {}
     processed_items = set()
+    candidate_index_by_item = {}
     for item in all_items:
         code = str(item.get("product_code") or "").strip()
         cid = str(item.get("content_id") or "").strip()
@@ -418,9 +419,6 @@ def main():
                 seen[key] = item
 
         item_identity = id(item)
-        if item_identity in processed_items:
-            skipped += 1
-            continue
         title = str(item.get("title") or "").strip()
         image_data = item.get("imageURL") or {}
         image = image_data.get("large") or image_data.get("list") if isinstance(image_data, dict) else ""
@@ -445,7 +443,7 @@ def main():
         authors = normalize_entities(info.get("author") or [])
         directors = normalize_entities(info.get("director") or [])
         normalized_actresses = normalize_entities(actresses)
-        candidates.append({
+        candidate = {
             "productCode": code or cid,
             "contentId": cid,
             "title": title,
@@ -470,7 +468,13 @@ def main():
             "review": item.get("review") or {},
             "source": "DMM Webサービス 商品情報API",
             "reviewStatus": "needs_verification"
-        })
+        }
+        if item_identity in candidate_index_by_item:
+            candidates[candidate_index_by_item[item_identity]] = candidate
+            skipped += 1
+        else:
+            candidate_index_by_item[item_identity] = len(candidates)
+            candidates.append(candidate)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     release_dates = sorted(
         str(x.get("releaseDate", ""))[:10]
