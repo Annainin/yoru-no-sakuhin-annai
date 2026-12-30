@@ -6,6 +6,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 
 from scripts.publish_fanza_api_catalog import (
+    HOLD_RE,
     current_jst_date,
     image_path_identifier,
     is_replaceable_orphan_page,
@@ -36,6 +37,11 @@ class PublicationBatchTests(unittest.TestCase):
         eligible = list(range(125))
         self.assertEqual(publication_batch(eligible), eligible)
         self.assertGreater(len(publication_batch(eligible)), 30)
+
+    def test_title_keywords_do_not_create_publication_holds(self):
+        examples = "近親関係 学生設定 逮捕 薬物 強制 支配 BEST 総集編 完全版 コンプリート コレクション"
+        self.assertEqual(HOLD_RE, {})
+        self.assertFalse(any(pattern.search(examples) for pattern in HOLD_RE.values()))
 
     def test_empty_batch_stays_empty(self):
         self.assertEqual(publication_batch([]), [])
