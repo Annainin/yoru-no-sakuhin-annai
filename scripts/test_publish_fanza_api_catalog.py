@@ -14,6 +14,7 @@ from scripts.publish_fanza_api_catalog import (
     normalize_actresses,
     normalize_legacy_site_copy,
     publication_batch,
+    performer_catalog_id,
     serialize_catalog,
 )
 
@@ -55,6 +56,14 @@ class PublicationBatchTests(unittest.TestCase):
         self.assertEqual(
             normalize_actresses(source),
             [{"name": "出演者A", "id": "100"}, {"name": "出演者B", "id": "200"}],
+        )
+
+    def test_performer_id_collision_falls_back_to_stable_name_id(self):
+        existing = {"fanza-123": {"id": "fanza-123", "name": "別の出演者"}}
+        performer_id = performer_catalog_id("123", "新しい出演者", existing)
+        self.assertEqual(
+            performer_id,
+            "fanza-name-" + __import__("hashlib").sha256("新しい出演者".encode("utf-8")).hexdigest()[:16],
         )
 
     def test_performer_name_is_sufficient_when_api_id_is_missing(self):
