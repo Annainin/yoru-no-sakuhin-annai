@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "updatedAt": "2026-12-31T23:51:09.352321+00:00",
+  "updatedAt": "2027-01-01T23:52:03.126099+00:00",
   "run": {
-    "id": "53055694588",
-    "number": "172",
-    "startedAt": "2026-12-31T23:30:39Z",
-    "commit": "cfc13a7b1500b7a2d2c3546144e6d30c1362edb4",
-    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/53055694588"
+    "id": "53216772649",
+    "number": "173",
+    "startedAt": "2027-01-01T23:32:20Z",
+    "commit": "21c637fc66f16a9a99cbaf7ab6741ca09bd97f0b",
+    "url": "https://github.com/Annainin/yoru-no-sakuhin-annai/actions/runs/53216772649"
   },
   "catalog": {
-    "version": "6.3.93",
-    "updatedAt": "2027-01-01",
-    "works": 9781,
-    "performers": 14584
+    "version": "6.3.94",
+    "updatedAt": "2027-01-02",
+    "works": 9805,
+    "performers": 14586
   },
   "scan": {
     "apiTotalCount": 5000,
     "fetched": 5000,
-    "actressDiscoveryFetched": 4866,
-    "actressDiscoveryProfiles": 392,
+    "actressDiscoveryFetched": 6044,
+    "actressDiscoveryProfiles": 456,
     "makerDiscoveryFetched": 242,
     "makerDiscoveryProfiles": 20,
     "makerDiscoveryAttempted": 20,
@@ -32,16 +32,16 @@
     "genreDiscoveryProfiles": 16,
     "genreDiscoveryAttempted": 20,
     "genreDiscoveryErrors": 0,
-    "combinedRowsReviewed": 11624,
-    "newCandidates": 3051,
-    "vrCandidates": 139,
-    "skippedExistingOrIncomplete": 8573
+    "combinedRowsReviewed": 12802,
+    "newCandidates": 2998,
+    "vrCandidates": 129,
+    "skippedExistingOrIncomplete": 9804
   },
   "publication": {
-    "eligibleAfterStrictChecks": 59,
+    "eligibleAfterStrictChecks": 24,
     "publicationCapApplied": null,
-    "publishedThisRun": 59,
-    "newPerformersThisRun": 13
+    "publishedThisRun": 24,
+    "newPerformersThisRun": 2
   },
   "note": "この表示は正常終了した最新の自動処理記録です。候補数は公開数ではなく、公開は厳格な条件を通過した作品に限られます。"
 }
