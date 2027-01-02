@@ -75,8 +75,21 @@ def performer_catalog_id(api_id, name, performer_by_id):
 
 
 def publication_batch(eligible):
-    """Return every eligible record; publication has no fixed per-run item cap."""
-    return list(eligible)
+    """Prioritize single-performer works, then newest releases; retain every eligible record."""
+    batch = list(eligible)
+    # Preserve compatibility with callers/tests that pass non-record placeholders.
+    if not all(
+        isinstance(row, tuple) and len(row) >= 3 and isinstance(row[2], dict)
+        for row in batch
+    ):
+        return batch
+    # Stable two-pass sort: newest release first within each performer-count group,
+    # while all single-performer products are processed before multi-performer ones.
+    batch.sort(key=lambda row: (row[0], row[1]), reverse=True)
+    batch.sort(
+        key=lambda row: len(normalize_actresses(row[2].get("actresses") or []) or []) != 1
+    )
+    return batch
 
 
 def normalize_actresses(actresses):
@@ -508,6 +521,11 @@ def main():
         "createdAt": datetime.now(timezone.utc).isoformat(),
         "candidateRecordsReceived": len(candidates),
         "eligibleAfterStrictChecks": len(eligible),
+        "singlePerformerEligible": sum(1 for _, _, item, _ in eligible if len(item.get("actresses") or []) == 1),
+        "multiPerformerEligible": sum(1 for _, _, item, _ in eligible if len(item.get("actresses") or []) > 1),
+        "singlePerformerPublished": sum(1 for work in added if len(work.get("performerIds") or []) == 1),
+        "multiPerformerPublished": sum(1 for work in added if len(work.get("performerIds") or []) > 1),
+        "publicationPriority": "single_performer_first_then_newest_release",
         "rejectionCounts": rejection_counts,
         "publicationCapApplied": None,
         "fixedPublicationCap": False,

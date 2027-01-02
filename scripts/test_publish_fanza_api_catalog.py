@@ -39,6 +39,20 @@ class PublicationBatchTests(unittest.TestCase):
         self.assertEqual(publication_batch(eligible), eligible)
         self.assertGreater(len(publication_batch(eligible)), 30)
 
+    def test_single_performer_works_are_prioritized_without_dropping_multi_performer_works(self):
+        eligible = [
+            ("2027-01-02", "multi-new", {"actresses": [{"name": "A"}, {"name": "B"}]}, set()),
+            ("2027-01-01", "solo-old", {"actresses": [{"name": "C"}]}, set()),
+            ("2027-01-03", "solo-new", {"actresses": [{"name": "D"}]}, set()),
+            ("2027-01-04", "multi-old", {"actresses": [{"name": "E"}, {"name": "F"}]}, set()),
+        ]
+        ordered = publication_batch(eligible)
+        self.assertEqual(
+            [row[1] for row in ordered],
+            ["solo-new", "solo-old", "multi-new", "multi-old"],
+        )
+        self.assertEqual(len(ordered), len(eligible))
+
     def test_title_keywords_do_not_create_publication_holds(self):
         examples = "近親関係 学生設定 逮捕 薬物 強制 支配 BEST 総集編 完全版 コンプリート コレクション"
         self.assertEqual(HOLD_RE, {})
